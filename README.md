@@ -150,10 +150,8 @@ The Redirects module is disabled by default and works independently of the metad
 
 ## Documentation
 
-- [readme.txt](readme.txt) - complete feature reference, FAQ, screenshots and changelog.
-- [CHANGELOG.md](CHANGELOG.md) - release history.
-- `docs/` - architecture, compatibility, redirects and feature inventory documentation.
-- `SECURITY-AUDIT.md` - security audit report and known scanner baseline.
+- [readme.txt](<seomila/readme.txt>) - complete feature reference, FAQ, screenshots and changelog.
+
 
 ## License
 
