@@ -1,0 +1,4787 @@
+# SeoMila translation.
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: SeoMila 0.7.0\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: seomila\n"
+
+#: admin/views/ai/dashboard.php:149
+msgid "%1$d of %2$d checks measured, weight %3$d%%."
+msgstr "%1$d av %2$d kontroller målt, vekt %3$d%%."
+
+#: includes/Editor/ContentAnalysis.php:469
+msgid "%1$d of %2$d images have no ALT attribute. Use empty ALT text only for decorative images."
+msgstr "%1$d av %2$d bilder mangler ALT-attributt. Bruk tom ALT-tekst bare for dekorative bilder."
+
+#: admin/views/content-seo.php:23
+msgid "%1$d of %2$d post types"
+msgstr "%1$d av %2$d innholdstyper"
+
+#: includes/Editor/ContentAnalysis.php:777
+msgid "%1$d passed, %2$d warnings, %3$d issues, %4$d notes"
+msgstr "%1$d bestått, %2$d advarsler, %3$d problemer, %4$d merknader"
+
+#: admin/views/social-schema.php:31
+msgid "%d nodes enabled"
+msgstr "%d noder aktivert"
+
+#: admin/views/ai/dashboard.php:169
+msgid "%d open recommendation."
+msgid_plural "%d open recommendations."
+msgstr[0] "%d åpen anbefaling."
+msgstr[1] "%d åpne anbefalinger."
+
+#: includes/Admin/Dashboard.php:114
+msgid "%d post types enabled."
+msgstr "%d innholdstyper aktivert."
+
+#: admin/views/ai/answers.php:37
+msgid "%d question heading found in the content."
+msgid_plural "%d question headings found in the content."
+msgstr[0] "%d spørsmålsoverskrift funnet i innholdet."
+msgstr[1] "%d spørsmålsoverskrifter funnet i innholdet."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:162
+msgid "%d recommended properties are missing."
+msgstr "%d anbefalte egenskaper mangler."
+
+#: admin/views/content-seo.php:32
+msgid "%d sitemap types"
+msgstr "%d typer i nettstedskartet"
+
+#: admin/views/dashboard.php:45
+#: admin/views/dashboard.php:118
+msgid "%d%% ready"
+msgstr "%d%% klart"
+
+#: includes/AiSearch/Checks.php:127
+msgid "%s access"
+msgstr "%s tilgang"
+
+#: admin/views/help.php:92
+msgid "/llms.txt returns 404?"
+msgstr "/llms.txt returnerer 404?"
+
+#: admin/views/help.php:32
+msgid "1. Quick start"
+msgstr "1. Hurtigstart"
+
+#: admin/views/help.php:44
+msgid "2. Edit SEO fields on a post, page or term"
+msgstr "2. Rediger SEO-felt på et innlegg, en side eller en term"
+
+#: admin/views/help.php:59
+msgid "3. Import an SEO JSON file"
+msgstr "3. Importer en SEO-JSON-fil"
+
+#: admin/views/redirects/list.php:28
+msgid "301 Moved Permanently"
+msgstr "301 Flyttet permanent"
+
+#: admin/views/redirects/form.php:50
+msgid "301 Moved Permanently (permanent, default)"
+msgstr "301 Flyttet permanent (permanent, standard)"
+
+#: admin/views/redirects/form.php:52
+#: admin/views/redirects/list.php:29
+msgid "302 Found (temporary)"
+msgstr "302 Funnet (midlertidig)"
+
+#: admin/views/redirects/list.php:30
+msgid "307 Temporary Redirect"
+msgstr "307 Midlertidig omdirigering"
+
+#: admin/views/redirects/form.php:53
+msgid "307 Temporary Redirect (temporary, keeps request method)"
+msgstr "307 Midlertidig omdirigering (midlertidig, beholder forespørselsmetoden)"
+
+#: admin/views/redirects/list.php:31
+msgid "308 Permanent Redirect"
+msgstr "308 Permanent omdirigering"
+
+#: admin/views/redirects/form.php:51
+msgid "308 Permanent Redirect (permanent, keeps request method)"
+msgstr "308 Permanent omdirigering (permanent, beholder forespørselsmetoden)"
+
+#: admin/views/help.php:78
+msgid "4. AI Search (optional)"
+msgstr "4. AI-søk (valgfritt)"
+
+#: admin/views/redirects/log.php:29
+#: includes/Redirects/Admin/RedirectsAdmin.php:165
+#: includes/Redirects/Admin/RedirectsAdmin.php:224
+msgid "404 Log"
+msgstr "404-logg"
+
+#: admin/views/redirects/settings.php:133
+msgid "404 log and automation"
+msgstr "404-logg og automatisering"
+
+#: includes/Redirects/Cli.php:567
+msgid "404 log cleanup removed %d entries."
+msgstr "Oppryddingen av 404-loggen fjernet %d oppføringer."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1136
+msgid "404 log cleared. Removed entries: %d."
+msgstr "404-loggen ble tømt. Fjernede oppføringer: %d."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1127
+msgid "404 log entries deleted: %d."
+msgstr "Fjernede oppføringer i 404-loggen: %d."
+
+#: admin/views/redirects/log.php:264
+msgid "404 log pages"
+msgstr "Sider for 404-loggen"
+
+#: admin/views/redirects/settings.php:85
+msgid "404 log: %1$d grouped paths, %2$d total hits."
+msgstr "404-logg: %1$d grupperte baner, %2$d treff totalt."
+
+#: admin/views/redirects/settings.php:143
+msgid "404 logging"
+msgstr "404-logging"
+
+#: admin/views/redirects/log.php:34
+msgid "404 logging disabled"
+msgstr "404-logging deaktivert"
+
+#: admin/views/redirects/log.php:34
+msgid "404 logging enabled"
+msgstr "404-logging aktivert"
+
+#: admin/views/redirects/log.php:71
+msgid "404 logging is disabled in Redirect settings. Existing entries stay available below."
+msgstr "404-logging er deaktivert i omdirigeringsinnstillingene. Eksisterende oppføringer er fortsatt tilgjengelige nedenfor."
+
+#: admin/views/redirects/settings.php:215
+msgid "404 logging runs on template_redirect priority 20 after SeoMila and WordPress redirects. Only frontend GET/HEAD 404 responses are recorded; static assets, feeds, previews and reserved system paths are skipped."
+msgstr "404-logging kjører på template_redirect med prioritet 20 etter SeoMila- og WordPress-omdirigeringer. Bare 404-svar på GET/HEAD-forespørsler i frontend registreres; statiske filer, feeder, forhåndsvisninger og reserverte systembaner hoppes over."
+
+#: includes/Redirects/CompetitorImporter.php:36
+msgid "404 to 301"
+msgstr "404 to 301"
+
+#: admin/views/redirects/list.php:32
+msgid "410 Gone"
+msgstr "410 Gone (innholdet er fjernet)"
+
+#: admin/views/redirects/form.php:54
+msgid "410 Gone (no destination)"
+msgstr "410 Gone (ingen destinasjon)"
+
+#: admin/views/redirects/list.php:33
+msgid "451 Unavailable For Legal Reasons"
+msgstr "451 Unavailable For Legal Reasons"
+
+#: admin/views/redirects/form.php:55
+msgid "451 Unavailable For Legal Reasons (no destination)"
+msgstr "451 Unavailable For Legal Reasons (ingen destinasjon)"
+
+#: admin/views/help.php:87
+msgid "5. Troubleshooting"
+msgstr "5. Feilsøking"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:168
+msgid "A definition pattern was found."
+msgstr "Et definisjonsmønster ble funnet."
+
+#: includes/AiSearch/Checks.php:247
+msgid "A how-to page has no ordered steps."
+msgstr "En veiledningsside mangler nummererte trinn."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:185
+msgid "A how-to page without an ordered step list."
+msgstr "En veiledningsside uten nummerert trinnliste."
+
+#: includes/Redirects/UrlValidator.php:163
+msgid "A local destination must start with /. For another domain, enter a full https:// URL and confirm that it is external."
+msgstr "En lokal destinasjon må begynne med /. For et annet domene, skriv inn en fullstendig https://-URL og bekreft at den er ekstern."
+
+#: includes/AiSearch/Checks.php:215
+msgid "A long page has no lists or tables to structure the information."
+msgstr "En lang side mangler lister eller tabeller for å strukturere informasjonen."
+
+#: admin/views/meta-box.php:353
+msgid "A non-scoring reminder based on Google's people-first content questions."
+msgstr "En påminnelse uten poeng basert på Googles spørsmål om menneskefokusert innhold."
+
+#: admin/views/ai/dashboard.php:206
+msgid "A pass is worth 1, a warning 0.5, a failure 0; within a category every measured check has equal weight."
+msgstr "Bestått er verdt 1, advarsel 0,5, feil 0; innenfor en kategori har hver målte kontroll lik vekt."
+
+#: admin/views/help.php:12
+#: admin/views/partials/sidebar.php:117
+msgid "A practical guide for beginners: set up SeoMila, edit SEO fields and import an SEO JSON file."
+msgstr "En praktisk guide for nybegynnere: sett opp SeoMila, rediger SEO-felt og importer en SEO-JSON-fil."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:329
+#: includes/Redirects/RedirectRepository.php:395
+#: includes/Redirects/RedirectRepository.php:428
+msgid "A redirect rule for this source and match type already exists."
+msgstr "En omdirigeringsregel for denne kilden og denne matchtypen finnes allerede."
+
+#: includes/AiSearch/Checks.php:259
+msgid "A structured data URL is not an absolute http(s) URL."
+msgstr "En URL i strukturerte data er ikke en absolutt http(s)-URL."
+
+#: includes/AiSearch/Checks.php:257
+msgid "A structured data node is missing required Schema.org properties."
+msgstr "En node i strukturerte data mangler påkrevde Schema.org-egenskaper."
+
+#: admin/views/ai/crawlers.php:25
+msgid "AI Crawler Checker"
+msgstr "AI-crawlertest"
+
+#: admin/views/dashboard.php:274
+#: admin/views/partials/ai-page-start.php:13
+#: admin/views/partials/primary-nav.php:38
+#: admin/views/partials/sidebar.php:48
+#: admin/views/setup.php:28
+#: admin/views/setup.php:313
+#: includes/AiSearch/Admin/AiAdmin.php:96
+#: includes/AiSearch/Admin/AiAdmin.php:97
+msgid "AI Search"
+msgstr "AI-søk"
+
+#: admin/views/ai/dashboard.php:26
+#: admin/views/dashboard.php:66
+msgid "AI Search Optimization"
+msgstr "AI-søksoptimalisering"
+
+#: admin/views/ai/recommendations.php:30
+msgid "AI Search Recommendations"
+msgstr "AI-søksanbefalinger"
+
+#: admin/views/ai/visibility.php:21
+#: includes/AiSearch/Admin/AiAdmin.php:111
+#: includes/AiSearch/Admin/AiAdmin.php:178
+msgid "AI Visibility Monitor"
+msgstr "AI-synlighetsovervåking"
+
+#: includes/Admin/SettingsPages.php:601
+msgid "AI analysis runs are cached for 15 minutes per document, settings, crawler and link-check result."
+msgstr "AI-analyskjøringer bufres i 15 minutter per dokument, innstillinger, crawler- og lenkesjekkresultat."
+
+#: includes/AiSearch/Checks.php:76
+msgid "AI crawler accessibility"
+msgstr "AI-crawlertilgjengelighet"
+
+#: admin/views/partials/sidebar.php:68
+#: includes/Admin/Admin.php:149
+#: includes/Admin/Dashboard.php:330
+msgid "About"
+msgstr "Om"
+
+#: admin/views/about.php:11
+#: admin/views/settings.php:66
+msgid "About SeoMila"
+msgstr "Om SeoMila"
+
+#: admin/views/meta-box.php:358
+msgid "Accurate, up-to-date and written for the intended audience"
+msgstr "Korrekt, oppdatert og skrevet for målgruppen"
+
+#: admin/views/ai/visibility.php:96
+#: admin/views/ai/visibility.php:114
+msgid "Action"
+msgstr "Handling"
+
+#: admin/views/redirects/list.php:207
+#: admin/views/redirects/list.php:326
+#: admin/views/redirects/log.php:149
+#: admin/views/redirects/log.php:199
+msgid "Actions"
+msgstr "Handlinger"
+
+#: admin/views/redirects/list.php:133
+#: admin/views/redirects/list.php:337
+msgid "Activate"
+msgstr "Aktiver"
+
+#: admin/views/partials/app-header.php:36
+#: admin/views/partials/sidebar.php:18
+#: admin/views/redirects/list.php:155
+#: admin/views/redirects/list.php:205
+#: admin/views/redirects/list.php:221
+#: admin/views/redirects/list.php:298
+#: includes/Admin/Dashboard.php:222
+#: includes/Admin/SettingsPages.php:466
+msgid "Active"
+msgstr "Aktiv"
+
+#: admin/views/setup.php:113
+#: includes/Admin/SettingsPages.php:536
+msgid "Active - SeoMila prints title, description, canonical, robots, social tags and structured data."
+msgstr "Aktiv - SeoMila skriver ut tittel, beskrivelse, kanonisk URL, robots, sosiale tagger og strukturerte data."
+
+#: admin/views/dashboard.php:216
+msgid "Active theme metadata output"
+msgstr "Aktiv tema-metadatautskrift"
+
+#: includes/AiSearch/Checks.php:200
+msgid "Add a short introduction that states the topic and what the page answers."
+msgstr "Legg til en kort introduksjon som oppgir emnet og hva siden svarer på."
+
+#: includes/AiSearch/Checks.php:266
+msgid "Add concrete, verifiable details. SeoMila cannot verify whether a fact is true."
+msgstr "Legg til konkrete, etterprøvbare detaljer. SeoMila kan ikke verifisere om et faktum er sant."
+
+#: includes/Editor/ContentAnalysis.php:408
+msgid "Add more content (at least 50 words) to measure focus keyword density."
+msgstr "Legg til mer innhold (minst 50 ord) for å måle tettheten av fokusnøkkelordet."
+
+#: admin/views/redirects/list.php:111
+msgid "Add new redirect"
+msgstr "Legg til ny omdirigering"
+
+#: admin/views/ai/visibility.php:33
+msgid "Add observation"
+msgstr "Legg til observasjon"
+
+#: admin/views/ai/visibility.php:75
+msgid "Add record"
+msgstr "Legg til registrering"
+
+#: admin/views/redirects/form.php:59
+#: includes/Redirects/Admin/RedirectsAdmin.php:164
+msgid "Add redirect rule"
+msgstr "Legg til omdirigeringsregel"
+
+#: includes/AiSearch/Checks.php:263
+msgid "Add the information a reader needs; length is informational, not a ranking factor."
+msgstr "Legg til informasjonen en leser trenger; lengde er informativ, ikke en rangeringsfaktor."
+
+#: includes/AiSearch/Checks.php:258
+msgid "Add the recommended properties that describe real page data."
+msgstr "Legg til de anbefalte egenskapene som beskriver reelle siderdata."
+
+#: admin/views/redirects/settings.php:175
+msgid "Adds 301 exact rules for published public posts, pages, products and public taxonomy terms when their URL changes. Older automatic rules for the same content are flattened to the newest URL, and a rule is removed when a URL becomes live again. Existing manual and imported rules are never overwritten."
+msgstr "Legger til eksakte 301-regler for publiserte offentlige innlegg, sider, produkter og offentlige taksonomitermer når URL-en deres endres. Eldre automatiske regler for samme innhold flates ut til den nyeste URL-en, og en regel fjernes når en URL blir aktiv igjen. Eksisterende manuelle og importerte regler overskrives aldri."
+
+#: includes/Admin/SettingsPages.php:577
+msgid "Advanced"
+msgstr "Avansert"
+
+#: admin/views/ai/recommendations.php:21
+msgid "All"
+msgstr "Alle"
+
+#: includes/Editor/ContentAnalysis.php:480
+msgid "All %d images have an ALT attribute."
+msgstr "Alle %d bilder har et ALT-attributt."
+
+#: admin/views/redirects/list.php:169
+msgid "All HTTP statuses"
+msgstr "Alle HTTP-statuskoder"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:180
+msgid "All URLs in the graph are absolute http(s) URLs."
+msgstr "Alle URL-er i grafen er absolutte http(s)-URL-er."
+
+#: includes/Redirects/CompetitorImporter.php:29
+msgid "All in One SEO"
+msgstr "All in One SEO"
+
+#: admin/views/redirects/list.php:162
+msgid "All match types"
+msgstr "Alle matchtyper"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:154
+msgid "All recommended properties are present."
+msgstr "Alle anbefalte egenskaper er til stede."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:148
+msgid "All required properties are present for the detected types."
+msgstr "Alle påkrevde egenskaper er til stede for de oppdagede typene."
+
+#: includes/Admin/Dashboard.php:186
+msgid "All schema nodes are disabled."
+msgstr "Alle schemanoder er deaktivert."
+
+#: admin/views/redirects/list.php:154
+msgid "All statuses"
+msgstr "Alle statuser"
+
+#: admin/views/ai/crawlers.php:127
+msgid "Allowed"
+msgstr "Tillatt"
+
+#: includes/Editor/ContentAnalysis.php:337
+msgid "An SEO title with %d characters is available."
+msgstr "En SEO-tittel med %d tegn er tilgjengelig."
+
+#: admin/views/about.php:12
+msgid "An independent, lightweight SEO plugin for WordPress."
+msgstr "En uavhengig, lettvekts SEO-plugin for WordPress."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:182
+msgid "An ordered step list is present."
+msgstr "En nummerert trinnliste er til stede."
+
+#: admin/views/ai/partials/document-selector.php:36
+msgid "Analyse this document"
+msgstr "Analyser dette dokumentet"
+
+#: admin/views/ai/dashboard.php:86
+msgid "Analysis generated: %s"
+msgstr "Analyse generert: %s"
+
+#: admin/views/ai/dashboard.php:21
+msgid "Analysis updated."
+msgstr "Analyse oppdatert."
+
+#: admin/views/setup.php:158
+#: includes/Admin/Dashboard.php:289
+#: includes/Admin/SettingsPages.php:483
+msgid "Another SEO plugin is active: %s. SeoMila does not print metadata while it is detected."
+msgstr "En annen SEO-plugin er aktiv: %s. SeoMila skriver ikke ut metadata mens den oppdages."
+
+#: admin/views/help.php:90
+msgid "Another SEO plugin or your theme is printing tags too. Use Compatibility mode in Settings or turn off the other source. The Overview warns you when it detects another output source."
+msgstr "En annen SEO-plugin eller temaet ditt skriver også ut tagger. Bruk kompatibilitetsmodus i Innstillinger eller slå av den andre kilden. Oversikten varsler deg når den oppdager en annen utskriftskilde."
+
+#: admin/views/redirects/list.php:99
+#: admin/views/redirects/settings.php:228
+msgid "Another redirect manager is active: %s. Rules from multiple managers can compete for the same URL; prefer a single manager for each redirect."
+msgstr "En annen omdirigeringsbehandler er aktiv: %s. Regler fra flere behandlere kan konkurrere om samme URL; foretrekk én behandler per omdirigering."
+
+#: admin/views/ai/answers.php:22
+#: includes/AiSearch/Admin/AiAdmin.php:106
+#: includes/AiSearch/Admin/AiAdmin.php:173
+msgid "Answer Optimization"
+msgstr "Svarsoptimalisering"
+
+#: includes/AiSearch/Checks.php:232
+msgid "Answer the question in the first one or two sentences before adding detail."
+msgstr "Besvar spørsmålet i de første en eller to setningene før du legger til detaljer."
+
+#: includes/AiSearch/Checks.php:58
+msgid "Anthropic crawler."
+msgstr "Anthropic-crawler."
+
+#: includes/AiSearch/Checks.php:63
+msgid "Anthropic search crawler."
+msgstr "Anthropic-søkcrawler."
+
+#: admin/views/redirects/form.php:233
+msgid "Any query string (default)"
+msgstr "Enhver spørringsstreng (standard)"
+
+#: admin/views/redirects/list.php:138
+msgid "Apply"
+msgstr "Bruk"
+
+#: admin/views/redirects/import-export.php:281
+msgid "Apply import"
+msgstr "Bruk import"
+
+#: admin/views/meta-box.php:180
+msgid "Apply to fields"
+msgstr "Bruk på felt"
+
+#: includes/Admin/SettingsPages.php:438
+#: includes/AiSearch/Checks.php:255
+msgid "Article node"
+msgstr "Artikkel-node"
+
+#: includes/AiSearch/Checks.php:267
+msgid "Assign a real author and keep the author archive reachable."
+msgstr "Tildel en reell forfatter og hold forfatterarkivet tilgjengelig."
+
+#: includes/Admin/Dashboard.php:185
+msgid "At least one JSON-LD node is enabled."
+msgstr "Minst én JSON-LD-node er aktivert."
+
+#: admin/views/setup.php:308
+#: includes/Admin/SettingsPages.php:330
+msgid "Attachment ID of the image used when neither a custom social image nor a featured or term image exists."
+msgstr "Vedleggs-ID for bildet som brukes når verken et egendefinert sosialt bilde eller et utvalgt bilde eller termbilde finnes."
+
+#: admin/views/setup.php:256
+#: includes/Admin/SettingsPages.php:388
+msgid "Attachment ID of the logo image."
+msgstr "Vedleggs-ID for logobildet."
+
+#: includes/AiSearch/Checks.php:267
+msgid "Author attribution"
+msgstr "Forfattertilskrivning"
+
+#: includes/AiSearch/Checks.php:285
+msgid "Author information is not verifiable from the page."
+msgstr "Forfatterinformasjonen kan ikke verifiseres fra siden."
+
+#: includes/AiSearch/Content/SourceChecker.php:112
+msgid "Author name present but no author archive URL."
+msgstr "Forfatternavn finnes, men ingen URL til forfatterarkivet."
+
+#: includes/AiSearch/Content/SourceChecker.php:109
+msgid "Author page available for %s."
+msgstr "Forfatterside tilgjengelig for %s."
+
+#: includes/AiSearch/Checks.php:285
+msgid "Author transparency"
+msgstr "Forfattertransparens"
+
+#: admin/views/meta-box.php:363
+msgid "Author: %s"
+msgstr "Forfatter: %s"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:247
+msgid "Author: %s."
+msgstr "Forfatter: %s."
+
+#: admin/views/redirects/list.php:278
+msgid "Auto"
+msgstr "Auto"
+
+#: admin/views/redirects/settings.php:216
+msgid "Automatic slug redirects use origin Auto and are updated when the same content changes URL again. Editing an automatic rule manually detaches it from future updates."
+msgstr "Automatiske slug-omdirigeringer bruker opprinnelsen Auto og oppdateres når samme innhold endrer URL igjen. Redigerer du en automatisk regel manuelt, kobles den fra fremtidige oppdateringer."
+
+#: admin/views/ai/llms.php:20
+msgid "Availability check completed."
+msgstr "Tilgjengelighetssjekken er fullført."
+
+#: includes/Admin/SettingsPages.php:205
+msgid "Available placeholders: {title}, {site_name}, {separator}, {category}. The template is used when a post, page or term has no custom SEO title."
+msgstr "Tilgjengelige plassholdere: {title}, {site_name}, {separator}, {category}. Malen brukes når et innlegg, en side eller en term ikke har en egendefinert SEO-tittel."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:109
+msgid "Average paragraph: %1$d words, longest: %2$d."
+msgstr "Gjennomsnittlig avsnitt: %1$d ord, lengste: %2$d."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:233
+msgid "Average sentence: %d words."
+msgstr "Gjennomsnittlig setning: %d ord."
+
+#: admin/views/ai/recommendations.php:56
+msgid "Back to the dashboard"
+msgstr "Tilbake til dashbordet"
+
+#: admin/views/redirects/import-export.php:24
+msgid "Back up redirect rules, move them between sites, or prepare bulk changes in a spreadsheet. Imports are validated and previewed before any rule is saved."
+msgstr "Sikkerhetskopier omdirigeringsregler, flytt dem mellom nettsteder eller forbered masseendringer i et regneark. Importer valideres og forhåndsvises før noen regel lagres."
+
+#: admin/views/setup.php:26
+#: admin/views/setup.php:104
+msgid "Basics"
+msgstr "Grunnleggende"
+
+#: admin/views/help.php:15
+msgid "Beginner guide"
+msgstr "Nybørgerguide"
+
+#: includes/AiSearch/Checks.php:48
+msgid "Bing search crawler."
+msgstr "Bings søkcrawler."
+
+#: admin/views/ai/crawlers.php:129
+msgid "Blocked"
+msgstr "Blokkert"
+
+#: includes/Admin/SettingsPages.php:439
+msgid "BreadcrumbList node"
+msgstr "BreadcrumbList-node"
+
+#: includes/AiSearch/Checks.php:287
+msgid "Broken external links"
+msgstr "Ødelagte eksterne lenker"
+
+#: admin/views/ai/sources.php:45
+msgid "Broken-link results are cached for one day and only report 404 or 410 responses as broken; timeouts and server errors are reported as unverified."
+msgstr "Resultater for ødelagte lenker bufres i én dag og rapporterer bare 404- eller 410-svar som ødelagte; tidsavbrudd og serverfeil rapporteres som uverifiserte."
+
+#: admin/views/redirects/list.php:130
+msgid "Bulk action"
+msgstr "Massehandling"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1117
+msgid "Bulk action completed, but %d rule(s) were not activated because they would create a redirect loop."
+msgstr "Massehandlingen ble fullført, men %d regel/regler ble ikke aktivert fordi de ville opprette en omdirigeringsløkke."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1107
+msgid "Bulk action completed. Changed rules: %d."
+msgstr "Massehandlingen ble fullført. Endrede regler: %d."
+
+#: admin/views/redirects/list.php:132
+msgid "Bulk actions"
+msgstr "Massehandlinger"
+
+#: admin/views/redirects/form.php:238
+msgid "By default the query string is ignored when matching and only the path decides. Exact requires the incoming query string to match the condition with no extra parameters. Contains requires every condition parameter to be present with the same value, and allows extra parameters. Query matching is evaluated after the path match and before outgoing query handling."
+msgstr "Som standard ignoreres spørringsstrengen ved matching, og bare banen avgjør. Exact krever at den innkommende spørringsstrengen samsvarer med betingelsen uten ekstra parametere. Contains krever at hver betingelsesparameter finnes med samme verdi og tillater ekstra parametere. Spørringsmatchingen vurderes etter banematchingen og før behandlingen av utgående spørringsstreng."
+
+#: admin/views/redirects/import-export.php:58
+msgid "CSV"
+msgstr "CSV"
+
+#: admin/views/redirects/import-export.php:117
+msgid "CSV (spreadsheet)"
+msgstr "CSV (regneark)"
+
+#: admin/views/redirects/import-export.php:82
+msgid "CSV columns: source_path, match_type, target_url, status_code, query_mode, append_path, is_external, is_active, note, starts_at, ends_at, query_match, source_query. Required columns: source_path, target_url, status_code. Match type can be exact, prefix or regex. query_match can be any, exact or contains; source_query holds the query condition such as utm_source=news. For 410 Gone and 451 Unavailable For Legal Reasons rules leave target_url empty. Schedule columns use UTC (YYYY-MM-DD HH:MM:SS) and are optional. JSON exports from SeoMila are accepted as-is."
+msgstr "CSV-kolonner: source_path, match_type, target_url, status_code, query_mode, append_path, is_external, is_active, note, starts_at, ends_at, query_match, source_query. Påkrevde kolonner: source_path, target_url, status_code. Matchtypen kan være exact, prefix eller regex. query_match kan være any, exact eller contains; source_query inneholder spørringsbetingelsen, for eksempel utm_source=news. For regler 410 Gone og 451 Unavailable For Legal Reasons lar du target_url stå tom. Planleggingskolonner bruker UTC (YYYY-MM-DD HH:MM:SS) og er valgfrie. JSON-eksporter fra SeoMila godtas som de er."
+
+#: admin/views/redirects/import-export.php:120
+msgid "CSV is convenient for editing in a spreadsheet. JSON preserves the full rule set for backup or transfer to another SeoMila installation."
+msgstr "CSV er praktisk for redigering i et regneark. JSON bevarer hele regelsettet for sikkerhetskopiering eller overføring til en annen SeoMila-installasjon."
+
+#: admin/views/redirects/import-export.php:44
+msgid "CSV or JSON file"
+msgstr "CSV- eller JSON-fil"
+
+#: includes/Admin/SettingsPages.php:597
+msgid "Caching and requests"
+msgstr "Bufring og forespørsler"
+
+#: admin/views/redirects/form.php:344
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: admin/views/ai/crawlers.php:90
+msgid "Canonical"
+msgstr "Kanonisk"
+
+#: admin/views/help.php:51
+#: admin/views/meta-box.php:118
+#: admin/views/term-meta-box.php:159
+#: includes/AiSearch/Checks.php:162
+msgid "Canonical URL"
+msgstr "Kanonisk URL"
+
+#: admin/views/redirects/list.php:275
+msgid "Carries suffix"
+msgstr "Bevarer suffiks"
+
+#: admin/views/redirects/form.php:196
+msgid "Carry over the remaining path"
+msgstr "Behold resten av banen"
+
+#: admin/views/help.php:46
+msgid "Categories, tags, product categories and product tags have their own SeoMila fields on the term edit screen: SEO title, meta description, canonical URL, robots directives and social image. These fields control the term archive page and are excluded from the sitemap when “noindex” is selected."
+msgstr "Kategorier, tagger, produktkategorier og produkttagger har egne SeoMila-felt på termredigeringsskjermen: SEO-tittel, metabeskrivelse, kanonisk URL, robotsdirektiver og sosialt bilde. Disse feltene styrer termarkivsiden og utelates fra nettstedskartet når «noindex» er valgt."
+
+#: admin/views/ai/dashboard.php:189
+msgid "Category"
+msgstr "Kategori"
+
+#: admin/views/ai/dashboard.php:186
+msgid "Category weights"
+msgstr "Kategorivekter"
+
+#: admin/views/dashboard.php:184
+msgid "Change output mode"
+msgstr "Endre utskriftsmodus"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:37
+msgid "ChatGPT"
+msgstr "ChatGPT"
+
+#: admin/views/ai/partials/check-table.php:38
+msgid "Check"
+msgstr "Sjekk"
+
+#: admin/views/ai/llms.php:118
+msgid "Check availability"
+msgstr "Sjekk tilgjengelighet"
+
+#: admin/views/ai/sources.php:34
+msgid "Check external links"
+msgstr "Sjekk eksterne lenker"
+
+#: admin/views/ai/partials/check-table.php:35
+msgid "Check results"
+msgstr "Sjekkresultater"
+
+#: admin/views/help.php:91
+msgid "Check that the file is valid JSON, not larger than 512 KB, and contains at least one of the supported keys listed above."
+msgstr "Kontroller at filen er gyldig JSON, ikke større enn 512 KB og inneholder minst én av de støttede nøklene ovenfor."
+
+#: includes/AiSearch/Checks.php:252
+msgid "Check the Schema settings and enable the nodes that apply to your content."
+msgstr "Sjekk schema-innstillingene og aktiver nodene som gjelder for innholdet ditt."
+
+#: includes/AiSearch/Checks.php:174
+msgid "Check the server or proxy configuration for noindex headers on public content."
+msgstr "Sjekk server- eller proxykonfigurasjonen for noindex-hoder på offentlig innhold."
+
+#: admin/views/ai/recommendations.php:90
+msgid "Check type: %s"
+msgstr "Sjekktype: %s"
+
+#: admin/views/meta-box.php:342
+msgid "Checks run locally in this installation. The result is not a search engine ranking score and the content is never modified."
+msgstr "Sjekkene kjøres lokalt i denne installasjonen. Resultatet er ikke en søkemotorrangeringsscore og innholdet endres aldri."
+
+#: admin/views/ai/sources.php:37
+msgid "Checks up to 10 links with a short timeout. This is the only action that contacts third-party sites, and only when you click it."
+msgstr "Sjekker opptil 10 lenker med kort tidsavbrudd. Dette er den eneste handlingen som kontakter tredjepartsnettsteder, og bare når du klikker på den."
+
+#: admin/views/ai/dashboard.php:72
+msgid "Checks: %1$d passed, %2$d warnings, %3$d failed, %4$d not checked."
+msgstr "Sjekker: %1$d bestått, %2$d advarsler, %3$d feilet, %4$d ikke sjekket."
+
+#: includes/Redirects/Importer.php:53
+msgid "Choose CSV or JSON as the import format."
+msgstr "Velg CSV eller JSON som importformat."
+
+#: admin/views/meta-box.php:185
+msgid "Choose a .json file with title, description and primary_keyword. Slug, related keywords and images are not changed. Review the fields and save the post."
+msgstr "Velg en .json-fil med title, description og primary_keyword. Slug, relaterte søkeord og bilder endres ikke. Gå gjennom feltene og lagre innlegget."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:584
+msgid "Choose a CSV or JSON file to import."
+msgstr "Velg en CSV- eller JSON-fil å importere."
+
+#: includes/Redirects/RuleValidator.php:71
+msgid "Choose a supported HTTP status code."
+msgstr "Velg en støttet HTTP-statuskode."
+
+#: includes/Redirects/RuleValidator.php:63
+msgid "Choose a supported match type."
+msgstr "Velg en støttet matchtype."
+
+#: includes/Redirects/RuleValidator.php:97
+msgid "Choose exact or contains to use a query string condition."
+msgstr "Velg Exact eller Contains for å bruke en spørringsstrengbetingelse."
+
+#: includes/Redirects/RuleValidator.php:78
+msgid "Choose how query strings are handled."
+msgstr "Velg hvordan spørringsstrenger håndteres."
+
+#: includes/Redirects/RuleValidator.php:87
+msgid "Choose how the incoming query string is matched."
+msgstr "Velg hvordan den innkommende spørringsstrengen matches."
+
+#: admin/views/help.php:81
+msgid "Choose the document analysed with “Document analysed”, then run the checks you need. The crawler check and the broken-link check contact the network only when you click their buttons; broken-link results are cached for one day."
+msgstr "Velg dokumentet som analyseres med «Dokument analysert» og kjør deretter sjekkene du trenger. Crawlersjekken og sjekken av ødelagte lenker kontakter nettverket bare når du klikker på knappene deres; resultater for ødelagte lenker bufres i én dag."
+
+#: admin/views/ai/visibility.php:51
+#: admin/views/ai/visibility.php:93
+#: admin/views/ai/visibility.php:105
+msgid "Citation"
+msgstr "Sitering"
+
+#: includes/AiSearch/Checks.php:283
+msgid "Cite primary or authoritative documentation where relevant. A domain is a signal, not proof of authority."
+msgstr "Siter primær eller autoritativ dokumentasjon der det er relevant. Et domene er et signal, ikke bevis på autoritet."
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:52
+msgid "Cited"
+msgstr "Sitert"
+
+#: admin/views/dashboard.php:198
+msgid "Clean"
+msgstr "Ren"
+
+#: admin/views/meta-box.php:356
+msgid "Clear author or byline information"
+msgstr "Tydelig informasjon om forfatter eller byline"
+
+#: admin/views/redirects/log.php:111
+msgid "Clear log"
+msgstr "Tøm loggen"
+
+#: admin/views/redirects/log.php:107
+msgid "Clear the entire 404 log? This cannot be undone."
+msgstr "Tømme hele 404-loggen? Dette kan ikke angres."
+
+#: admin/views/help.php:39
+msgid "Click “Save changes” on each settings page. The Overview then shows the configuration status and any warning that needs attention."
+msgstr "Klikk på «Lagre endringer» på hver innstillingsside. Oversikten viser deretter konfigurasjonsstatusen og eventuelle advarsler som trenger oppmerksomhet."
+
+#: includes/Admin/Assets.php:140
+msgid "Close"
+msgstr "Lukk"
+
+#: admin/views/partials/app-header.php:40
+#: admin/views/partials/sidebar.php:24
+#: admin/views/redirects/settings.php:222
+#: includes/Admin/Dashboard.php:226
+#: includes/Admin/Dashboard.php:328
+#: includes/Admin/SettingsPages.php:470
+#: includes/Admin/SettingsPages.php:525
+msgid "Compatibility"
+msgstr "Kompatibilitet"
+
+#: admin/views/setup.php:114
+#: includes/Admin/SettingsPages.php:537
+msgid "Compatibility - SeoMila edits and stores metadata but prints nothing; another plugin or the theme owns the output."
+msgstr "Kompatibilitet - SeoMila redigerer og lagrer metadata, men skriver ikke ut noe; en annen plugin eller temaet eier utskriften."
+
+#: admin/views/dashboard.php:192
+msgid "Competing output"
+msgstr "Konkurrerende utskrift"
+
+#: admin/views/ai/recommendations.php:19
+#: includes/AiSearch/Recommendations.php:188
+msgid "Completed"
+msgstr "Fullført"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:240
+msgid "Concrete data points such as years, numbers or units: %d."
+msgstr "Konkrete datapunkter som år, tall eller enheter: %d."
+
+#: admin/views/dashboard.php:97
+msgid "Configuration needs attention"
+msgstr "Konfigurasjonen trenger oppmerksomhet"
+
+#: admin/views/dashboard.php:42
+#: admin/views/dashboard.php:112
+#: admin/views/dashboard.php:134
+msgid "Configuration readiness"
+msgstr "Konfigurasjonsberedskap"
+
+#: admin/views/dashboard.php:125
+msgid "Configured checks"
+msgstr "Konfigurerte sjekker"
+
+#: includes/AiSearch/Checks.php:278
+msgid "Connect author or publisher to the content and link related internal pages."
+msgstr "Koble forfatter eller utgiver til innholdet og lenk til relaterte interne sider."
+
+#: admin/views/redirects/form.php:235
+msgid "Contains all condition parameters"
+msgstr "Inneholder alle betingelsesparametere"
+
+#: admin/views/ai/content.php:17
+#: includes/AiSearch/Admin/AiAdmin.php:105
+#: includes/AiSearch/Admin/AiAdmin.php:172
+msgid "Content Analyzer"
+msgstr "Innholdsanalysator"
+
+#: admin/views/content-seo.php:17
+#: admin/views/partials/primary-nav.php:30
+#: admin/views/partials/sidebar.php:38
+#: includes/Admin/Admin.php:107
+#: includes/Admin/Admin.php:108
+#: includes/Admin/Dashboard.php:325
+msgid "Content SEO"
+msgstr "Innholds-SEO"
+
+#: admin/views/meta-box.php:71
+msgid "Content analysis"
+msgstr "Innholdsanalyse"
+
+#: admin/views/ai/dashboard.php:118
+msgid "Content checks are measured on: %s"
+msgstr "Innholdssjekker måles på: %s"
+
+#: includes/AiSearch/Checks.php:260
+msgid "Content consistency"
+msgstr "Innholdskonsistens"
+
+#: includes/AiSearch/Checks.php:100
+msgid "Content freshness"
+msgstr "Innholdsferskhet"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:130
+msgid "Content is short, question headings are optional."
+msgstr "Innholdet er kort, spørsmålsoverskrifter er valgfrie."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:164
+msgid "Content is too short for a definition check."
+msgstr "Innholdet er for kort for en definisjonssjekk."
+
+#: includes/AiSearch/Checks.php:263
+#: includes/Editor/ContentAnalysis.php:606
+msgid "Content length"
+msgstr "Innholdslengde"
+
+#: includes/AiSearch/Checks.php:88
+msgid "Content quality"
+msgstr "Innholdskvalitet"
+
+#: includes/AiSearch/Checks.php:292
+msgid "Content recency"
+msgstr "Innholdets aktualitet"
+
+#: includes/AiSearch/Checks.php:80
+msgid "Content structure"
+msgstr "Innholdsstruktur"
+
+#: admin/views/dashboard.php:266
+msgid "Content type settings"
+msgstr "Innstillinger for innholdstype"
+
+#: admin/views/dashboard.php:256
+msgid "Content types"
+msgstr "Innholdstyper"
+
+#: includes/Admin/SettingsPages.php:241
+msgid "Content types and taxonomies"
+msgstr "Innholdstyper og taksonomier"
+
+#: admin/views/redirects/settings.php:32
+msgid "Control whether saved redirect rules are applied on the frontend. Redirects work independently of the metadata output mode."
+msgstr "Styrer om lagrede omdirigeringsregler brukes på frontend. Omdirigeringer fungerer uavhengig av utdata-modus for metadata."
+
+#: includes/Admin/Assets.php:128
+msgid "Copied to clipboard."
+msgstr "Kopiert til utklippstavlen."
+
+#: admin/views/dashboard.php:244
+msgid "Copy URL"
+msgstr "Kopier URL"
+
+#: includes/Admin/Assets.php:129
+msgid "Copy failed. Select the URL and copy it manually."
+msgstr "Kopiering mislyktes. Merk URL-en og kopier den manuelt."
+
+#: includes/Admin/Dashboard.php:164
+msgid "Core sitemap enabled with %d post types."
+msgstr "Kjernenettstedskart aktivert med %d innholdstyper."
+
+#: admin/views/ai/crawlers.php:112
+msgid "Crawler"
+msgstr "Crawler"
+
+#: includes/AiSearch/Admin/AiAdmin.php:104
+#: includes/AiSearch/Admin/AiAdmin.php:171
+msgid "Crawler Checker"
+msgstr "Crawlertest"
+
+#: admin/views/ai/crawlers.php:20
+msgid "Crawler check completed."
+msgstr "Crawlersjekken er fullført."
+
+#: includes/Admin/SettingsPages.php:602
+msgid "Crawler checks are cached for one hour, link checks for one day and the llms.txt probe for one hour."
+msgstr "Crawlersjekker bufres i én time, lenkesjekker i én dag og llms.txt-proben i én time."
+
+#: admin/views/ai/crawlers.php:106
+msgid "Crawler rules"
+msgstr "Crawlerregler"
+
+#: admin/views/redirects/log.php:202
+msgid "Create redirect"
+msgstr "Opprett omdirigering"
+
+#: admin/views/redirects/settings.php:170
+msgid "Create redirects automatically when slugs change"
+msgstr "Opprett omdirigeringer automatisk når slugger endres"
+
+#: admin/views/redirects/list.php:188
+msgid "Create your first redirect rule or import a CSV or JSON file."
+msgstr "Opprett din første omdirigeringsregel eller importer en CSV- eller JSON-fil."
+
+#: admin/views/redirects/import-export.php:226
+msgid "Create: %d"
+msgstr "Opprett: %d"
+
+#: includes/Redirects/Cli.php:203
+msgid "Created redirect rule #%d."
+msgstr "Opprettet omdirigeringsregel #%d."
+
+#: includes/AiSearch/Scoring.php:159
+msgid "Critical"
+msgstr "Kritisk"
+
+#: includes/AiSearch/Admin/AiAdmin.php:170
+msgid "Dashboard"
+msgstr "Dashbord"
+
+#: admin/views/settings.php:24
+msgid "Data kept on deactivate or uninstall"
+msgstr "Data beholdes ved deaktivering eller avinstallering"
+
+#: includes/Admin/SettingsPages.php:583
+msgid "Data on uninstall"
+msgstr "Data ved avinstallering"
+
+#: admin/views/settings.php:24
+msgid "Data removed on deactivate or uninstall"
+msgstr "Data fjernes ved deaktivering eller avinstallering"
+
+#: admin/views/redirects/settings.php:61
+msgid "Database table missing"
+msgstr "Databasetabell mangler"
+
+#: admin/views/redirects/settings.php:61
+msgid "Database table ready"
+msgstr "Databasetabellen er klar"
+
+#: admin/views/ai/visibility.php:39
+#: admin/views/ai/visibility.php:90
+msgid "Date"
+msgstr "Dato"
+
+#: includes/AiSearch/Checks.php:268
+msgid "Dates"
+msgstr "Datoer"
+
+#: admin/views/redirects/list.php:134
+#: admin/views/redirects/list.php:337
+msgid "Deactivate"
+msgstr "Deaktiver"
+
+#: admin/views/about.php:47
+msgid "Deactivation and uninstall keep data by default; when “Keep settings and metadata when SeoMila is deactivated or uninstalled” is off, either action removes SeoMila data. robots.txt and content are never modified automatically."
+msgstr "Deaktivering og avinstallering beholder data som standard; når «Behold innstillinger og metadata når SeoMila deaktiveres eller avinstalleres» er slått av, fjerner begge handlingene SeoMila-data. robots.txt og innhold endres aldri automatisk."
+
+#: admin/views/settings.php:42
+msgid "Deactivation or uninstall removes only SeoMila data when removal is enabled."
+msgstr "Deaktivering eller avinstallering fjerner bare SeoMila-data når fjerning er aktivert."
+
+#: admin/views/ai/crawlers.php:113
+#: admin/views/ai/crawlers.php:123
+msgid "Decision"
+msgstr "Beslutning"
+
+#: admin/views/meta-box.php:141
+#: admin/views/meta-box.php:158
+#: admin/views/term-meta-box.php:105
+#: admin/views/term-meta-box.php:115
+msgid "Default (inherit)"
+msgstr "Standard (arv)"
+
+#: admin/views/term-meta-box.php:173
+msgid "Default inherits the site rules."
+msgstr "Standard arver nettstedets regler."
+
+#: admin/views/term-meta-box.php:167
+msgid "Default inherits the site rules. Choose “noindex” to keep this term archive out of search results; it is also excluded from the sitemap when that option is enabled."
+msgstr "Standard arver nettstedets regler. Velg «noindex» for å holde dette termarkivet utenfor søkeresultater; det utelates også fra nettstedskartet når alternativet er aktivert."
+
+#: admin/views/setup.php:306
+#: includes/Admin/Dashboard.php:150
+#: includes/Admin/SettingsPages.php:326
+msgid "Default social image"
+msgstr "Standardbilde for sosiale medier"
+
+#: admin/views/social-schema.php:22
+msgid "Default social image and the structured data identity and nodes included in the JSON-LD graph. Only real site data is emitted."
+msgstr "Standardbilde for sosiale medier samt identiteten og nodene for strukturerte data som inngår i JSON-LD-grafen. Bare reelle nettstedsdata sendes ut."
+
+#: includes/AiSearch/Checks.php:240
+msgid "Define key terms in plain language the first time they appear."
+msgstr "Definer viktige begreper i klarspråk første gang de vises."
+
+#: includes/AiSearch/Checks.php:236
+msgid "Definitions"
+msgstr "Definisjoner"
+
+#: admin/views/ai/visibility.php:119
+#: admin/views/redirects/list.php:136
+#: admin/views/redirects/list.php:350
+#: admin/views/redirects/log.php:214
+msgid "Delete"
+msgstr "Slett"
+
+#: admin/views/redirects/log.php:101
+msgid "Delete selected"
+msgstr "Slett valgte"
+
+#: admin/views/redirects/log.php:97
+msgid "Delete the selected 404 log entries? This cannot be undone."
+msgstr "Slette de valgte oppføringene i 404-loggen? Dette kan ikke angres."
+
+#: admin/views/redirects/list.php:126
+msgid "Delete the selected redirect rules? This cannot be undone."
+msgstr "Slette de valgte omdirigeringsreglene? Dette kan ikke angres."
+
+#: admin/views/redirects/log.php:208
+msgid "Delete this 404 log entry?"
+msgstr "Slette denne oppføringen i 404-loggen?"
+
+#: admin/views/redirects/list.php:344
+msgid "Delete this redirect rule? This cannot be undone."
+msgstr "Slette denne omdirigeringsregelen? Dette kan ikke angres."
+
+#: includes/AiSearch/Checks.php:269
+msgid "Describe each image briefly in its ALT attribute."
+msgstr "Beskriv hvert bilde kort i ALT-attributtet."
+
+#: includes/AiSearch/Checks.php:284
+msgid "Describe the destination in the link text."
+msgstr "Beskriv målet i lenketeksten."
+
+#: admin/views/redirects/form.php:156
+#: admin/views/redirects/list.php:203
+#: admin/views/redirects/list.php:281
+msgid "Destination"
+msgstr "Destinasjon"
+
+#: admin/views/redirects/settings.php:212
+msgid "Destination loops and cycles are blocked on save and activation. Chains, overlapping rules, home page destinations and sources matching published content are reported as warnings."
+msgstr "Destinasjonsløkker og sykluser blokkeres ved lagring og aktivering. Kjeder, overlappende regler, destinasjoner til forsiden og kilder som samsvarer med publisert innhold rapporteres som advarsler."
+
+#: admin/views/redirects/import-export.php:57
+msgid "Detect automatically"
+msgstr "Oppdag automatisk"
+
+#: admin/views/dashboard.php:199
+msgid "Detected"
+msgstr "Oppdaget"
+
+#: admin/views/ai/entities.php:24
+msgid "Detected entity"
+msgstr "Oppdaget entitet"
+
+#: admin/views/ai/schema.php:24
+msgid "Detected nodes"
+msgstr "Oppdagede noder"
+
+#: admin/views/setup.php:122
+#: includes/Admin/SettingsPages.php:549
+msgid "Detected output sources"
+msgstr "Oppdagede utskriftskilder"
+
+#: includes/Admin/SettingsPages.php:572
+msgid "Detected sources are reported for information only. SeoMila never disables or deletes data of another plugin."
+msgstr "Oppdagede kilder rapporteres kun for informasjon. SeoMila deaktiverer eller sletter aldri data fra en annen plugin."
+
+#: admin/views/dashboard.php:82
+msgid "Detected: %s"
+msgstr "Oppdaget: %s"
+
+#: admin/views/ai/content.php:18
+msgid "Deterministic structure and quality checks for the selected document. The analyzer never changes the content and runs entirely on this installation."
+msgstr "Deterministiske struktur- og kvalitetssjekker for det valgte dokumentet. Analysatoren endrer aldri innholdet og kjører helt på denne installasjonen."
+
+#: includes/AiSearch/Checks.php:228
+msgid "Direct answers"
+msgstr "Direkte svar"
+
+#: admin/views/ai/llms.php:40
+#: admin/views/dashboard.php:232
+#: admin/views/partials/app-header.php:38
+#: admin/views/partials/sidebar.php:21
+#: includes/Admin/Dashboard.php:224
+#: includes/Admin/SettingsPages.php:468
+msgid "Disabled"
+msgstr "Deaktivert"
+
+#: admin/views/setup.php:115
+#: includes/Admin/SettingsPages.php:538
+msgid "Disabled - nothing is printed on the frontend."
+msgstr "Deaktivert - ingenting skrives ut på frontend."
+
+#: admin/views/redirects/import-export.php:283
+msgid "Discard preview"
+msgstr "Forkast forhåndsvisning"
+
+#: admin/views/ai/partials/document-selector.php:28
+msgid "Document analysed"
+msgstr "Dokument analysert"
+
+#: admin/views/ai/content.php:13
+msgid "Document selected."
+msgstr "Dokument valgt."
+
+#: admin/views/about.php:52
+msgid "Documentation is provided in readme.txt. The plugin is licensed under GPL-2.0-or-later."
+msgstr "Dokumentasjon finnes i readme.txt. Pluginen er lisensiert under GPL-2.0-or-later."
+
+#: admin/views/dashboard.php:154
+msgid "Done"
+msgstr "Ferdig"
+
+#: admin/views/redirects/import-export.php:191
+msgid "Download .htaccess or Nginx snippets for active, unscheduled exact and prefix rules without query conditions, including 410 and 451 responses. Regex rules, scheduled rules, query-conditioned rules and Nginx rules with 307/308 suffix capture are left to WordPress and listed as excluded in the file header. SeoMila never writes server files automatically; paste the snippet manually and keep a backup."
+msgstr "Last ned .htaccess- eller Nginx-utdrag for aktive, ikke-planlagte exact- og prefix-regler uten spørringsbetingelser, inkludert 410- og 451-svar. Regex-regler, planlagte regler, regler med spørringsbetingelser og Nginx-regler med suffiksoverføring 307/308 overlates til WordPress og listes som ekskludert i filhodet. SeoMila skriver aldri serverfiler automatisk; lim inn utdraget manuelt og ta sikkerhetskopi."
+
+#: admin/views/redirects/import-export.php:200
+msgid "Download .htaccess snippet"
+msgstr "Last ned .htaccess-utdrag"
+
+#: admin/views/redirects/import-export.php:209
+msgid "Download Nginx snippet"
+msgstr "Last ned Nginx-utdrag"
+
+#: includes/Redirects/Cli.php:441
+msgid "Dry run: %1$d create, %2$d update, %3$d skip, %4$d error."
+msgstr "Tørrkjøring: %1$d opprette, %2$d oppdatere, %3$d hoppe over, %4$d feil."
+
+#: includes/Editor/ContentAnalysis.php:522
+msgid "Duplicate ALT text: %d. Use unique descriptions for different images."
+msgstr "Duplisert ALT-tekst: %d. Bruk unike beskrivelser for forskjellige bilder."
+
+#: includes/Redirects/Importer.php:111
+msgid "Duplicate source and match type in the import file (first seen on row %d)."
+msgstr "Duplikat av kilde og matchtype i importfilen (først sett på rad %d)."
+
+#: includes/Redirects/CompetitorImporter.php:32
+msgid "EPS 301 Redirects"
+msgstr "EPS 301 Redirects"
+
+#: admin/views/redirects/settings.php:214
+msgid "Each matched rule increments a privacy-friendly hit counter and stores only the last hit UTC timestamp. No visitor IP address, user agent, referrer or query string is stored in hit statistics."
+msgstr "Hver samsvarende regel øker en personvernvennlig treffteller og lagrer bare UTC-tidsstempelet for siste treff. I treffstatistikken lagres ingen besøkendes IP-adresse, brukeragent, henviser eller spørringsstreng."
+
+#: admin/views/redirects/list.php:329
+msgid "Edit"
+msgstr "Rediger"
+
+#: admin/views/redirects/form.php:59
+msgid "Edit redirect rule"
+msgstr "Rediger omdirigeringsregel"
+
+#: admin/views/meta-box.php:351
+msgid "Editorial checklist"
+msgstr "Redaksjonell sjekkliste"
+
+#: admin/views/social-schema.php:47
+msgid "Empty fields are omitted from the graph, never invented."
+msgstr "Tomme felt utelates fra grafen og blir aldri funnet på."
+
+#: admin/views/setup.php:267
+#: includes/Admin/SettingsPages.php:399
+msgid "Empty means the site home URL."
+msgstr "Tomt betyr nettstedets hjem-URL."
+
+#: admin/views/help.php:92
+msgid "Enable it on the llms.txt screen and save, and make sure search engines are allowed to index the site in WordPress Settings → Reading."
+msgstr "Aktiver det på llms.txt-skjermen og lagre, og sørg for at søkemotorer har lov til å indeksere nettstedet under WordPress Innstillinger → Lesing."
+
+#: admin/views/redirects/settings.php:115
+msgid "Enable redirect rules on the frontend"
+msgstr "Aktiver omdirigeringsregler på frontend"
+
+#: includes/AiSearch/Checks.php:254
+msgid "Enable the WebSite node in the Schema settings."
+msgstr "Aktiver WebSite-noden i schema-innstillingene."
+
+#: includes/AiSearch/Checks.php:255
+msgid "Enable the article node and give the post type SEO fields."
+msgstr "Aktiver artikkel-noden og gi innholdstypen SEO-felt."
+
+#: includes/AiSearch/Checks.php:277
+msgid "Enable the identity node and keep the name identical to the visible name."
+msgstr "Aktiver identitetsnoden og hold navnet identisk med det synlige navnet."
+
+#: admin/views/ai/llms.php:40
+#: admin/views/dashboard.php:232
+msgid "Enabled"
+msgstr "Aktivert"
+
+#: admin/views/redirects/form.php:283
+msgid "End date and time"
+msgstr "Sluttdato og tid"
+
+#: includes/AiSearch/Checks.php:166
+msgid "Ensure the canonical link points to the page itself and uses the same scheme and host."
+msgstr "Sørg for at den kanoniske lenken peker til siden selv og bruker samme protokoll og vert."
+
+#: includes/Redirects/UrlValidator.php:144
+msgid "Enter a destination URL or choose 410 Gone as the status."
+msgstr "Skriv inn en destinasjons-URL eller velg 410 Gone som status."
+
+#: includes/Redirects/QueryCondition.php:42
+#: includes/Redirects/QueryCondition.php:68
+msgid "Enter a query string such as utm_source=newsletter."
+msgstr "Skriv inn en spørringsstreng, for eksempel utm_source=newsletter."
+
+#: includes/Redirects/RuleValidator.php:216
+msgid "Enter a regular expression pattern."
+msgstr "Skriv inn et mønster for regulært uttrykk."
+
+#: includes/Redirects/UrlValidator.php:51
+msgid "Enter a source path."
+msgstr "Skriv inn en kildebane."
+
+#: includes/Redirects/RuleValidator.php:339
+#: includes/Redirects/RuleValidator.php:355
+msgid "Enter a valid date and time, or leave the field empty."
+msgstr "Skriv inn en gyldig dato og tid, eller la feltet stå tomt."
+
+#: includes/Redirects/UrlValidator.php:169
+#: includes/Redirects/UrlValidator.php:253
+#: includes/Redirects/UrlValidator.php:303
+#: includes/Redirects/UrlValidator.php:309
+#: includes/Redirects/UrlValidator.php:351
+msgid "Enter a valid local path starting with / or a full http(s) URL."
+msgstr "Skriv inn en gyldig lokal bane som begynner med / eller en fullstendig http(s)-URL."
+
+#: includes/Redirects/QueryCondition.php:50
+msgid "Enter a valid query string."
+msgstr "Skriv inn en gyldig spørringsstreng."
+
+#: includes/Redirects/RuleValidator.php:235
+#: includes/Redirects/RuleValidator.php:241
+msgid "Enter a valid regular expression pattern."
+msgstr "Skriv inn et gyldig regulært uttrykk."
+
+#: includes/Redirects/UrlValidator.php:69
+#: includes/Redirects/UrlValidator.php:79
+#: includes/Redirects/UrlValidator.php:85
+msgid "Enter a valid site-relative path such as /old-page/."
+msgstr "Skriv inn en gyldig nettstedsrelativ bane, for eksempel /old-page/."
+
+#: includes/Redirects/Cli.php:651
+msgid "Enter at least one redirect rule ID."
+msgstr "Skriv inn minst én ID for en omdirigeringsregel."
+
+#: admin/views/ai/entities.php:14
+#: includes/AiSearch/Admin/AiAdmin.php:107
+#: includes/AiSearch/Admin/AiAdmin.php:174
+msgid "Entity Analysis"
+msgstr "Entitetsanalyse"
+
+#: includes/AiSearch/Checks.php:92
+msgid "Entity clarity"
+msgstr "Entitetstydelighet"
+
+#: includes/AiSearch/Checks.php:275
+msgid "Entity consistency"
+msgstr "Entitetskonsistens"
+
+#: includes/AiSearch/Checks.php:276
+msgid "Entity description"
+msgstr "Entitetsbeskrivelse"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:98
+msgid "Entity description: %s"
+msgstr "Entitetsbeskrivelse: %s"
+
+#: includes/AiSearch/Checks.php:274
+msgid "Entity in title"
+msgstr "Entitet i tittelen"
+
+#: includes/AiSearch/Checks.php:277
+msgid "Entity markup"
+msgstr "Entitetsmarkering"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:91
+msgid "Entity name occurrences in the content: %d."
+msgstr "Forekomster av entitetsnavnet i innholdet: %d."
+
+#: includes/AiSearch/Checks.php:278
+msgid "Entity relationships"
+msgstr "Entitetsrelasjoner"
+
+#: admin/views/ai/entities.php:45
+msgid "Entity relationships are read from the JSON-LD graph (publisher, author) and from internal links. Absence of a relationship is reported as a recommendation, not as an error."
+msgstr "Entitetsrelasjoner leses fra JSON-LD-grafen (utgiver, forfatter) og fra interne lenker. Fravær av en relasjon rapporteres som en anbefaling, ikke som en feil."
+
+#: admin/views/redirects/settings.php:185
+msgid "Entries not seen within this many days are removed by a daily WP-Cron cleanup (1-365)."
+msgstr "Oppføringer som ikke er sett på dette antallet dager, fjernes av en daglig WP-Cron-opprydding (1-365)."
+
+#: admin/views/redirects/import-export.php:229
+msgid "Errors: %d"
+msgstr "Feil: %d"
+
+#: admin/views/dashboard.php:27
+#: admin/views/setup.php:50
+msgid "Essential SEO for this site: metadata, social tags, structured data, sitemap and local content analysis."
+msgstr "Viktig SEO for dette nettstedet: metadata, sosiale tagger, strukturerte data, nettstedskart og lokal innholdsanalyse."
+
+#: admin/views/ai/dashboard.php:176
+msgid "Every recommendation comes from a measured check and explains what to change; nothing is applied automatically."
+msgstr "Hver anbefaling kommer fra en målt sjekk og forklarer hva som skal endres; ingenting brukes automatisk."
+
+#: admin/views/about.php:44
+msgid "Everything runs locally: no accounts, no external services, no tracking, no AI APIs and no scraping."
+msgstr "Alt kjører lokalt: ingen kontoer, ingen eksterne tjenester, ingen sporing, ingen AI-API-er og ingen skraping."
+
+#: admin/views/redirects/list.php:44
+#: admin/views/redirects/list.php:163
+#: includes/Redirects/RuleDiagnostics.php:330
+msgid "Exact"
+msgstr "Eksakt"
+
+#: admin/views/redirects/form.php:127
+msgid "Exact matches one path. Prefix matches the path itself and every path below it on a segment boundary, so /old does not match /older. Regex rules run only when no exact rule and no longer prefix rule matches."
+msgstr "Exact samsvarer med én bane. Prefix samsvarer med banen og alle baner under den på en segmentgrense, så /old samsvarer ikke med /older. Regex-regler kjøres bare når ingen exact-regel og ingen lengre prefix-regel samsvarer."
+
+#: admin/views/redirects/form.php:122
+msgid "Exact path"
+msgstr "Eksakt bane"
+
+#: admin/views/redirects/form.php:234
+msgid "Exact query string match"
+msgstr "Eksakt samsvar for spørringsstreng"
+
+#: admin/views/redirects/form.php:201
+msgid "Example: with source /old-blog/, destination /blog/ and this option on, /old-blog/vest/ redirects to /blog/vest/. Leave it off to send every matching path to the same destination."
+msgstr "Eksempel: med kilde /old-blog/, destinasjon /blog/ og dette alternativet på, omdirigeres /old-blog/vest/ til /blog/vest/. La det stå av for å sende alle samsvarende baner til samme destinasjon."
+
+#: admin/views/setup.php:203
+#: includes/Admin/SettingsPages.php:304
+msgid "Exclude noindex content"
+msgstr "Utelat noindex-innhold"
+
+#: admin/views/redirects/import-export.php:65
+msgid "Existing rules"
+msgstr "Eksisterende regler"
+
+#: admin/views/redirects/list.php:158
+#: admin/views/redirects/list.php:224
+msgid "Expired"
+msgstr "Utløpt"
+
+#: admin/views/redirects/import-export.php:113
+msgid "Export format"
+msgstr "Eksportformat"
+
+#: admin/views/redirects/import-export.php:96
+#: admin/views/redirects/import-export.php:126
+msgid "Export rules"
+msgstr "Eksporter regler"
+
+#: includes/Redirects/Cli.php:493
+msgid "Exported %d redirect rules."
+msgstr "Eksporterte %d omdirigeringsregler."
+
+#: admin/views/redirects/list.php:289
+msgid "External"
+msgstr "Ekstern"
+
+#: admin/views/redirects/form.php:173
+msgid "External destination (another domain)"
+msgstr "Ekstern destinasjon (annet domene)"
+
+#: includes/AiSearch/Checks.php:281
+#: includes/Editor/ContentAnalysis.php:559
+#: includes/Editor/ContentAnalysis.php:567
+msgid "External links"
+msgstr "Eksterne lenker"
+
+#: includes/Editor/ContentAnalysis.php:562
+msgid "External links in the content: %d."
+msgstr "Eksterne lenker i innholdet: %d."
+
+#: includes/AiSearch/Content/SourceChecker.php:77
+msgid "External links: %d."
+msgstr "Eksterne lenker: %d."
+
+#: admin/views/ai/llms.php:88
+#: admin/views/setup.php:330
+msgid "Extra documentation pages"
+msgstr "Ekstra dokumentasjonssider"
+
+#: admin/views/meta-box.php:357
+msgid "Facts backed by trustworthy sources when needed"
+msgstr "Fakta støttet av pålitelige kilder når det trengs"
+
+#: includes/AiSearch/Checks.php:266
+msgid "Factual signals"
+msgstr "Faktasignaler"
+
+#: admin/views/meta-box.php:251
+msgid "Falls back to the featured image, then to the default social image from the settings."
+msgstr "Fallback til det utvalgte bildet, deretter standardbildet for sosiale medier fra innstillingene."
+
+#: includes/Editor/MetaBox.php:210
+msgid "Fields updated. Review the content and save the post."
+msgstr "Feltene er oppdatert. Gå gjennom innholdet og lagre innlegget."
+
+#: admin/views/redirects/import-export.php:53
+msgid "File format"
+msgstr "Filformat"
+
+#: includes/Editor/MetaBox.php:209
+msgid "File loaded. Click Apply to fill the fields."
+msgstr "Filen er lastet. Klikk på Bruk for å fylle ut feltene."
+
+#: includes/AiSearch/Checks.php:257
+msgid "Fill the missing properties, or remove the node if the data does not exist."
+msgstr "Fyll ut de manglende egenskapene, eller fjern noden hvis dataene ikke finnes."
+
+#: admin/views/redirects/list.php:174
+#: admin/views/redirects/log.php:132
+msgid "Filter"
+msgstr "Filtrer"
+
+#: admin/views/redirects/list.php:167
+msgid "Filter by HTTP status"
+msgstr "Filtrer etter HTTP-status"
+
+#: admin/views/redirects/list.php:160
+msgid "Filter by match type"
+msgstr "Filtrer etter matchtype"
+
+#: admin/views/redirects/list.php:152
+msgid "Filter by status"
+msgstr "Filtrer etter status"
+
+#: admin/views/ai/recommendations.php:41
+msgid "Filter recommendations by status"
+msgstr "Filtrer anbefalinger etter status"
+
+#: admin/views/setup.php:369
+msgid "Finish setup"
+msgstr "Fullfør oppsettet"
+
+#: admin/views/redirects/log.php:186
+msgid "First seen: %s"
+msgstr "Først sett: %s"
+
+#: includes/AiSearch/Checks.php:150
+msgid "Fix the server or redirect issue so crawlers receive a 2xx response."
+msgstr "Fiks server- eller omdirigeringsproblemet slik at crawlere får et 2xx-svar."
+
+#: admin/views/help.php:50
+#: admin/views/meta-box.php:319
+#: includes/Editor/ContentAnalysis.php:393
+msgid "Focus keyword"
+msgstr "Fokusnøkkelord"
+
+#: includes/Editor/ContentAnalysis.php:406
+#: includes/Editor/ContentAnalysis.php:408
+#: includes/Editor/ContentAnalysis.php:410
+#: includes/Editor/ContentAnalysis.php:414
+#: includes/Editor/ContentAnalysis.php:426
+msgid "Focus keyword density"
+msgstr "Tetthet for fokusnøkkelord"
+
+#: includes/Editor/ContentAnalysis.php:401
+msgid "Focus keyword in the SEO title"
+msgstr "Fokusnøkkelord i SEO-tittelen"
+
+#: includes/Editor/ContentAnalysis.php:403
+msgid "Focus keyword in the content"
+msgstr "Fokusnøkkelord i innholdet"
+
+#: includes/Editor/ContentAnalysis.php:402
+msgid "Focus keyword in the meta description"
+msgstr "Fokusnøkkelord i metabeskrivelsen"
+
+#: includes/Editor/ContentAnalysis.php:397
+msgid "Focus keyword: %s"
+msgstr "Fokusnøkkelord: %s"
+
+#: admin/views/redirects/list.php:306
+msgid "From: %s"
+msgstr "Fra: %s"
+
+#: admin/views/redirects/settings.php:106
+msgid "Frontend"
+msgstr "Frontend"
+
+#: includes/Admin/SettingsPages.php:600
+msgid "Frontend output enqueues no plugin CSS or JavaScript."
+msgstr "Frontend-utskriften laster ingen CSS eller JavaScript fra pluginen."
+
+#: admin/views/about.php:46
+msgid "Frontend output is controlled by one mode: Active, Compatibility or Disabled. Compatibility keeps another theme or plugin in charge without duplicate tags."
+msgstr "Frontend-utskriften styres av én modus: Aktiv, Kompatibilitet eller Deaktivert. Kompatibilitet lar et annet tema eller en annen plugin ta ansvar uten dupliserte tagger."
+
+#: admin/views/redirects/settings.php:58
+msgid "Frontend redirects disabled"
+msgstr "Omdirigeringer på frontend er deaktivert"
+
+#: admin/views/redirects/settings.php:58
+msgid "Frontend redirects enabled"
+msgstr "Omdirigeringer på frontend er aktivert"
+
+#: admin/views/about.php:19
+msgid "GPL-2.0-or-later"
+msgstr "GPL-2.0-or-later"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:38
+msgid "Gemini"
+msgstr "Gemini"
+
+#: includes/Admin/Dashboard.php:124
+msgid "Generated titles keep the post title."
+msgstr "Genererte titler beholder innleggets tittel."
+
+#: admin/views/ai/llms.php:50
+msgid "Generated: %1$s, %2$d bytes."
+msgstr "Generert: %1$s, %2$d byte."
+
+#: includes/AiSearch/Content/SourceChecker.php:100
+msgid "Generic link texts such as \"click here\": %d."
+msgstr "Generiske lenketekster som «klikk her»: %d."
+
+#: includes/Editor/ContentAnalysis.php:589
+msgid "Generic or empty link text: %d. Use descriptive link text instead of phrases like \"click here\" or \"read more\"."
+msgstr "Generisk eller tom lenketekst: %d. Bruk beskrivende lenketekst i stedet for fraser som «klikk her» eller «les mer»."
+
+#: includes/AiSearch/Scoring.php:155
+msgid "Good"
+msgstr "Bra"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:41
+msgid "Google AI Overviews"
+msgstr "Googles AI-oversikter"
+
+#: includes/AiSearch/Checks.php:43
+msgid "Google search crawler."
+msgstr "Googles søkcrawler."
+
+#: includes/AiSearch/Checks.php:180
+#: includes/Editor/ContentAnalysis.php:440
+#: includes/Editor/ContentAnalysis.php:445
+msgid "H1 heading"
+msgstr "H1-overskrift"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:46
+msgid "H1 headings found: %d."
+msgstr "H1-overskrifter funnet: %d."
+
+#: admin/views/redirects/form.php:137
+#: admin/views/redirects/list.php:204
+#: admin/views/redirects/list.php:293
+msgid "HTTP status"
+msgstr "HTTP-status"
+
+#: includes/AiSearch/Checks.php:188
+#: includes/Editor/ContentAnalysis.php:441
+#: includes/Editor/ContentAnalysis.php:717
+#: includes/Editor/ContentAnalysis.php:724
+#: includes/Editor/ContentAnalysis.php:728
+#: includes/Editor/ContentAnalysis.php:734
+msgid "Heading hierarchy"
+msgstr "Overskriftshierarki"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:71
+msgid "Heading levels are consistent across %d headings."
+msgstr "Overskriftsnivåene er konsistente på tvers av %d overskrifter."
+
+#: includes/Editor/ContentAnalysis.php:734
+msgid "Heading levels follow a logical order."
+msgstr "Overskriftsnivåene følger en logisk rekkefølge."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:69
+msgid "Heading levels skip a step or start deeper than H2."
+msgstr "Overskriftsnivåene hopper over et trinn eller starter dypere enn H2."
+
+#: includes/AiSearch/Checks.php:191
+msgid "Heading levels skip a step or start too deep."
+msgstr "Overskriftsnivåene hopper over et trinn eller starter for dypt."
+
+#: includes/Editor/ContentAnalysis.php:724
+msgid "Heading levels skip a step, for example H2 followed by H4."
+msgstr "Overskriftsnivåene hopper over et trinn, for eksempel H2 etterfulgt av H4."
+
+#: admin/views/help.php:11
+#: admin/views/partials/sidebar.php:63
+#: includes/Admin/Admin.php:148
+#: includes/Admin/Dashboard.php:329
+msgid "Help"
+msgstr "Hjelp"
+
+#: admin/views/settings.php:60
+msgid "Help - beginner guide, JSON import and troubleshooting"
+msgstr "Hjelp - nybegynnerguide, JSON-import og feilsøking"
+
+#: admin/views/partials/sidebar.php:114
+#: admin/views/settings.php:48
+msgid "Help and information"
+msgstr "Hjelp og informasjon"
+
+#: admin/views/content-seo.php:65
+#: admin/views/partials/sidebar.php:121
+msgid "Help page"
+msgstr "Hjelpeside"
+
+#: admin/views/ai/partials/check-table.php:64
+msgid "Heuristic"
+msgstr "Heuristisk"
+
+#: admin/views/ai/partials/check-table.php:82
+msgid "Heuristic checks are deterministic rules, not truth verification. Unavailable checks mean \"not applicable or not measurable\" and are excluded from the score."
+msgstr "Heuristiske sjekker er deterministiske regler, ikke sannhetsverifisering. Utilgjengelige sjekker betyr «ikke aktuelt eller ikke målbart» og utelates fra poengsummen."
+
+#: admin/views/ai/dashboard.php:204
+msgid "Heuristic: a deterministic content rule, labelled as a heuristic and never presented as truth verification."
+msgstr "Heuristisk: en deterministisk innholdsregel, merket som heuristisk og aldri presentert som sannhetsverifisering."
+
+#: includes/AiSearch/Recommendations.php:171
+msgid "High"
+msgstr "Høy"
+
+#: admin/views/redirects/list.php:206
+#: admin/views/redirects/list.php:318
+#: admin/views/redirects/log.php:147
+#: admin/views/redirects/log.php:193
+msgid "Hits"
+msgstr "Treff"
+
+#: includes/Schema/Breadcrumb.php:35
+msgid "Home"
+msgstr "Hjem"
+
+#: includes/AiSearch/Checks.php:146
+msgid "Homepage response"
+msgstr "Svar fra hjemmesiden"
+
+#: admin/views/meta-box.php:311
+msgid "How content analysis works"
+msgstr "Slik fungerer innholdsanalysen"
+
+#: admin/views/about.php:41
+msgid "How it works"
+msgstr "Slik fungerer det"
+
+#: admin/views/redirects/import-export.php:293
+msgid "How redirects are served"
+msgstr "Hvordan omdirigeringer leveres"
+
+#: admin/views/redirects/settings.php:208
+msgid "How redirects work"
+msgstr "Slik fungerer omdirigeringer"
+
+#: admin/views/ai/dashboard.php:184
+msgid "How the score works"
+msgstr "Slik fungerer poengsummen"
+
+#: admin/views/ai/schema.php:34
+#: admin/views/ai/schema.php:42
+msgid "Identifier"
+msgstr "Identifikator"
+
+#: includes/AiSearch/Checks.php:253
+msgid "Identity node"
+msgstr "Identitetsnode"
+
+#: includes/Admin/Dashboard.php:144
+msgid "Identity: %s."
+msgstr "Identitet: %s."
+
+#: admin/views/social-schema.php:25
+msgid "Identity: Organization"
+msgstr "Identitet: Organisasjon"
+
+#: admin/views/social-schema.php:25
+msgid "Identity: Person"
+msgstr "Identitet: Person"
+
+#: admin/views/help.php:82
+msgid "If you want /llms.txt, open AI Search → llms.txt, enable “Serve /llms.txt” and save; the page lists only public content. The score on the dashboard is an internal diagnostic, not a ranking or citation promise."
+msgstr "Hvis du vil ha /llms.txt, åpner du AI-søk → llms.txt, aktiverer «Tilby /llms.txt» og lagrer; siden viser bare offentlig innhold. Poengsummen på dashbordet er en intern diagnose, ikke et løfte om rangering eller sitering."
+
+#: admin/views/redirects/form.php:216
+msgid "Ignore incoming query string"
+msgstr "Ignorer innkommende spørringsstreng"
+
+#: admin/views/ai/recommendations.php:20
+#: includes/AiSearch/Recommendations.php:190
+msgid "Ignored"
+msgstr "Ignorert"
+
+#: includes/AiSearch/Checks.php:269
+#: includes/Editor/ContentAnalysis.php:458
+#: includes/Editor/ContentAnalysis.php:465
+#: includes/Editor/ContentAnalysis.php:477
+msgid "Image ALT attributes"
+msgstr "ALT-attributter for bilder"
+
+#: includes/Editor/ContentAnalysis.php:489
+#: includes/Editor/ContentAnalysis.php:496
+#: includes/Editor/ContentAnalysis.php:507
+#: includes/Editor/ContentAnalysis.php:518
+#: includes/Editor/ContentAnalysis.php:529
+#: includes/Editor/ContentAnalysis.php:540
+msgid "Image ALT quality"
+msgstr "Kvalitet på ALT-tekst for bilder"
+
+#: includes/Editor/ContentAnalysis.php:542
+msgid "Image ALT text looks descriptive."
+msgstr "ALT-teksten for bildene ser beskrivende ut."
+
+#: admin/views/meta-box.php:241
+#: admin/views/term-meta-box.php:126
+#: includes/Admin/Components.php:277
+msgid "Image selected"
+msgstr "Bilde valgt"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:283
+msgid "Images without ALT text: %1$d of %2$d."
+msgstr "Bilder uten ALT-tekst: %1$d av %2$d."
+
+#: admin/views/redirects/import-export.php:23
+#: admin/views/redirects/list.php:115
+#: includes/Redirects/Admin/RedirectsAdmin.php:225
+msgid "Import / Export"
+msgstr "Import / Eksport"
+
+#: admin/views/meta-box.php:171
+msgid "Import SEO JSON"
+msgstr "Importer SEO JSON"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:166
+msgid "Import and export redirects"
+msgstr "Importer og eksporter omdirigeringer"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1151
+#: includes/Redirects/Cli.php:457
+msgid "Import finished: %1$d created, %2$d updated, %3$d skipped, %4$d blocked."
+msgstr "Importen er fullført: %1$d opprettet, %2$d oppdatert, %3$d hoppet over, %4$d blokkert."
+
+#: admin/views/redirects/import-export.php:135
+msgid "Import from other plugins"
+msgstr "Importer fra andre utvidelser"
+
+#: admin/views/redirects/import-export.php:223
+msgid "Import preview"
+msgstr "Importforhåndsvisning"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1094
+msgid "Import preview is ready. Review the results below before applying."
+msgstr "Importforhåndsvisningen er klar. Se gjennom resultatene nedenfor før du bruker den."
+
+#: admin/views/redirects/import-export.php:37
+msgid "Import rules"
+msgstr "Importer regler"
+
+#: includes/AiSearch/Checks.php:239
+msgid "Important terms are not defined in the content."
+msgstr "Viktige begreper er ikke definert i innholdet."
+
+#: admin/views/help.php:60
+msgid "In the “SeoMila SEO” box, click “Import SEO JSON”, choose a .json file up to 512 KB, then click “Apply to fields”. The file is read in your browser and nothing is uploaded. Review the filled fields and save the post."
+msgstr "I boksen «SeoMila SEO» klikker du på «Importer SEO JSON», velger en .json-fil på opptil 512 KB og klikker deretter på «Bruk på felt». Filen leses i nettleseren din og ingenting lastes opp. Gå gjennom de fylte feltene og lagre innlegget."
+
+#: admin/views/redirects/list.php:156
+#: admin/views/redirects/list.php:222
+msgid "Inactive"
+msgstr "Inaktiv"
+
+#: admin/views/redirects/form.php:314
+msgid "Inactive rules stay in the list but are not applied on the frontend."
+msgstr "Inaktive regler blir i listen, men brukes ikke på frontend."
+
+#: includes/Admin/SettingsPages.php:449
+msgid "Include in the graph"
+msgstr "Inkluder i grafen"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:238
+msgid "Inconsistencies: %s."
+msgstr "Uoverensstemmelser: %s."
+
+#: admin/views/dashboard.php:75
+#: admin/views/partials/sidebar.php:137
+msgid "Indexing allowed"
+msgstr "Indeksering tillatt"
+
+#: admin/views/dashboard.php:75
+#: admin/views/partials/sidebar.php:137
+msgid "Indexing discouraged"
+msgstr "Indeksering frarådes"
+
+#: admin/views/dashboard.php:221
+msgid "Inspect detection"
+msgstr "Inspiser oppdagelse"
+
+#: includes/Editor/ContentAnalysis.php:550
+msgid "Internal links"
+msgstr "Interne lenker"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:155
+msgid "Internal links connect the content to the site."
+msgstr "Interne lenker kobler innholdet til nettstedet."
+
+#: includes/Editor/ContentAnalysis.php:553
+msgid "Internal links in the content: %d."
+msgstr "Interne lenker i innholdet: %d."
+
+#: includes/AiSearch/Content/SourceChecker.php:81
+msgid "Internal links: %d."
+msgstr "Interne lenker: %d."
+
+#: admin/views/redirects/form.php:333
+msgid "Internal note for colleagues. Not shown on the frontend."
+msgstr "Intern merknad for kolleger. Vises ikke på frontend."
+
+#: includes/AiSearch/Checks.php:282
+msgid "Internal references"
+msgstr "Interne referanser"
+
+#: includes/AiSearch/Checks.php:264
+msgid "Intro clarity"
+msgstr "Introduksjonstydelighet"
+
+#: includes/AiSearch/Checks.php:196
+msgid "Introduction"
+msgstr "Introduksjon"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:80
+msgid "Introduction: %d words before the first subheading."
+msgstr "Introduksjon: %d ord før første underoverskrift."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:84
+msgid "Introduction: %d words; aim for at least 25."
+msgstr "Introduksjon: %d ord; sikt på minst 25."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:182
+msgid "Invalid URLs: %s."
+msgstr "Ugyldige URL-er: %s."
+
+#: admin/views/ai/partials/check-table.php:22
+#: admin/views/ai/recommendations.php:72
+#: admin/views/ai/recommendations.php:83
+msgid "Issue"
+msgstr "Problem"
+
+#: admin/views/redirects/import-export.php:59
+msgid "JSON"
+msgstr "JSON"
+
+#: admin/views/redirects/import-export.php:118
+msgid "JSON (backup and restore)"
+msgstr "JSON (sikkerhetskopi og gjenoppretting)"
+
+#: includes/AiSearch/Checks.php:252
+msgid "JSON-LD syntax"
+msgstr "JSON-LD-syntaks"
+
+#: includes/Admin/SettingsPages.php:585
+msgid "Keep settings and metadata when SeoMila is deactivated or uninstalled"
+msgstr "Behold innstillinger og metadata når SeoMila deaktiveres eller avinstalleres"
+
+#: admin/views/ai/crawlers.php:54
+msgid "Last check: %s"
+msgstr "Siste sjekk: %s"
+
+#: admin/views/redirects/list.php:322
+msgid "Last hit: %s"
+msgstr "Siste treff: %s"
+
+#: admin/views/dashboard.php:286
+msgid "Last manual analysis: %s"
+msgstr "Siste manuelle analyse: %s"
+
+#: admin/views/ai/dashboard.php:96
+msgid "Last manual run: %s"
+msgstr "Siste manuelle kjøring: %s"
+
+#: includes/AiSearch/Checks.php:291
+msgid "Last modified date"
+msgstr "Sist endret dato"
+
+#: admin/views/ai/llms.php:64
+msgid "Last probe: HTTP %1$d, %2$s, %3$d bytes."
+msgstr "Siste probe: HTTP %1$d, %2$s, %3$d byte."
+
+#: admin/views/redirects/log.php:148
+#: admin/views/redirects/log.php:196
+msgid "Last seen"
+msgstr "Sist sett"
+
+#: admin/views/meta-box.php:367
+msgid "Last updated: %s"
+msgstr "Sist oppdatert: %s"
+
+#: admin/views/redirects/form.php:288
+msgid "Leave both fields empty to keep the rule active whenever it is enabled. Times use the site timezone. Before the start time the rule is scheduled; after the end time it is expired and inactive on the frontend. Inactive rules are never applied."
+msgstr "La begge feltene stå tomme for å holde regelen aktiv så lenge den er aktivert. Tider bruker nettstedets tidssone. Før starttiden er regelen planlagt; etter sluttiden er den utløpt og inaktiv i frontend. Inaktive regler brukes aldri."
+
+#: admin/views/meta-box.php:130
+msgid "Leave empty to keep the post permalink as the canonical URL."
+msgstr "La stå tomt for å beholde innleggets permalenke som kanonisk URL."
+
+#: admin/views/setup.php:237
+#: includes/Admin/SettingsPages.php:361
+msgid "Leave empty to omit the Organization node."
+msgstr "La stå tomt for å utelate Organisasjon-noden."
+
+#: admin/views/meta-box.php:205
+msgid "Leave empty to use the default SEO title."
+msgstr "La stå tomt for å bruke standard SEO-tittel."
+
+#: admin/views/meta-box.php:221
+msgid "Leave empty to use the default meta description."
+msgstr "La stå tomt for å bruke standard metabeskrivelse."
+
+#: admin/views/meta-box.php:112
+msgid "Leave empty to use the excerpt or the generated content summary."
+msgstr "La stå tomt for å bruke utdraget eller den genererte innholdssammendraget."
+
+#: admin/views/meta-box.php:93
+msgid "Leave empty to use the generated title. Supported placeholders come from the title template in the settings."
+msgstr "La stå tomt for å bruke den genererte tittelen. Støttede plassholdere kommer fra tittelmalen i innstillingene."
+
+#: admin/views/term-meta-box.php:161
+msgid "Leave empty to use the term archive URL."
+msgstr "La stå tomt for å bruke termarkivets URL."
+
+#: admin/views/term-meta-box.php:155
+msgid "Leave empty to use the term description or the configured fallback."
+msgstr "La stå tomt for å bruke termbeskrivelsen eller den konfigurerte fallbacken."
+
+#: admin/views/term-meta-box.php:149
+msgid "Leave empty to use the term name through the title template."
+msgstr "La stå tomt for å bruke termnavnet via tittelmalen."
+
+#: admin/views/setup.php:208
+#: includes/Admin/SettingsPages.php:306
+msgid "Leave noindex posts and terms out of the sitemap"
+msgstr "Utelat noindex-innlegg og termer fra nettstedskartet"
+
+#: admin/views/ai/sources.php:13
+msgid "Link check completed."
+msgstr "Lenkesjekken er fullført."
+
+#: includes/AiSearch/Checks.php:282
+msgid "Link related pages on the site."
+msgstr "Lenk til relaterte sider på nettstedet."
+
+#: includes/Editor/ContentAnalysis.php:578
+#: includes/Editor/ContentAnalysis.php:585
+#: includes/Editor/ContentAnalysis.php:596
+msgid "Link text"
+msgstr "Lenketekst"
+
+#: includes/Editor/ContentAnalysis.php:598
+msgid "Link text is descriptive."
+msgstr "Lenketeksten er beskrivende."
+
+#: includes/AiSearch/Checks.php:284
+msgid "Link text quality"
+msgstr "Lenketekstkvalitet"
+
+#: includes/AiSearch/Checks.php:286
+msgid "Link the original source instead of a summary of it."
+msgstr "Lenk til originalkilden i stedet for et sammendrag av den."
+
+#: includes/AiSearch/Content/SourceChecker.php:149
+msgid "Links checked: %d, no 404 or 410 responses."
+msgstr "Lenker sjekket: %d, ingen 404- eller 410-svar."
+
+#: includes/AiSearch/Content/SourceChecker.php:145
+msgid "Links returning 404 or 410: %d."
+msgstr "Lenker som returnerer 404 eller 410: %d."
+
+#: includes/AiSearch/Content/SourceChecker.php:90
+msgid "Links to well-known documentation or research: %d."
+msgstr "Lenker til kjent dokumentasjon eller forskning: %d."
+
+#: includes/AiSearch/Checks.php:212
+msgid "Lists and tables"
+msgstr "Lister og tabeller"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:123
+msgid "Lists: %1$d, tables: %2$d."
+msgstr "Lister: %1$d, tabeller: %2$d."
+
+#: admin/views/meta-box.php:338
+msgid "Loading local checks…"
+msgstr "Laster lokale sjekker…"
+
+#: admin/views/redirects/settings.php:151
+msgid "Log frontend 404 requests"
+msgstr "Logg 404-forespørsler i frontend"
+
+#: admin/views/redirects/settings.php:181
+msgid "Log retention (days)"
+msgstr "Loggoppbevaring (dager)"
+
+#: admin/views/redirects/log.php:40
+msgid "Logged URLs: %d"
+msgstr "Loggede URL-er: %d"
+
+#: admin/views/redirects/log.php:231
+msgid "Logged paths: %1$d, total hits: %2$d."
+msgstr "Loggede baner: %1$d, treff totalt: %2$d."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:119
+msgid "Long content without lists or tables."
+msgstr "Langt innhold uten lister eller tabeller."
+
+#: includes/AiSearch/Recommendations.php:175
+msgid "Low"
+msgstr "Lav"
+
+#: includes/AiSearch/Checks.php:120
+msgid "Make sure /robots.txt returns 200 with plain text. SeoMila never modifies the file."
+msgstr "Sørg for at /robots.txt returnerer 200 med ren tekst. SeoMila endrer aldri filen."
+
+#: includes/AiSearch/Checks.php:260
+msgid "Make sure headline, dates and image describe the real page."
+msgstr "Sørg for at overskrift, datoer og bilde beskriver den reelle siden."
+
+#: includes/AiSearch/Checks.php:142
+msgid "Make sure the WordPress sitemap is enabled and reachable, and that robots.txt points to it."
+msgstr "Sørg for at WordPress-nettstedskartet er aktivert og tilgjengelig, og at robots.txt peker til det."
+
+#: admin/views/redirects/list.php:55
+msgid "Manage permanent and temporary redirects, 410 and 451 responses, scheduled rules and import or export rule sets. Rules are matched by path before WordPress core redirects."
+msgstr "Administrer permanente og midlertidige omdirigeringer, 410- og 451-svar, planlagte regler og importer eller eksporter regelsett. Regler matches etter bane før WordPress-kjernens omdirigeringer."
+
+#: admin/views/ai/partials/check-table.php:64
+msgid "Manual"
+msgstr "Manuell"
+
+#: admin/views/dashboard.php:287
+msgid "Manual analysis has not run yet."
+msgstr "Manuell analyse har ikke kjørt ennå."
+
+#: admin/views/ai/visibility.php:22
+msgid "Manual tracking of AI citations. SeoMila has no access to private AI indexes and does not scrape any AI platform; every record is entered by an administrator."
+msgstr "Manuell sporing av AI-siteringer. SeoMila har ingen tilgang til private AI-indekser og skraper ingen AI-plattform; hver registrering legges inn av en administrator."
+
+#: admin/views/dashboard.php:296
+msgid "Manual visibility records: %d"
+msgstr "Manuelle synlighetsregistreringer: %d"
+
+#: admin/views/redirects/list.php:202
+#: admin/views/redirects/list.php:272
+msgid "Match"
+msgstr "Matching"
+
+#: admin/views/redirects/form.php:118
+msgid "Match type"
+msgstr "Matchtype"
+
+#: admin/views/ai/crawlers.php:114
+#: admin/views/ai/crawlers.php:132
+msgid "Matching rule"
+msgstr "Matchende regel"
+
+#: admin/views/redirects/import-export.php:48
+msgid "Maximum file size: 1 MB. Maximum rows: 1000. CSV files may use comma or semicolon delimiters."
+msgstr "Maksimal filstørrelse: 1 MB. Maksimalt antall rader: 1000. CSV-filer kan bruke komma eller semikolon som skilletegn."
+
+#: admin/views/redirects/settings.php:190
+msgid "Maximum log rows"
+msgstr "Maksimalt antall loggrader"
+
+#: admin/views/ai/crawlers.php:115
+#: admin/views/ai/crawlers.php:139
+msgid "Meaning"
+msgstr "Betydning"
+
+#: admin/views/ai/dashboard.php:60
+msgid "Measured weight: %1$d%% of %2$d%%. Unchecked categories are excluded from the score instead of being counted as pass."
+msgstr "Målt vekt: %1$d%% av %2$d%%. Usjekkede kategorier utelates fra poengsummen i stedet for å telles som bestått."
+
+#: admin/views/ai/partials/check-table.php:41
+#: admin/views/ai/partials/check-table.php:73
+msgid "Measurement"
+msgstr "Måling"
+
+#: includes/AiSearch/Recommendations.php:173
+msgid "Medium"
+msgstr "Middels"
+
+#: includes/AiSearch/Checks.php:274
+msgid "Mention the entity naturally in the title where it is relevant."
+msgstr "Nevn entiteten naturlig i tittelen der det er relevant."
+
+#: admin/views/help.php:49
+#: admin/views/meta-box.php:99
+#: admin/views/term-meta-box.php:153
+#: includes/Editor/ContentAnalysis.php:344
+#: includes/Editor/ContentAnalysis.php:349
+#: includes/Editor/ContentAnalysis.php:360
+#: includes/Editor/ContentAnalysis.php:372
+#: includes/Editor/ContentAnalysis.php:383
+msgid "Meta description"
+msgstr "Meta-beskrivelse"
+
+#: includes/Admin/SettingsPages.php:213
+msgid "Meta description template"
+msgstr "Mal for meta-beskrivelse"
+
+#: admin/views/dashboard.php:38
+#: admin/views/dashboard.php:168
+#: admin/views/partials/app-header.php:53
+#: admin/views/setup.php:108
+#: includes/Admin/SettingsPages.php:531
+msgid "Meta output"
+msgstr "Meta-utskrift"
+
+#: includes/Admin/Dashboard.php:283
+msgid "Meta output is active while the theme also prints description, social tags and structured data. Turn on compatibility mode or update the theme, otherwise the page will contain duplicate tags."
+msgstr "Meta-utskriften er aktiv mens temaet også skriver ut beskrivelse, sosiale tagger og strukturerte data. Slå på kompatibilitetsmodus eller oppdater temaet, ellers vil siden inneholde dupliserte tagger."
+
+#: admin/views/ai/crawlers.php:94
+msgid "Meta robots"
+msgstr "Meta robots"
+
+#: includes/AiSearch/Checks.php:154
+msgid "Meta robots directives"
+msgstr "Meta robots-direktiver"
+
+#: admin/views/dashboard.php:180
+msgid "Metadata is stored and editable, but another source prints the tags on the frontend."
+msgstr "Metadata lagres og kan redigeres, men en annen kilde skriver ut taggene på frontend."
+
+#: admin/views/about.php:45
+msgid "Metadata is stored with WordPress APIs: one settings option, the AI module options and _seomila_ post meta. No custom tables are created."
+msgstr "Metadata lagres med WordPress-API-er: ett innstillingsobjekt, AI-modulens alternativer og _seomila_ postmeta. Ingen egendefinerte tabeller opprettes."
+
+#: includes/Admin/Dashboard.php:169
+msgid "Metadata output decision"
+msgstr "Beslutning om metadatautskrift"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:40
+msgid "Microsoft Copilot"
+msgstr "Microsoft Copilot"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:158
+msgid "Missing recommended properties: %s."
+msgstr "Manglende anbefalte egenskaper: %s."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:150
+msgid "Missing required properties: %s."
+msgstr "Manglende påkrevde egenskaper: %s."
+
+#: admin/views/meta-box.php:264
+msgid "Mobile"
+msgstr "Mobil"
+
+#: admin/views/redirects/list.php:59
+#: admin/views/redirects/settings.php:36
+msgid "Module disabled"
+msgstr "Modulen er deaktivert"
+
+#: admin/views/redirects/list.php:59
+#: admin/views/redirects/settings.php:36
+msgid "Module enabled"
+msgstr "Modulen er aktivert"
+
+#: admin/views/redirects/settings.php:55
+msgid "Module status"
+msgstr "Modulstatus"
+
+#: admin/views/redirects/log.php:128
+msgid "Most hits"
+msgstr "Flest treff"
+
+#: admin/views/ai/schema.php:35
+#: admin/views/ai/schema.php:43
+msgid "Name"
+msgstr "Navn"
+
+#: includes/AiSearch/Checks.php:264
+msgid "Name the main topic early, in the title and the first paragraph."
+msgstr "Nevn hovedemnet tidlig, i tittelen og første avsnitt."
+
+#: admin/views/content-seo.php:64
+msgid "Need a walkthrough? Open the %s."
+msgstr "Trenger du en gjennomgang? Åpne %s."
+
+#: includes/AiSearch/Scoring.php:157
+msgid "Needs improvement"
+msgstr "Trenger forbedring"
+
+#: includes/Admin/Assets.php:138
+msgid "Network request failed. Check your connection and try again."
+msgstr "Nettverksforespørselen mislyktes. Sjekk tilkoblingen og prøv igjen."
+
+#: admin/views/redirects/form.php:80
+msgid "New redirect rule"
+msgstr "Ny omdirigeringsregel"
+
+#: admin/views/ai/visibility.php:146
+#: admin/views/redirects/list.php:401
+#: admin/views/redirects/log.php:258
+#: admin/views/setup.php:369
+msgid "Next"
+msgstr "Neste"
+
+#: admin/views/redirects/log.php:81
+msgid "No 404 requests found"
+msgstr "Ingen 404-forespørsler funnet"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:119
+msgid "No Organization or Person node in the graph."
+msgstr "Ingen Organisasjon- eller Person-node i grafen."
+
+#: includes/Editor/ContentAnalysis.php:318
+msgid "No SEO title. The post title or the title template is used instead."
+msgstr "Ingen SEO-tittel. Innleggets tittel eller tittelmallen brukes i stedet."
+
+#: admin/views/help.php:89
+msgid "No SeoMila box in the editor?"
+msgstr "Ingen SeoMila-boks i redigereren?"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:199
+msgid "No article node to compare with the document."
+msgstr "Ingen artikkel-node å sammenligne med dokumentet."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:250
+#: includes/AiSearch/Content/SourceChecker.php:115
+msgid "No author information."
+msgstr "Ingen forfatterinformasjon."
+
+#: admin/views/redirects/settings.php:236
+msgid "No competing redirect provider was detected."
+msgstr "Ingen konkurrerende omdirigeringsleverandør ble oppdaget."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:158
+msgid "No declared relationship between the entity and this content."
+msgstr "Ingen deklarert relasjon mellom entiteten og dette innholdet."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:169
+msgid "No definition pattern such as \"X is ...\" was found."
+msgstr "Ingen definisjonsmønster som «X er ...» ble funnet."
+
+#: includes/Editor/ContentAnalysis.php:491
+msgid "No descriptive ALT text to review."
+msgstr "Ingen beskrivende ALT-tekst å gjennomgå."
+
+#: admin/views/redirects/list.php:285
+msgid "No destination (Gone)"
+msgstr "Ingen destinasjon (Gone)"
+
+#: admin/views/redirects/list.php:283
+msgid "No destination (legal reasons)"
+msgstr "Ingen destinasjon (juridiske årsaker)"
+
+#: admin/views/ai/sources.php:14
+msgid "No document available for the link check."
+msgstr "Ingen dokument tilgjengelig for lenkesjekken."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:185
+msgid "No document to compare the structured data with."
+msgstr "Ingen dokument å sammenligne de strukturerte dataene med."
+
+#: admin/views/ai/entities.php:37
+#: includes/AiSearch/Content/EntityAnalyzer.php:55
+msgid "No entity name available."
+msgstr "Ingen entitetsnavn tilgjengelig."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:62
+msgid "No entity name to look for."
+msgstr "Ingen entitetsnavn å lete etter."
+
+#: includes/Admin/SettingsPages.php:603
+msgid "No external HTTP requests are made on normal page loads; network checks run only when an administrator clicks the check button."
+msgstr "Ingen eksterne HTTP-forespørsler gjøres ved vanlige sideinnlastinger; nettverkssjekker kjører bare når en administrator klikker på sjekk-knappen."
+
+#: includes/AiSearch/Content/SourceChecker.php:85
+#: includes/AiSearch/Content/SourceChecker.php:129
+msgid "No external links to judge."
+msgstr "Ingen eksterne lenker å vurdere."
+
+#: includes/Editor/ContentAnalysis.php:569
+msgid "No external links. Linking to sources is optional but can help trust when relevant."
+msgstr "Ingen eksterne lenker. Å lenke til kilder er valgfritt, men kan styrke tilliten når det er relevant."
+
+#: includes/Editor/ContentAnalysis.php:398
+msgid "No focus keyword. The keyword checks stay inactive until one is set."
+msgstr "Ingen fokusnøkkelord. Nøkkelordssjekkene er inaktive til ett er angitt."
+
+#: admin/views/redirects/log.php:84
+msgid "No frontend 404 requests have been logged yet."
+msgstr "Ingen 404-forespørsler i frontend er logget ennå."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:65
+msgid "No headings found."
+msgstr "Ingen overskrifter funnet."
+
+#: includes/Editor/ContentAnalysis.php:717
+msgid "No headings found. Use H2 and H3 to structure the content."
+msgstr "Ingen overskrifter funnet. Bruk H2 og H3 for å strukturere innholdet."
+
+#: admin/views/meta-box.php:241
+#: admin/views/term-meta-box.php:126
+#: includes/Admin/Assets.php:132
+#: includes/Admin/Components.php:278
+#: includes/Editor/MetaBox.php:197
+msgid "No image selected"
+msgstr "Ingen bilde valgt"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:271
+msgid "No images in the content."
+msgstr "Ingen bilder i innholdet."
+
+#: includes/Redirects/CompetitorImporter.php:120
+msgid "No importable redirect rules were found for this source. Unsupported rule types were skipped."
+msgstr "Ingen importerbare omdirigeringsregler ble funnet for denne kilden. Regeltyper som ikke støttes, ble hoppet over."
+
+#: includes/AiSearch/Checks.php:283
+msgid "No link to a well-known documentation, research or government source was found."
+msgstr "Ingen lenke til kjent dokumentasjon, forskning eller offentlig kilde ble funnet."
+
+#: includes/AiSearch/Content/SourceChecker.php:91
+msgid "No link to a well-known documentation, research or government source."
+msgstr "Ingen lenke til kjent dokumentasjon, forskning eller offentlig kilde."
+
+#: includes/AiSearch/Content/SourceChecker.php:136
+msgid "No link to primary documentation or research and no sources section."
+msgstr "Ingen lenke til primær dokumentasjon eller forskning og ingen kildeseksjon."
+
+#: includes/AiSearch/Content/SourceChecker.php:96
+msgid "No links to judge."
+msgstr "Ingen lenker å vurdere."
+
+#: includes/Editor/ContentAnalysis.php:580
+msgid "No links to review."
+msgstr "Ingen lenker å gjennomgå."
+
+#: includes/AiSearch/Content/SourceChecker.php:152
+msgid "No links were checked."
+msgstr "Ingen lenker ble sjekket."
+
+#: admin/views/redirects/log.php:83
+msgid "No logged paths match the current filters. Reset the filters to see all entries."
+msgstr "Ingen loggede baner samsvarer med gjeldende filtre. Tilbakestill filtrene for å se alle oppføringer."
+
+#: includes/Redirects/Cli.php:590
+msgid "No matching redirect rule."
+msgstr "Ingen omdirigeringsregel samsvarer."
+
+#: includes/Editor/ContentAnalysis.php:344
+msgid "No meta description or content summary is available. Add a meta description or content."
+msgstr "Ingen metabeskrivelse eller innholdssammendrag er tilgjengelig. Legg til en metabeskrivelse eller innhold."
+
+#: admin/views/ai/visibility.php:83
+msgid "No observations recorded yet."
+msgstr "Ingen observasjoner registrert ennå."
+
+#: admin/views/dashboard.php:206
+#: admin/views/setup.php:151
+msgid "No other SEO plugin and no theme metadata output was detected."
+msgstr "Ingen annen SEO-plugin og ingen tema-metadatautskrift ble oppdaget."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:95
+msgid "No paragraphs found."
+msgstr "Ingen avsnitt funnet."
+
+#: includes/Admin/Dashboard.php:295
+msgid "No post type has SEO fields enabled. SEO metadata cannot be edited until one is selected."
+msgstr "Ingen innholdstype har SEO-felt aktivert. SEO-metadata kan ikke redigeres før én er valgt."
+
+#: includes/Admin/Dashboard.php:311
+msgid "No post type is selected for the sitemap, so every entry will be filtered out."
+msgstr "Ingen innholdstype er valgt for nettstedskartet, så hver oppføring filtreres bort."
+
+#: admin/views/dashboard.php:261
+msgid "No post type selected yet."
+msgstr "Ingen innholdstype valgt ennå."
+
+#: includes/Admin/Dashboard.php:115
+msgid "No post type selected."
+msgstr "Ingen innholdstype valgt."
+
+#: includes/Admin/SettingsPages.php:775
+msgid "No public post types were found."
+msgstr "Ingen offentlige innholdstyper ble funnet."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:264
+msgid "No publication date."
+msgstr "Ingen publiseringsdato."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:142
+msgid "No question headings, so there is nothing to answer directly."
+msgstr "Ingen spørsmålsoverskrifter, så det er ingenting å svare direkte på."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:133
+msgid "No question-shaped headings found."
+msgstr "Ingen spørsmålsformede overskrifter funnet."
+
+#: admin/views/ai/recommendations.php:55
+msgid "No recommendations for this filter. Recompute the analysis if the site changed."
+msgstr "Ingen anbefalinger for dette filteret. Beregn analysen på nytt hvis nettstedet har endret seg."
+
+#: admin/views/redirects/list.php:185
+msgid "No redirect rules found"
+msgstr "Ingen omdirigeringsregler funnet"
+
+#: includes/Redirects/Cli.php:687
+msgid "No redirect rules were deleted."
+msgstr "Ingen omdirigeringsregler ble slettet."
+
+#: includes/Redirects/CompetitorImporter.php:113
+msgid "No redirect rules were found for this source."
+msgstr "Ingen omdirigeringsregler ble funnet for denne kilden."
+
+#: includes/Redirects/Cli.php:687
+msgid "No redirect rules were updated."
+msgstr "Ingen omdirigeringsregler ble oppdatert."
+
+#: admin/views/redirects/list.php:187
+msgid "No rules match the current filters. Reset the filters to see all rules."
+msgstr "Ingen regler samsvarer med gjeldende filtre. Tilbakestill filtrene for å se alle regler."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:220
+msgid "No sentences found."
+msgstr "Ingen setninger funnet."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:101
+msgid "No site tagline or entity description."
+msgstr "Ingen nettstedsslagord eller entitetsbeskrivelse."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:135
+#: includes/AiSearch/Schema/SchemaValidator.php:137
+#: includes/AiSearch/Schema/SchemaValidator.php:139
+#: includes/AiSearch/Schema/SchemaValidator.php:141
+msgid "No structured data nodes to validate."
+msgstr "Ingen noder for strukturerte data å validere."
+
+#: includes/Editor/MetaBox.php:208
+msgid "No supported fields were found in the file."
+msgstr "Ingen støttede felt ble funnet i filen."
+
+#: admin/views/redirects/import-export.php:140
+msgid "No supported third-party redirect sources with rules were found. Supported sources are Redirection, Rank Math, Yoast SEO Premium, SEOPress PRO, All in One SEO, Simple 301 Redirects, Safe Redirect Manager, EPS 301 Redirects, Quick Page/Post Redirect, Pretty Links, Slim SEO and 404 to 301."
+msgstr "Ingen kilder fra tredjeparts omdirigeringsutvidelser med regler ble funnet. Kildene som støttes er Redirection, Rank Math, Yoast SEO Premium, SEOPress PRO, All in One SEO, Simple 301 Redirects, Safe Redirect Manager, EPS 301 Redirects, Quick Page/Post Redirect, Pretty Links, Slim SEO og 404 to 301."
+
+#: includes/Admin/SettingsPages.php:263
+msgid "No taxonomies available"
+msgstr "Ingen taksonomier tilgjengelig"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:202
+#: includes/AiSearch/Content/ContentAnalyzer.php:288
+msgid "No topic to compare against."
+msgstr "Inget emne å sammenligne med."
+
+#: includes/Editor/ContentAnalysis.php:500
+msgid "Non-descriptive ALT text: %d. Describe what the image shows and avoid filenames or phrases like \"image of\"."
+msgstr "Ikke-beskrivende ALT-tekst: %d. Beskriv hva bildet viser, og unngå filnavn eller fraser som «bilde av»."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:179
+msgid "Not a how-to page, steps are optional."
+msgstr "Ikke en veiledningsside, trinn er valgfrie."
+
+#: admin/views/ai/crawlers.php:125
+#: admin/views/ai/partials/check-table.php:23
+#: admin/views/ai/partials/check-table.php:70
+#: includes/AiSearch/Scoring.php:161
+msgid "Not checked"
+msgstr "Ikke sjekket"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:53
+msgid "Not cited"
+msgstr "Ikke sitert"
+
+#: admin/views/ai/llms.php:54
+msgid "Not generated yet."
+msgstr "Ikke generert ennå."
+
+#: admin/views/redirects/form.php:321
+msgid "Note"
+msgstr "Merknad"
+
+#: admin/views/ai/visibility.php:71
+#: admin/views/ai/visibility.php:95
+#: admin/views/ai/visibility.php:113
+msgid "Notes"
+msgstr "Notater"
+
+#: admin/views/redirects/import-export.php:285
+msgid "Nothing has been saved yet. Applying the import checks loops again; rules that would create a loop are blocked."
+msgstr "Ingenting er lagret ennå. Når importen brukes, kontrolleres løkker på nytt; regler som ville opprette en løkke blokkeres."
+
+#: admin/views/ai/visibility.php:81
+msgid "Observations"
+msgstr "Observasjoner"
+
+#: admin/views/dashboard.php:155
+msgid "Off"
+msgstr "Av"
+
+#: includes/Admin/SettingsPages.php:205
+msgid "On taxonomy term archives {category} is left empty because {title} already is the term name."
+msgstr "På taksonomitermarkiver står {category} tomt fordi {title} allerede er termnavnet."
+
+#: admin/views/ai/partials/document-selector.php:39
+#: admin/views/ai/recommendations.php:18
+#: admin/views/ai/visibility.php:108
+#: includes/AiSearch/Recommendations.php:192
+msgid "Open"
+msgstr "Åpen"
+
+#: admin/views/redirects/settings.php:100
+msgid "Open 404 log"
+msgstr "Åpne 404-loggen"
+
+#: admin/views/dashboard.php:304
+msgid "Open AI Search"
+msgstr "Åpne AI-søk"
+
+#: admin/views/help.php:89
+msgid "Open Content SEO and enable the post type. Only users who can edit the post can see and save the fields."
+msgstr "Åpne Innholds-SEO og aktiver innholdstypen. Bare brukere som kan redigere innlegget kan se og lagre feltene."
+
+#: admin/views/help.php:35
+msgid "Open Content SEO and select the post types that should have SEO fields in the editor, for example Posts and Pages. Public taxonomies attached to those post types receive term SEO fields automatically."
+msgstr "Åpne Innholds-SEO og velg innholdstypene som skal ha SEO-felt i redigereren, for eksempel Innlegg og Sider. Offentlige taksonomier knyttet til disse innholdstypene får term-SEO-felt automatisk."
+
+#: admin/views/help.php:38
+msgid "Open Content SEO and select which post types appear in the native WordPress sitemap. Keep “Exclude noindex content” enabled if you do not want noindex posts or terms in the sitemap."
+msgstr "Åpne Innholds-SEO og velg hvilke innholdstyper som skal vises i WordPress' innebygde nettstedskart. Hold «Utelat noindex-innhold» aktivert hvis du ikke vil ha noindex-innlegg eller termer i nettstedskartet."
+
+#: admin/views/help.php:34
+msgid "Open SeoMila → Settings and choose the meta output mode under Compatibility. Compatibility is the safe default: SeoMila stores the fields but prints nothing, so your theme or another SEO plugin keeps printing the tags. Switch to Active only when no other source prints SEO tags on your site."
+msgstr "Åpne SeoMila → Innstillinger og velg meta-utskriftsmodus under Kompatibilitet. Kompatibilitet er trygg standard: SeoMila lagrer feltene men skriver ikke ut noe, så temaet ditt eller en annen SEO-plugin fortsetter å skrive ut taggene. Bytt til Aktiv bare når ingen annen kilde skriver ut SEO-tagger på nettstedet ditt."
+
+#: admin/views/help.php:37
+msgid "Open Social & Schema and choose a default social image under Social sharing. It is used when a post has no custom social image, no featured image and a term has no term image."
+msgstr "Åpne Sosialt og schema og velg et standardbilde for sosiale medier under Sosial deling. Det brukes når et innlegg ikke har egendefinert sosialt bilde, ikke har utvalgt bilde og en term ikke har termbilde."
+
+#: admin/views/help.php:36
+msgid "Open Social & Schema and set the site identity: choose Organization or Person and fill in the name. Add a logo or URL if you have one. Leave a field empty if the data does not exist; empty values are omitted, never invented."
+msgstr "Åpne Sosialt og schema og angi nettstedets identitet: velg Organisasjon eller Person og fyll inn navnet. Legg til en logo eller URL hvis du har en. La et felt stå tomt hvis dataene ikke finnes; tomme verdier utelates og blir aldri funnet på."
+
+#: admin/views/ai/dashboard.php:124
+msgid "Open document"
+msgstr "Åpne dokument"
+
+#: admin/views/redirects/settings.php:96
+msgid "Open redirect rules"
+msgstr "Åpne omdirigeringsregler"
+
+#: admin/views/redirects/list.php:89
+#: admin/views/redirects/log.php:64
+#: admin/views/redirects/log.php:72
+msgid "Open redirect settings"
+msgstr "Åpne omdirigeringsinnstillinger"
+
+#: admin/views/dashboard.php:62
+#: admin/views/partials/sidebar.php:146
+msgid "Open settings"
+msgstr "Åpne innstillinger"
+
+#: admin/views/ai/recommendations.php:98
+msgid "Open the related document"
+msgstr "Åpne det relaterte dokumentet"
+
+#: includes/AiSearch/Checks.php:33
+msgid "OpenAI model-training crawler control; not a search visibility signal by itself."
+msgstr "OpenAI-modelltrening crawler-kontroll; ikke et søkesynlighetssignal i seg selv."
+
+#: includes/AiSearch/Checks.php:28
+msgid "OpenAI search discovery crawler. Separate from model training."
+msgstr "OpenAI-søkeoppdagelse crawler. Adskilt fra modelltrening."
+
+#: includes/Admin/SettingsPages.php:217
+msgid "Optional fallback for the meta description. Placeholders: {title}, {site_name}, {separator}, {category}."
+msgstr "Valgfri fallback for meta-beskrivelsen. Plassholdere: {title}, {site_name}, {separator}, {category}."
+
+#: admin/views/redirects/form.php:331
+msgid "Optional internal note"
+msgstr "Valgfri intern merknad"
+
+#: admin/views/ai/llms.php:25
+#: admin/views/setup.php:326
+msgid "Optional plain-text summary for AI tooling. llms.txt is an emerging proposal and not an established ranking factor. Only public content is listed, nothing is written to disk, and the file is served by a virtual route."
+msgstr "Valgfritt sammendrag i ren tekst for AI-verktøy. llms.txt er et fremvoksende forslag og ikke en etablert rangeringsfaktor. Bare offentlig innhold listes, ingenting skrives til disk, og filen leveres via en virtuell rute."
+
+#: includes/AiSearch/Checks.php:192
+msgid "Order headings from H2 down without skipping levels."
+msgstr "Sorter overskrifter fra H2 og nedover uten å hoppe over nivåer."
+
+#: admin/views/setup.php:223
+#: includes/Admin/SettingsPages.php:345
+msgid "Organization"
+msgstr "Organisasjon"
+
+#: includes/Admin/SettingsPages.php:436
+msgid "Organization / Person node"
+msgstr "Organisasjon / Person-node"
+
+#: admin/views/setup.php:260
+#: includes/Admin/SettingsPages.php:395
+msgid "Organization URL"
+msgstr "Organisasjons-URL"
+
+#: admin/views/setup.php:254
+#: includes/Admin/SettingsPages.php:384
+msgid "Organization logo"
+msgstr "Organisasjonslogo"
+
+#: admin/views/setup.php:231
+#: includes/Admin/SettingsPages.php:357
+msgid "Organization name"
+msgstr "Organisasjonsnavn"
+
+#: admin/views/setup.php:242
+#: includes/Admin/SettingsPages.php:368
+msgid "Organization type"
+msgstr "Organisasjonstype"
+
+#: admin/views/meta-box.php:355
+msgid "Original insight or first-hand experience"
+msgstr "Originalt innblikk eller førsthåndserfaring"
+
+#: includes/AiSearch/Checks.php:286
+msgid "Original references"
+msgstr "Opprinnelige referanser"
+
+#: admin/views/settings.php:17
+msgid "Output compatibility, data retention, performance information and links to the About and Help pages."
+msgstr "Utskriftskompatibilitet, datalagring, ytelsesinformasjon og lenker til sidene Om og Hjelp."
+
+#: includes/Admin/Dashboard.php:173
+msgid "Output is disabled, so stored metadata is not used on the frontend."
+msgstr "Utskriften er deaktivert, så lagret metadata brukes ikke på frontend."
+
+#: admin/views/dashboard.php:72
+#: admin/views/partials/sidebar.php:133
+#: includes/Admin/SettingsPages.php:476
+msgid "Output: %s"
+msgstr "Utskrift: %s"
+
+#: admin/views/settings.php:20
+msgid "Output: Active"
+msgstr "Utskrift: Aktiv"
+
+#: admin/views/settings.php:20
+msgid "Output: Compatibility"
+msgstr "Utskrift: Kompatibilitet"
+
+#: admin/views/settings.php:20
+msgid "Output: Disabled"
+msgstr "Utskrift: Deaktivert"
+
+#: includes/Redirects/RuleDiagnostics.php:75
+msgid "Overlaps with rule #%1$d (%2$s, %3$s). Priority order is: exact match, then the longest prefix, then the first matching regular expression."
+msgstr "Overlapper regel #%1$d (%2$s, %3$s). Prioritetsrekkefølge: eksakt samsvar, deretter lengste prefiks, deretter første samsvarende regulære uttrykk."
+
+#: admin/views/partials/primary-nav.php:26
+#: admin/views/partials/sidebar.php:33
+#: includes/Admin/Admin.php:98
+#: includes/Admin/Admin.php:99
+msgid "Overview"
+msgstr "Oversikt"
+
+#: admin/views/ai/visibility.php:138
+msgid "Page %1$d of %2$d"
+msgstr "Side %1$d av %2$d"
+
+#: includes/Admin/Dashboard.php:153
+msgid "Pages and products without an image get this image."
+msgstr "Sider og produkter uten bilde får dette bildet."
+
+#: admin/views/ai/llms.php:102
+#: admin/views/setup.php:344
+msgid "Pages with documentation-like slugs are included automatically. Saving flushes the rewrite rule once so the route works immediately."
+msgstr "Sider med dokumentasjonslignende slugger inkluderes automatisk. Lagring tømmer omskrivningsregelen én gang slik at ruten fungerer umiddelbart."
+
+#: includes/AiSearch/Checks.php:204
+msgid "Paragraph length"
+msgstr "Avsnittslengde"
+
+#: includes/AiSearch/Checks.php:207
+msgid "Paragraphs are long enough to be hard to scan."
+msgstr "Avsnittene er lange nok til å være vanskelige å skanne."
+
+#: admin/views/ai/dashboard.php:51
+msgid "Partial measurement"
+msgstr "Delvis måling"
+
+#: admin/views/ai/partials/check-table.php:20
+msgid "Pass"
+msgstr "Bestått"
+
+#: admin/views/redirects/log.php:146
+#: admin/views/redirects/log.php:179
+msgid "Path"
+msgstr "Bane"
+
+#: admin/views/redirects/log.php:130
+msgid "Path (A-Z)"
+msgstr "Bane (A-Å)"
+
+#: includes/Admin/SettingsPages.php:591
+msgid "Performance"
+msgstr "Ytelse"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:39
+msgid "Perplexity"
+msgstr "Perplexity"
+
+#: includes/AiSearch/Checks.php:53
+msgid "Perplexity crawler."
+msgstr "Perplexity-crawler."
+
+#: admin/views/setup.php:224
+#: includes/Admin/SettingsPages.php:346
+msgid "Person"
+msgstr "Person"
+
+#: admin/views/setup.php:294
+#: includes/Admin/SettingsPages.php:426
+msgid "Person URL"
+msgstr "Persons URL"
+
+#: admin/views/setup.php:283
+#: includes/Admin/SettingsPages.php:416
+msgid "Person job title"
+msgstr "Persons stillingstittel"
+
+#: admin/views/setup.php:272
+#: includes/Admin/SettingsPages.php:406
+msgid "Person name"
+msgstr "Persons navn"
+
+#: includes/AiSearch/Checks.php:224
+msgid "Phrase some H2/H3 headings as real questions that the section answers."
+msgstr "Formuler noen H2/H3-overskrifter som reelle spørsmål som seksjonen besvarer."
+
+#: admin/views/ai/visibility.php:43
+#: admin/views/ai/visibility.php:91
+#: admin/views/ai/visibility.php:103
+msgid "Platform"
+msgstr "Plattform"
+
+#: admin/views/redirects/form.php:70
+msgid "Please fix the following errors:"
+msgstr "Rett følgende feil:"
+
+#: admin/views/setup.php:197
+#: includes/Admin/SettingsPages.php:293
+msgid "Post types in the sitemap"
+msgstr "Innholdstyper i nettstedskartet"
+
+#: admin/views/setup.php:187
+#: includes/Admin/SettingsPages.php:247
+msgid "Post types with SEO fields"
+msgstr "Innholdstyper med SEO-felt"
+
+#: admin/views/redirects/list.php:45
+#: admin/views/redirects/list.php:164
+#: includes/Redirects/RuleDiagnostics.php:327
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: admin/views/redirects/form.php:123
+msgid "Prefix (folder and everything below it)"
+msgstr "Prefiks (mappe og alt under den)"
+
+#: admin/views/redirects/form.php:188
+msgid "Prefix options"
+msgstr "Prefiksalternativer"
+
+#: admin/views/redirects/form.php:215
+msgid "Preserve incoming query string"
+msgstr "Behold innkommende spørringsstreng"
+
+#: admin/views/redirects/form.php:219
+msgid "Preserving keeps UTM and other analytics parameters on local redirects. Target query parameters override incoming parameters with the same name. Use Ignore for external destinations unless you explicitly need to forward parameters."
+msgstr "Å beholde bevarer UTM- og andre analyseparametere på lokale omdirigeringer. Destinasjonens spørringsparametere overstyrer innkommende parametere med samme navn. Bruk Ignorer for eksterne destinasjoner med mindre du uttrykkelig trenger å videresende parametere."
+
+#: includes/Redirects/CompetitorImporter.php:34
+msgid "Pretty Links"
+msgstr "Pretty Links"
+
+#: admin/views/ai/llms.php:123
+#: admin/views/meta-box.php:68
+msgid "Preview"
+msgstr "Forhåndsvisning"
+
+#: admin/views/redirects/import-export.php:89
+msgid "Preview import"
+msgstr "Importforhåndsvisning"
+
+#: admin/views/redirects/import-export.php:175
+msgid "Preview import from %s"
+msgstr "Importforhåndsvisning fra %s"
+
+#: admin/views/ai/visibility.php:131
+#: admin/views/redirects/list.php:400
+#: admin/views/redirects/log.php:257
+#: admin/views/setup.php:361
+msgid "Previous"
+msgstr "Forrige"
+
+#: includes/AiSearch/Checks.php:273
+msgid "Primary entity"
+msgstr "Primær entitet"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:52
+msgid "Primary entity: %s."
+msgstr "Primær entitet: %s."
+
+#: admin/views/redirects/import-export.php:240
+msgid "Problem or warning"
+msgstr "Problem eller advarsel"
+
+#: admin/views/ai/schema.php:56
+msgid "Product, LocalBusiness, FAQPage and HowTo are validated when present in the graph; SeoMila does not generate them, and WooCommerce product schema is not modified."
+msgstr "Product, LocalBusiness, FAQPage og HowTo valideres når de finnes i grafen; SeoMila genererer dem ikke, og WooCommerce-produktschema endres ikke."
+
+#: includes/Redirects/UrlValidator.php:152
+msgid "Protocol-relative destinations are not supported. Use a full http(s) URL or a site-relative path."
+msgstr "Protokollrelative destinasjoner støttes ikke. Bruk en fullstendig http(s)-URL eller en nettstedsrelativ bane."
+
+#: includes/AiSearch/Checks.php:290
+msgid "Publication date"
+msgstr "Publiseringsdato"
+
+#: includes/AiSearch/Checks.php:290
+msgid "Publish the document with a real date and do not hide it from the page."
+msgstr "Publiser dokumentet med en reell dato og ikke skjul det fra siden."
+
+#: includes/AiSearch/Checks.php:268
+msgid "Publish with a real date and update the modification date when the content changes."
+msgstr "Publiser med en reell dato og oppdater endringsdatoen når innholdet endres."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:258
+msgid "Published and modified dates are present."
+msgstr "Publiserings- og endringsdatoer er til stede."
+
+#: includes/AiSearch/Checks.php:268
+msgid "Published or modified date is missing."
+msgstr "Publiserings- eller endringsdato mangler."
+
+#: includes/AiSearch/Checks.php:270
+msgid "Put the main topic in the title and first paragraph."
+msgstr "Sett hovedemnet i tittelen og første avsnitt."
+
+#: admin/views/ai/visibility.php:92
+#: admin/views/ai/visibility.php:104
+msgid "Query"
+msgstr "Søk"
+
+#: admin/views/redirects/list.php:260
+msgid "Query (%1$s): ?%2$s"
+msgstr "Spørring (%1$s): ?%2$s"
+
+#: admin/views/redirects/form.php:264
+msgid "Query parameters without the leading ?. Parameter order does not matter; the condition is stored in a canonical order. Example: utm_source=newsletter&ref=spring. For exact, the request must contain exactly these parameters; for contains, extra request parameters are allowed."
+msgstr "Spørringsparametere uten innledende ?. Rekkefølgen på parameterne spiller ingen rolle; betingelsen lagres i kanonisk rekkefølge. Eksempel: utm_source=newsletter&ref=spring. For exact må forespørselen inneholde nøyaktig disse parameterne; for contains tillates ekstra forespørselsparametere."
+
+#: admin/views/redirects/form.php:211
+msgid "Query string"
+msgstr "Spørringsstreng"
+
+#: admin/views/redirects/form.php:248
+msgid "Query string condition"
+msgstr "Spørringsstrengbetingelse"
+
+#: admin/views/redirects/form.php:229
+msgid "Query string matching"
+msgstr "Spørringsstrengmatching"
+
+#: admin/views/ai/answers.php:48
+msgid "Question detection is a local heuristic based on heading text. SeoMila does not generate answers and cannot verify the facts in them."
+msgstr "Spørsmålsdeteksjon er en lokal heuristikk basert på overskriftstekst. SeoMila genererer ingen svar og kan ikke verifisere fakta i dem."
+
+#: includes/AiSearch/Checks.php:220
+msgid "Question headings"
+msgstr "Spørsmålsoverskrifter"
+
+#: includes/AiSearch/Checks.php:231
+msgid "Question headings are not followed by a short, direct answer."
+msgstr "Spørsmålsoverskrifter følges ikke av et kort, direkte svar."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:154
+msgid "Question headings with a short answer: %1$d of %2$d."
+msgstr "Spørsmålsoverskrifter med et kort svar: %1$d av %2$d."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:137
+msgid "Question headings: %d."
+msgstr "Spørsmålsoverskrifter: %d."
+
+#: includes/Redirects/CompetitorImporter.php:33
+msgid "Quick Page/Post Redirect"
+msgstr "Quick Page/Post Redirect"
+
+#: admin/views/partials/sidebar.php:83
+msgid "Quick links"
+msgstr "Hurtiglenker"
+
+#: includes/Redirects/CompetitorImporter.php:26
+msgid "Rank Math"
+msgstr "Rank Math"
+
+#: admin/views/ai/crawlers.php:26
+msgid "Read-only check of robots.txt rules, the sitemap, the HTTP response and the robots signals that AI crawlers receive. SeoMila never modifies robots.txt. Access does not guarantee indexing or citation."
+msgstr "Skrivebeskyttet sjekk av robots.txt-regler, nettstedskartet, HTTP-svaret og robots-signalene AI-crawlere mottar. SeoMila endrer aldri robots.txt. Tilgang garanterer ikke indeksering eller sitering."
+
+#: includes/AiSearch/Checks.php:265
+msgid "Readability"
+msgstr "Lesbarhet"
+
+#: admin/views/redirects/log.php:129
+msgid "Recently seen"
+msgstr "Nylig sett"
+
+#: admin/views/ai/dashboard.php:22
+#: admin/views/ai/recommendations.php:13
+msgid "Recommendation updated."
+msgstr "Anbefaling oppdatert."
+
+#: admin/views/ai/dashboard.php:163
+#: includes/AiSearch/Admin/AiAdmin.php:112
+#: includes/AiSearch/Admin/AiAdmin.php:179
+msgid "Recommendations"
+msgstr "Anbefalinger"
+
+#: admin/views/ai/recommendations.php:31
+msgid "Recommendations are generated from failed and warning checks. Mark them as completed or ignored when you decide how to handle them."
+msgstr "Anbefalinger genereres fra feilede og advarende sjekker. Merk dem som fullført eller ignorert når du bestemmer hvordan du vil håndtere dem."
+
+#: admin/views/ai/content.php:34
+msgid "Recommendations for the failing checks are collected on the Recommendations page."
+msgstr "Anbefalinger for de feilede sjekkene samles på siden Anbefalinger."
+
+#: includes/AiSearch/Checks.php:258
+msgid "Recommended properties"
+msgstr "Anbefalte egenskaper"
+
+#: admin/views/ai/visibility.php:16
+msgid "Record added."
+msgstr "Registrering lagt til."
+
+#: admin/views/ai/visibility.php:17
+msgid "Record deleted."
+msgstr "Registrering slettet."
+
+#: admin/views/ai/visibility.php:87
+msgid "Recorded AI citations"
+msgstr "Registrerte AI-siteringer"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1081
+msgid "Redirect rule created."
+msgstr "Omdirigeringsregelen ble opprettet."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1083
+msgid "Redirect rule deleted."
+msgstr "Omdirigeringsregelen ble slettet."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1084
+msgid "Redirect rule status updated."
+msgstr "Status for omdirigeringsregelen ble oppdatert."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1082
+msgid "Redirect rule updated."
+msgstr "Omdirigeringsregelen ble oppdatert."
+
+#: admin/views/redirects/list.php:407
+msgid "Redirect rules pages"
+msgstr "Sider for omdirigeringsregler"
+
+#: includes/Redirects/Cli.php:692
+msgid "Redirect rules updated: %1$d. Blocked: %2$d."
+msgstr "Omdirigeringsregler oppdatert: %1$d. Blokkert: %2$d."
+
+#: admin/views/redirects/settings.php:31
+#: includes/Redirects/Admin/RedirectsAdmin.php:167
+msgid "Redirect settings"
+msgstr "Omdirigeringsinnstillinger"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1090
+msgid "Redirect settings saved."
+msgstr "Omdirigeringsinnstillingene ble lagret."
+
+#: includes/Redirects/CompetitorImporter.php:25
+msgid "Redirection"
+msgstr "Redirection"
+
+#: admin/views/partials/primary-nav.php:42
+#: admin/views/partials/sidebar.php:53
+#: admin/views/redirects/list.php:54
+#: admin/views/redirects/partials/page-start.php:13
+#: includes/Redirects/Admin/RedirectsAdmin.php:156
+#: includes/Redirects/Admin/RedirectsAdmin.php:157
+#: includes/Redirects/Admin/RedirectsAdmin.php:223
+msgid "Redirects"
+msgstr "Omdirigeringer"
+
+#: includes/AiSearch/Checks.php:281
+msgid "Reference the sources a reader can verify."
+msgstr "Referer til kilder en leser kan verifisere."
+
+#: admin/views/ai/llms.php:113
+msgid "Regenerate now"
+msgstr "Generer på nytt nå"
+
+#: admin/views/redirects/list.php:46
+#: admin/views/redirects/list.php:165
+#: includes/Redirects/RuleDiagnostics.php:330
+msgid "Regex"
+msgstr "Regex"
+
+#: admin/views/redirects/form.php:124
+msgid "Regular expression (advanced)"
+msgstr "Regulært uttrykk (avansert)"
+
+#: admin/views/redirects/form.php:108
+msgid "Regular expression without delimiters, matched against the normalized path with a leading slash and no trailing slash, for example /old-([0-9]+)/? or /category/(.*)/page/([0-9]+). The pattern is fully anchored and cannot contain #. Use $1-$9 in the destination to insert capture groups."
+msgstr "Regulært uttrykk uten skilletegn, matches mot den normaliserte banen med innledende skråstrek og uten avsluttende skråstrek, for eksempel /old-([0-9]+)/? eller /category/(.*)/page/([0-9]+). Mønsteret er fullt forankret og kan ikke inneholde #. Bruk $1-$9 i destinasjonen for å sette inn fangstgrupper."
+
+#: admin/views/meta-box.php:247
+#: admin/views/term-meta-box.php:128
+#: includes/Admin/Components.php:297
+msgid "Remove"
+msgstr "Fjern"
+
+#: includes/AiSearch/Checks.php:158
+msgid "Remove noindex from the meta robots output if the page should be discoverable, and check the WordPress visibility setting."
+msgstr "Fjern noindex fra meta robots-utskriften hvis siden skal være søkbar, og sjekk WordPress' synlighetsinnstilling."
+
+#: includes/AiSearch/Checks.php:256
+msgid "Remove the duplicate node or give each node a distinct @id."
+msgstr "Fjern den dupliserte noden eller gi hver node en unik @id."
+
+#: includes/Admin/SettingsPages.php:237
+msgid "Replaces the {separator} placeholder."
+msgstr "Erstatter plassholderen {separator}."
+
+#: includes/Admin/Assets.php:139
+msgid "Request failed (%s)."
+msgstr "Forespørselen mislyktes (%s)."
+
+#: admin/views/redirects/form.php:174
+msgid "Required for a different host. Confirm that you control the destination. Query strings are not forwarded to external destinations by default."
+msgstr "Påkrevd for en annen vert. Bekreft at du kontrollerer destinasjonen. Spørringsstrenger videresendes ikke til eksterne destinasjoner som standard."
+
+#: includes/AiSearch/Checks.php:257
+msgid "Required properties"
+msgstr "Påkrevde egenskaper"
+
+#: admin/views/redirects/list.php:176
+#: admin/views/redirects/log.php:134
+msgid "Reset filters"
+msgstr "Tilbakestill filtre"
+
+#: admin/views/redirects/list.php:135
+msgid "Reset hit counters"
+msgstr "Tilbakestill trefftellere"
+
+#: admin/views/ai/crawlers.php:87
+msgid "Response signals"
+msgstr "Svarsignaler"
+
+#: admin/views/meta-box.php:313
+msgid "Results refresh automatically shortly after you edit the title, description, keyword or content. The checks run locally in this installation through the plugin's own REST endpoint; nothing is sent to external services and the content is never modified. Treat the results as editorial guidance, not a search engine ranking score."
+msgstr "Resultatene oppdateres automatisk kort tid etter at du redigerer tittel, beskrivelse, nøkkelord eller innhold. Sjekkene kjøres lokalt i denne installasjonen via pluginets eget REST-endepunkt; ingenting sendes til eksterne tjenester og innholdet endres aldri. Bruk resultatene som redaksjonell veiledning, ikke som en søkemotorrangeringsscore."
+
+#: admin/views/dashboard.php:155
+msgid "Review"
+msgstr "Vurder"
+
+#: admin/views/redirects/log.php:30
+msgid "Review grouped frontend 404 requests and turn them into redirects. SeoMila stores only the normalized path, hit count and first/last seen timestamps: no IP address, user agent, referrer or query string."
+msgstr "Gå gjennom grupperte 404-forespørsler i frontend og gjør dem om til omdirigeringer. SeoMila lagrer bare den normaliserte banen, antall treff og tidsstempler for første/siste gang: ingen IP-adresse, brukeragent, henviser eller spørringsstreng."
+
+#: admin/views/ai/content.php:37
+#: admin/views/ai/dashboard.php:179
+msgid "Review recommendations"
+msgstr "Vurder anbefalinger"
+
+#: includes/AiSearch/Checks.php:292
+msgid "Review the content, refresh outdated facts and update the modification date."
+msgstr "Gå gjennom innholdet, oppdater utdaterte fakta og oppdater endringsdatoen."
+
+#: includes/AiSearch/Checks.php:132
+msgid "Review the robots.txt rules for this agent and decide whether the block is intended. SeoMila never changes robots.txt automatically."
+msgstr "Gå gjennom robots.txt-reglene for denne agenten og avgjør om blokkeringen er tilsiktet. SeoMila endrer aldri robots.txt automatisk."
+
+#: admin/views/ai/crawlers.php:109
+msgid "Robots.txt decision per crawler"
+msgstr "Robots.txt-beslutning per crawler"
+
+#: admin/views/meta-box.php:154
+#: admin/views/term-meta-box.php:171
+msgid "Robots: follow"
+msgstr "Robots: følg"
+
+#: admin/views/meta-box.php:137
+#: admin/views/term-meta-box.php:165
+msgid "Robots: index"
+msgstr "Robots: indekser"
+
+#: admin/views/help.php:52
+msgid "Robots: index / follow"
+msgstr "Robots: indekser / følg"
+
+#: admin/views/redirects/import-export.php:238
+msgid "Row"
+msgstr "Rad"
+
+#: admin/views/redirects/import-export.php:271
+msgid "Rows with warnings are listed above. Warnings are non-blocking; review them before applying the import."
+msgstr "Rader med advarsler er listet ovenfor. Advarsler blokkerer ikke importen; se gjennom dem før du bruker den."
+
+#: admin/views/redirects/form.php:309
+msgid "Rule active"
+msgstr "Regelen er aktiv"
+
+#: admin/views/redirects/form.php:80
+msgid "Rule details"
+msgstr "Regeldetaljer"
+
+#: admin/views/ai/entities.php:15
+msgid "Rule-based entity signals: the configured identity, how its name is used in the content, and whether the structured data describes it. This is not AI entity recognition."
+msgstr "Regelbaserte entitetssignaler: den konfigurerte identiteten, hvordan navnet brukes i innholdet og om de strukturerte dataene beskriver den. Dette er ikke AI-entitetsgjenkjenning."
+
+#: admin/views/ai/crawlers.php:73
+msgid "Rules are evaluated locally for each crawler; the site is not crawled eight times."
+msgstr "Reglene evalueres lokalt for hver crawler; nettstedet gjennomsøkes ikke åtte ganger."
+
+#: admin/views/redirects/settings.php:217
+msgid "Rules are served by WordPress, so existing static files handled by the web server are not affected. Purge any page cache after changing rules."
+msgstr "Reglene leveres av WordPress, så eksisterende statiske filer som nettjeneren håndterer direkte påvirkes ikke. Tøm sidebufferen etter at du endrer regler."
+
+#: admin/views/redirects/import-export.php:102
+msgid "Rules available for export: %d. Inactive rules are included."
+msgstr "Regler tilgjengelig for eksport: %d. Inaktive regler er inkludert."
+
+#: admin/views/redirects/settings.php:213
+msgid "Rules can be scheduled with an optional start and end date in the site timezone; outside that window they are inactive on the frontend. 410 Gone and 451 Unavailable For Legal Reasons respond without a destination."
+msgstr "Regler kan planlegges med en valgfri start- og sluttdato i nettstedets tidssone; utenfor dette vinduet er de inaktive i frontend. 410 Gone og 451 Unavailable For Legal Reasons svarer uten destinasjon."
+
+#: admin/views/redirects/import-export.php:154
+msgid "Rules found: %d"
+msgstr "Funne regler: %d"
+
+#: admin/views/redirects/settings.php:210
+msgid "Rules run on template_redirect at priority 5, before WordPress core old-slug and canonical redirects. Only GET and HEAD requests on the frontend are handled; admin, REST, AJAX, cron, previews and system routes are skipped."
+msgstr "Reglene kjører på template_redirect med prioritet 5, før WordPress' kjerneomdirigeringer for gamle slugs og kanoniske omdirigeringer. Bare GET- og HEAD-forespørsler på frontend håndteres; admin, REST, AJAX, cron, forhåndsvisninger og systembaner hoppes over."
+
+#: admin/views/redirects/list.php:65
+msgid "Rules: %d"
+msgstr "Regler: %d"
+
+#: admin/views/ai/dashboard.php:107
+msgid "Run analysis again"
+msgstr "Kjør analyse på nytt"
+
+#: admin/views/ai/crawlers.php:40
+msgid "Run crawler check"
+msgstr "Kjør crawlertest"
+
+#: includes/AiSearch/Checks.php:287
+msgid "Run the link check and fix or remove links that return 404 or 410."
+msgstr "Kjør lenkesjekken og fiks eller fjern lenker som returnerer 404 eller 410."
+
+#: includes/Editor/MetaBox.php:203
+msgid "Running local checks…"
+msgstr "Kjører lokale sjekker…"
+
+#: admin/views/meta-box.php:62
+msgid "SEO"
+msgstr "SEO"
+
+#: admin/views/help.php:19
+msgid "SEO JSON import"
+msgstr "SEO JSON-import"
+
+#: admin/views/setup.php:189
+#: includes/Admin/SettingsPages.php:251
+msgid "SEO fields are shown in the editor only for the selected post types. Public taxonomies attached to these post types receive term SEO fields automatically."
+msgstr "SEO-felt vises i redigereren bare for de valgte innholdstypene. Offentlige taksonomier knyttet til disse innholdstypene får term-SEO-felt automatisk."
+
+#: includes/Admin/Dashboard.php:110
+msgid "SEO fields for at least one post type"
+msgstr "SEO-felt for minst én innholdstype"
+
+#: admin/views/help.php:48
+#: admin/views/meta-box.php:78
+#: admin/views/term-meta-box.php:147
+#: includes/Editor/ContentAnalysis.php:316
+#: includes/Editor/ContentAnalysis.php:323
+#: includes/Editor/ContentAnalysis.php:334
+msgid "SEO title"
+msgstr "SEO-tittel"
+
+#: includes/Redirects/CompetitorImporter.php:28
+msgid "SEOPress PRO"
+msgstr "SEOPress PRO"
+
+#: includes/Redirects/CompetitorImporter.php:31
+msgid "Safe Redirect Manager"
+msgstr "Safe Redirect Manager"
+
+#: admin/views/content-seo.php:56
+#: admin/views/settings.php:41
+#: admin/views/social-schema.php:55
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: admin/views/redirects/settings.php:201
+msgid "Save log and automation settings"
+msgstr "Lagre innstillinger for logg og automatisering"
+
+#: admin/views/redirects/form.php:341
+msgid "Save rule"
+msgstr "Lagre regel"
+
+#: admin/views/ai/llms.php:104
+#: admin/views/redirects/settings.php:125
+msgid "Save settings"
+msgstr "Lagre innstillinger"
+
+#: includes/Admin/Assets.php:135
+msgid "Saving…"
+msgstr "Lagrer…"
+
+#: admin/views/redirects/form.php:274
+msgid "Schedule (optional)"
+msgstr "Tidsplan (valgfritt)"
+
+#: admin/views/redirects/list.php:157
+#: admin/views/redirects/list.php:223
+msgid "Scheduled"
+msgstr "Planlagt"
+
+#: admin/views/ai/schema.php:14
+#: includes/AiSearch/Admin/AiAdmin.php:109
+#: includes/AiSearch/Admin/AiAdmin.php:176
+msgid "Schema Validator"
+msgstr "Schema-validator"
+
+#: admin/views/redirects/log.php:117
+msgid "Search 404 log"
+msgstr "Søk i 404-loggen"
+
+#: admin/views/redirects/log.php:124
+msgid "Search logged paths"
+msgstr "Søk etter loggede baner"
+
+#: admin/views/ai/visibility.php:59
+msgid "Search query"
+msgstr "Søkespørring"
+
+#: admin/views/redirects/list.php:143
+msgid "Search redirect rules"
+msgstr "Søk i omdirigeringsregler"
+
+#: admin/views/meta-box.php:258
+#: admin/views/meta-box.php:259
+msgid "Search result preview"
+msgstr "Forhåndsvisning av søkeresultat"
+
+#: admin/views/redirects/list.php:150
+msgid "Search source, destination or note"
+msgstr "Søk etter kilde, destinasjon eller merknad"
+
+#: admin/views/redirects/list.php:245
+#: admin/views/redirects/log.php:176
+msgid "Select %s"
+msgstr "Velg %s"
+
+#: includes/Admin/SettingsPages.php:263
+msgid "Select a post type above to enable SEO fields on its public taxonomies."
+msgstr "Velg en innholdstype ovenfor for å aktivere SEO-felt på dens offentlige taksonomier."
+
+#: admin/views/redirects/log.php:144
+msgid "Select all 404 log entries"
+msgstr "Velg alle oppføringer i 404-loggen"
+
+#: admin/views/redirects/list.php:199
+msgid "Select all redirect rules"
+msgstr "Velg alle omdirigeringsregler"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1086
+msgid "Select at least one 404 log entry to delete."
+msgstr "Velg minst én oppføring i 404-loggen som skal slettes."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1085
+msgid "Select at least one rule and a bulk action."
+msgstr "Velg minst én regel og en massehandling."
+
+#: admin/views/meta-box.php:244
+#: admin/views/term-meta-box.php:127
+#: includes/Admin/Assets.php:130
+#: includes/Admin/Components.php:296
+msgid "Select image"
+msgstr "Velg bilde"
+
+#: includes/Editor/MetaBox.php:195
+msgid "Select social image"
+msgstr "Velg sosialt bilde"
+
+#: includes/AiSearch/Checks.php:265
+msgid "Sentences are long on average."
+msgstr "Setningene er lange i gjennomsnitt."
+
+#: admin/views/dashboard.php:26
+#: admin/views/partials/admin-tabs.php:36
+#: admin/views/partials/app-header.php:29
+#: admin/views/partials/primary-nav.php:51
+#: admin/views/partials/tab-dropdown.php:35
+#: includes/Admin/Admin.php:87
+#: includes/Admin/Admin.php:88
+msgid "SeoMila"
+msgstr "SeoMila"
+
+#: admin/views/meta-box.php:60
+#: admin/views/term-meta-box.php:138
+#: admin/views/term-meta-box.php:142
+#: includes/Editor/MetaBox.php:60
+msgid "SeoMila SEO"
+msgstr "SeoMila SEO"
+
+#: admin/views/about.php:34
+msgid "SeoMila adds the essential SEO tools to a WordPress site: SEO title and meta description fields, canonical and robots controls for every supported post type, Open Graph and Twitter Card tags with an image fallback, one validated JSON-LD graph, integration with the native WordPress sitemap and a local content analysis inside the editor."
+msgstr "SeoMila legger til de viktigste SEO-verktøyene på et WordPress-nettsted: felt for SEO-tittel og meta-beskrivelse, kanoniske og robots-kontroller for hver støttede innholdstype, Open Graph- og Twitter Card-tagger med bilde-fallback, én validert JSON-LD-graf, integrasjon med WordPress' innebygde nettstedskart og en lokal innholdsanalyse i redigereren."
+
+#: admin/views/redirects/import-export.php:137
+msgid "SeoMila can read rules from supported redirect plugins without changing or deleting their data. Imported rules are previewed first and saved with origin Import. Unsupported rule types such as query-string conditions are skipped and reported."
+msgstr "SeoMila kan lese regler fra støttede omdirigeringsutvidelser uten å endre eller slette dataene deres. Importerte regler forhåndsvises først og lagres med opprinnelsen Import. Regeltyper som ikke støttes, som spørringsstrengbetingelser, hoppes over og rapporteres."
+
+#: admin/views/meta-box.php:312
+msgid "SeoMila checks the current SEO title, meta description and content: title and description length, focus keyword placement, H1 and heading hierarchy, image ALT text, internal and external links, and content length."
+msgstr "SeoMila sjekker gjeldende SEO-tittel, metabeskrivelse og innhold: lengde på tittel og beskrivelse, plassering av fokusnøkkelordet, H1 og overskriftshierarki, ALT-tekster for bilder, interne og eksterne lenker samt innholdslengde."
+
+#: admin/views/dashboard.php:176
+msgid "SeoMila is the source of the SEO tags on the frontend."
+msgstr "SeoMila er kilden til SEO-taggene på frontend."
+
+#: admin/views/setup.php:199
+#: includes/Admin/SettingsPages.php:297
+msgid "SeoMila keeps the WordPress core sitemap and removes the post types that are not selected."
+msgstr "SeoMila beholder WordPress' kjernenettstedskart og fjerner innholdstypene som ikke er valgt."
+
+#: admin/views/redirects/settings.php:239
+msgid "SeoMila never disables or deletes another plugin’s rules. If two managers handle the same URL, the winner depends on hook priority and server configuration; keep one active manager for the same redirects."
+msgstr "SeoMila deaktiverer eller sletter aldri en annen plugins regler. Hvis to behandlere håndterer samme URL, avhenger vinneren av hook-prioritet og serverkonfigurasjon; hold én aktiv behandler for de samme omdirigeringene."
+
+#: admin/views/dashboard.php:178
+msgid "SeoMila prints nothing on the frontend."
+msgstr "SeoMila skriver ikke ut noe på frontend."
+
+#: admin/views/redirects/import-export.php:295
+msgid "SeoMila serves redirects through WordPress on template_redirect, before WordPress core canonical and old-slug redirects. Existing static files handled directly by the web server and pages cached before this point are not affected. Purge your page cache after changing rules."
+msgstr "SeoMila leverer omdirigeringer via WordPress på template_redirect, før WordPress' kanoniske omdirigeringer og omdirigeringer for gamle slugs. Eksisterende statiske filer som nettjeneren håndterer direkte og sider som ble bufret før dette punktet påvirkes ikke. Tøm sidebufferen etter at du endrer regler."
+
+#: includes/Admin/Setup.php:178
+msgid "SeoMila setup is not finished yet. %s"
+msgstr "SeoMila-oppsettet er ikke fullført ennå. %s"
+
+#: includes/Admin/Dashboard.php:172
+msgid "SeoMila stores metadata and follows the selected output mode."
+msgstr "SeoMila lagrer metadata og følger den valgte utskriftsmodusen."
+
+#: admin/views/ai/llms.php:84
+#: admin/views/setup.php:321
+msgid "Serve /llms.txt"
+msgstr "Tilby /llms.txt"
+
+#: admin/views/redirects/import-export.php:189
+msgid "Server configuration"
+msgstr "Serverkonfigurasjon"
+
+#: includes/Redirects/Cli.php:630
+msgid "Server configuration exported."
+msgstr "Serverkonfigurasjon eksportert."
+
+#: includes/Editor/ContentAnalysis.php:406
+msgid "Set a focus keyword to check keyword usage."
+msgstr "Angi et fokusnøkkelord for å kontrollere bruken."
+
+#: includes/Editor/ContentAnalysis.php:626
+msgid "Set a focus keyword to enable this check."
+msgstr "Angi et fokusnøkkelord for å aktivere denne sjekken."
+
+#: includes/AiSearch/Checks.php:276
+msgid "Set a site tagline or a short organization description."
+msgstr "Angi et nettstedsslagord eller en kort organisasjonsbeskrivelse."
+
+#: includes/Admin/Dashboard.php:145
+msgid "Set an organization or person name."
+msgstr "Angi et organisasjons- eller personnavn."
+
+#: includes/AiSearch/Checks.php:273
+msgid "Set the organization or person identity in the Schema settings."
+msgstr "Angi organisasjonens eller personens identitet i schema-innstillingene."
+
+#: includes/AiSearch/Checks.php:253
+msgid "Set the organization or person name in the Schema settings."
+msgstr "Angi organisasjonens eller personens navn i schema-innstillingene."
+
+#: admin/views/ai/llms.php:76
+#: admin/views/partials/primary-nav.php:46
+#: admin/views/partials/sidebar.php:58
+#: admin/views/settings.php:16
+#: includes/Admin/Admin.php:139
+#: includes/Admin/Admin.php:140
+#: includes/Admin/Admin.php:254
+#: includes/Admin/Dashboard.php:324
+#: includes/Redirects/Admin/RedirectsAdmin.php:226
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: admin/views/partials/saved-notice.php:21
+#: includes/Admin/Assets.php:136
+#: includes/Rest/SettingsController.php:108
+msgid "Settings saved."
+msgstr "Innstillinger lagret."
+
+#: admin/views/help.php:93
+msgid "Settings, post metadata and term metadata are kept when SeoMila is deactivated or uninstalled by default. Only if “Keep settings and metadata when SeoMila is deactivated or uninstalled” is turned off does deactivation or uninstall remove SeoMila data."
+msgstr "Innstillinger, innleggsmetadata og termmetadata beholdes som standard når SeoMila deaktiveres eller avinstalleres. Bare hvis «Behold innstillinger og metadata når SeoMila deaktiveres eller avinstalleres» er slått av, fjerner deaktivering eller avinstallering SeoMila-data."
+
+#: admin/views/partials/app-header.php:71
+#: admin/views/settings.php:54
+#: admin/views/setup.php:49
+#: includes/Admin/Setup.php:61
+#: includes/Admin/Setup.php:62
+#: includes/Admin/Setup.php:179
+msgid "Setup wizard"
+msgstr "Oppsettveiviser"
+
+#: includes/Admin/Dashboard.php:154
+msgid "Share cards fall back to the featured image only."
+msgstr "Delingskort faller bare tilbake på det utvalgte bildet."
+
+#: includes/AiSearch/Checks.php:285
+msgid "Show the author and link to an author page."
+msgstr "Vis forfatteren og lenk til en forfatterside."
+
+#: includes/AiSearch/Checks.php:291
+msgid "Show the last updated date and keep it current."
+msgstr "Vis sist oppdatert dato og hold den oppdatert."
+
+#: admin/views/redirects/import-export.php:260
+msgid "Showing the first %1$d of %2$d issues."
+msgstr "Viser de første %1$d av %2$d problemene."
+
+#: admin/views/ai/answers.php:23
+msgid "Signals that make content easier to answer: clear questions, short direct answers, definitions and structured steps. Nothing is generated or inserted automatically."
+msgstr "Signaler som gjør innholdet lettere å svare på: tydelige spørsmål, korte direkte svar, definisjoner og strukturerte trinn. Ingenting genereres eller settes inn automatisk."
+
+#: includes/Redirects/CompetitorImporter.php:30
+msgid "Simple 301 Redirects"
+msgstr "Simple 301 Redirects"
+
+#: includes/Admin/SettingsPages.php:455
+msgid "Site connections"
+msgstr "Nettstedstilkoblinger"
+
+#: admin/views/setup.php:218
+#: includes/Admin/SettingsPages.php:334
+#: includes/Admin/SettingsPages.php:340
+msgid "Site identity"
+msgstr "Nettstedets identitet"
+
+#: includes/Admin/Dashboard.php:134
+#: includes/Admin/Dashboard.php:140
+msgid "Site identity for structured data"
+msgstr "Nettstedets identitet for strukturerte data"
+
+#: admin/views/setup.php:168
+#: includes/Admin/SettingsPages.php:186
+msgid "Site name"
+msgstr "Nettstedsnavn"
+
+#: admin/views/redirects/form.php:105
+msgid "Site-relative path such as /old-page/. A full URL on this site is also accepted. Use an encoded path (%20 for spaces); query strings and fragments are not matched."
+msgstr "Nettstedsrelativ bane som /old-page/. En full URL på dette nettstedet godtas også. Bruk en kodet bane (%20 for mellomrom); spørringsstrenger og fragmenter matches ikke."
+
+#: admin/views/ai/crawlers.php:78
+#: admin/views/dashboard.php:229
+#: includes/Admin/SettingsPages.php:287
+msgid "Sitemap"
+msgstr "Nettstedskart"
+
+#: includes/Admin/Dashboard.php:160
+msgid "Sitemap content selection"
+msgstr "Innholdsvalg for nettstedskartet"
+
+#: includes/AiSearch/Checks.php:138
+msgid "Sitemap reachable"
+msgstr "Nettstedskart tilgjengelig"
+
+#: admin/views/dashboard.php:248
+#: includes/Admin/Dashboard.php:327
+msgid "Sitemap settings"
+msgstr "Innstillinger for nettstedskart"
+
+#: admin/views/setup.php:365
+msgid "Skip setup"
+msgstr "Hopp over oppsettet"
+
+#: admin/views/redirects/import-export.php:228
+msgid "Skip: %d"
+msgstr "Hoppet over: %d"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:654
+msgid "Skipped %1$d unsupported or unreadable rows from %2$s."
+msgstr "Hoppet over %1$d rader som ikke støttes eller ikke kunne leses fra %2$s."
+
+#: includes/Redirects/CompetitorImporter.php:35
+msgid "Slim SEO"
+msgstr "Slim SEO"
+
+#: admin/views/redirects/settings.php:162
+msgid "Slug changes"
+msgstr "Slug-endringer"
+
+#: admin/views/meta-box.php:65
+msgid "Social"
+msgstr "Sosialt"
+
+#: admin/views/partials/primary-nav.php:34
+#: admin/views/partials/sidebar.php:43
+#: admin/views/setup.php:27
+#: admin/views/setup.php:214
+#: admin/views/social-schema.php:21
+#: includes/Admin/Admin.php:118
+#: includes/Admin/Admin.php:119
+#: includes/Admin/Dashboard.php:326
+msgid "Social & Schema"
+msgstr "Sosialt og schema"
+
+#: admin/views/meta-box.php:211
+msgid "Social description"
+msgstr "Sosial beskrivelse"
+
+#: admin/views/help.php:53
+#: admin/views/meta-box.php:226
+#: admin/views/term-meta-box.php:177
+msgid "Social image"
+msgstr "Sosialt bilde"
+
+#: includes/Admin/SettingsPages.php:320
+msgid "Social sharing"
+msgstr "Sosial deling"
+
+#: admin/views/meta-box.php:193
+msgid "Social title"
+msgstr "Sosial tittel"
+
+#: includes/AiSearch/Checks.php:287
+msgid "Some external links could not be verified or returned an error."
+msgstr "Noen eksterne lenker kunne ikke verifiseres eller returnerte en feil."
+
+#: includes/AiSearch/Checks.php:269
+msgid "Some images have no ALT text."
+msgstr "Noen bilder mangler ALT-tekst."
+
+#: includes/AiSearch/Checks.php:284
+msgid "Some links use generic text such as \"click here\"."
+msgstr "Noen lenker bruker generisk tekst som «klikk her»."
+
+#: includes/AiSearch/Checks.php:258
+msgid "Some recommended properties are missing from the structured data."
+msgstr "Noen anbefalte egenskaper mangler fra de strukturerte dataene."
+
+#: includes/Admin/Assets.php:137
+#: includes/Rest/SettingsController.php:116
+msgid "Something went wrong. Please try again."
+msgstr "Noe gikk galt. Prøv igjen."
+
+#: admin/views/redirects/log.php:126
+msgid "Sort 404 log"
+msgstr "Sorter 404-loggen"
+
+#: admin/views/redirects/import-export.php:239
+#: admin/views/redirects/list.php:201
+#: admin/views/redirects/list.php:248
+msgid "Source"
+msgstr "Kilde"
+
+#: admin/views/ai/sources.php:17
+#: includes/AiSearch/Admin/AiAdmin.php:108
+#: includes/AiSearch/Admin/AiAdmin.php:175
+msgid "Source & Citations"
+msgstr "Kilder og siteringer"
+
+#: admin/views/ai/visibility.php:67
+msgid "Source URL"
+msgstr "Kilde-URL"
+
+#: admin/views/redirects/form.php:89
+msgid "Source path"
+msgstr "Kildebane"
+
+#: includes/AiSearch/Checks.php:283
+msgid "Source signal"
+msgstr "Kildesignal"
+
+#: admin/views/ai/sources.php:18
+msgid "Source transparency checks: external and internal links, author information and references. A well-known domain is only a signal, never proof of authority."
+msgstr "Kildetransparenssjekker: eksterne og interne lenker, forfatterinformasjon og referanser. Et kjent domene er bare et signal, aldri bevis på autoritet."
+
+#: admin/views/ai/entities.php:32
+msgid "Source: the WordPress site title, because no identity is configured."
+msgstr "Kilde: WordPress' nettstedstittel, fordi ingen identitet er konfigurert."
+
+#: admin/views/ai/entities.php:31
+msgid "Source: the identity configured in the Schema settings."
+msgstr "Kilde: identiteten konfigurert i schema-innstillingene."
+
+#: includes/AiSearch/Checks.php:96
+msgid "Sources and citations"
+msgstr "Kilder og siteringer"
+
+#: admin/views/redirects/settings.php:211
+msgid "Sources match paths using exact paths, prefixes or regular expressions. Exact rules win, then the longest prefix, then the first matching regex in rule order. Optional query string conditions (exact or contains) refine a match after the path; for the same path, a rule with a matching condition wins over one without."
+msgstr "Kilder matcher baner med exact-baner, prefikser eller regulære uttrykk. Exact-regler vinner først, deretter lengste prefiks, deretter første samsvarende regex i regelrekkefølge. Valgfrie spørringsstrengbetingelser (exact eller contains) avgrenser en match etter banen; for samme bane vinner en regel med samsvarende betingelse over en uten betingelse."
+
+#: includes/AiSearch/Checks.php:208
+msgid "Split long paragraphs so each one covers a single idea."
+msgstr "Del opp lange avsnitt slik at hvert avsnitt dekker én idé."
+
+#: includes/AiSearch/Checks.php:265
+msgid "Split long sentences and keep one idea per sentence."
+msgstr "Del opp lange setninger og hold én idé per setning."
+
+#: admin/views/redirects/form.php:279
+msgid "Start date and time"
+msgstr "Startdato og tid"
+
+#: admin/views/ai/crawlers.php:66
+#: admin/views/ai/crawlers.php:81
+#: admin/views/ai/llms.php:37
+#: admin/views/ai/partials/check-table.php:40
+#: admin/views/ai/partials/check-table.php:68
+#: admin/views/partials/sidebar.php:128
+#: admin/views/redirects/form.php:301
+msgid "Status"
+msgstr "Status"
+
+#: admin/views/dashboard.php:310
+msgid "Status values are read from this installation. No external requests are made by this page."
+msgstr "Statusverdiene leses fra denne installasjonen. Ingen eksterne forespørsler gjøres av denne siden."
+
+#: admin/views/setup.php:54
+msgid "Step %1$d of %2$d"
+msgstr "Steg %1$d av %2$d"
+
+#: includes/AiSearch/Checks.php:244
+msgid "Step-by-step explanation"
+msgstr "Steg-for-steg-forklaring"
+
+#: admin/views/redirects/settings.php:69
+msgid "Stored rules: %1$d total, %2$d active."
+msgstr "Lagrede regler: %1$d totalt, %2$d aktive."
+
+#: admin/views/redirects/settings.php:156
+msgid "Stores grouped normalized paths with hit counts and first/last seen timestamps only. No IP address, user agent, referrer or query string is saved. Logging runs on template_redirect priority 20, after WordPress core redirects; WordPress core 404 URL guessing is disabled while logging is active."
+msgstr "Lagrer bare grupperte normaliserte baner med treffantall og tidsstempler for første/siste gang. Ingen IP-adresse, brukeragent, henviser eller spørringsstreng lagres. Loggingen kjører på template_redirect med prioritet 20, etter WordPress-kjernens omdirigeringer; WordPress-gjetting av 404-URL-er er deaktivert mens loggingen er aktiv."
+
+#: includes/AiSearch/Checks.php:84
+msgid "Structured data"
+msgstr "Strukturerte data"
+
+#: includes/AiSearch/Checks.php:259
+msgid "Structured data URLs"
+msgstr "URL-er i strukturerte data"
+
+#: includes/AiSearch/Checks.php:260
+msgid "Structured data does not match the visible page data."
+msgstr "Strukturerte data samsvarer ikke med den synlige sidens data."
+
+#: admin/views/ai/schema.php:30
+#: includes/Admin/Dashboard.php:182
+#: includes/Admin/SettingsPages.php:433
+msgid "Structured data nodes"
+msgstr "Noder for strukturerte data"
+
+#: admin/views/ai/recommendations.php:84
+msgid "Suggested solution"
+msgstr "Foreslått løsning"
+
+#: admin/views/help.php:74
+msgid "Supported key aliases: title / seo_title / meta_title, description / meta_description, primary_keyword / focus_keyword / keyword, canonical / canonical_url. Only http and https canonical URLs are accepted."
+msgstr "Støttede nøkkelaliaser: title / seo_title / meta_title, description / meta_description, primary_keyword / focus_keyword / keyword, canonical / canonical_url. Bare http- og https-kanoniske URL-er godtas."
+
+#: admin/views/setup.php:118
+#: includes/Admin/SettingsPages.php:542
+msgid "Switching the mode never deletes stored metadata."
+msgstr "Å bytte modus sletter aldri lagret metadata."
+
+#: admin/views/help.php:90
+msgid "Tags appear twice on the page?"
+msgstr "Vises taggene to ganger på siden?"
+
+#: includes/Admin/SettingsPages.php:258
+msgid "Taxonomy terms with SEO fields"
+msgstr "Taksonomitermer med SEO-felt"
+
+#: admin/views/ai/partials/check-table.php:63
+msgid "Technical"
+msgstr "Teknisk"
+
+#: admin/views/ai/dashboard.php:27
+msgid "Technical and content signals that make a page easier for search and answer engines to access, understand and quote. The score is an internal diagnostic, not a ranking or citation promise."
+msgstr "Tekniske og innholdsmessige signaler som gjør en side lettere for søkemotorer og svarmotorer å nå, forstå og sitere. Poengsummen er en intern diagnose, ikke et løfte om rangering eller sitering."
+
+#: admin/views/ai/dashboard.php:203
+msgid "Technical: measured from robots.txt, HTTP responses, headers, meta tags and JSON-LD."
+msgstr "Teknisk: målt fra robots.txt, HTTP-svar, hoder, metatagger og JSON-LD."
+
+#: includes/Admin/SettingsPages.php:282
+msgid "Term fields: SEO title, meta description, canonical URL, robots directives and social image, edited on each term screen."
+msgstr "Termfelt: SEO-tittel, meta-beskrivelse, kanonisk URL, robotsdirektiver og sosialt bilde, redigert på hver termskjerm."
+
+#: admin/views/redirects/settings.php:135
+msgid "The 404 log table does not exist yet. Enable the module and save settings to create it."
+msgstr "404-loggtabellen finnes ikke ennå. Aktiver modulen og lagre innstillingene for å opprette den."
+
+#: admin/views/redirects/log.php:56
+msgid "The 404 log table is not available yet. Reload this screen or enable the module in Settings to create it."
+msgstr "404-loggtabellen er ikke tilgjengelig ennå. Last inn dette skjermbildet på nytt eller aktiver modulen i innstillingene for å opprette den."
+
+#: admin/views/about.php:38
+msgid "The AI Search Optimization module extends this with deterministic, local checks for AI search and answer engines: crawler access for eight agents, content structure and quality signals, answer and entity analysis, source transparency, a schema validator, an optional virtual llms.txt and manual AI citation tracking. Its score is an internal diagnostic, not a ranking or citation promise."
+msgstr "AI-søksoptimaliseringsmodulen utvider dette med deterministiske, lokale sjekker for AI-søk og svarmotorer: crawlertilgang for åtte agenter, signaler for innholdsstruktur og kvalitet, svars- og entitetsanalyse, kildetransparens, en schema-validator, en valgfri virtuell llms.txt og manuell AI-siteringssporing. Poengsummen er en intern diagnose, ikke et løfte om rangering eller sitering."
+
+#: admin/views/help.php:80
+msgid "The AI Search screens are extra diagnostics: crawler access, content structure, answers, entities, sources, a schema validator, an optional virtual llms.txt and manual AI citation tracking. No AI API is called and nothing is generated automatically."
+msgstr "AI-søksskjermene er ekstra diagnostikk: crawlertilgang, innholdsstruktur, svar, entiteter, kilder, en schema-validator, en valgfri virtuell llms.txt og manuell AI-siteringssporing. Ingen AI-API kalles og ingenting genereres automatisk."
+
+#: includes/Redirects/Importer.php:298
+msgid "The CSV file could not be read."
+msgstr "CSV-filen kunne ikke leses."
+
+#: includes/Redirects/Importer.php:328
+msgid "The CSV header must contain at least source_path, target_url and status_code columns."
+msgstr "CSV-hoderaden må inneholde minst kolonnene source_path, target_url og status_code."
+
+#: includes/Redirects/Importer.php:322
+msgid "The CSV header row is empty or contains duplicate column names."
+msgstr "CSV-hoderaden er tom eller inneholder dupliserte kolonnenavn."
+
+#: includes/Redirects/Importer.php:382
+msgid "The JSON file does not contain any redirect rules."
+msgstr "JSON-filen inneholder ingen omdirigeringsregler."
+
+#: admin/views/help.php:91
+msgid "The JSON import says no supported fields were found?"
+msgstr "JSON-importen sier at ingen støttede felt ble funnet?"
+
+#: admin/views/ai/crawlers.php:146
+msgid "The OpenAI agents are not interchangeable: OAI-SearchBot is about search discovery, GPTBot is a model-training control, and ChatGPT-User is a user-initiated fetch."
+msgstr "OpenAI-agentene er ikke utskiftbare: OAI-SearchBot handler om søkeoppdagelse, GPTBot er en modelltreningkontroll og ChatGPT-User er en brukerinitiert henting."
+
+#: includes/Editor/ContentAnalysis.php:327
+msgid "The SEO title has %d characters and may be truncated in search results. Keep the key message early; this is a display hint, not a ranking rule."
+msgstr "SEO-tittelen har %d tegn og kan bli avkortet i søkeresultater. Sett hovedbudskapet først; dette er et visningstips, ikke en rangeringsregel."
+
+#: includes/Admin/Dashboard.php:307
+msgid "The WordPress core sitemap is disabled on this site."
+msgstr "WordPress' kjernenettstedskart er deaktivert på dette nettstedet."
+
+#: includes/AiSearch/Checks.php:141
+msgid "The XML sitemap could not be fetched."
+msgstr "XML-nettstedskartet kunne ikke hentes."
+
+#: admin/views/about.php:48
+msgid "The administration is translation-ready and ships twelve bundled translations: Serbian (Cyrillic), Croatian, Bosnian, Bulgarian, Slovenian, German, Spanish, French, Russian, Swedish, Norwegian Bokmål and Welsh."
+msgstr "Administrasjonen er oversettelsesklar og leveres med tolv medfølgende oversettelser: serbisk (kyrillisk), kroatisk, bosnisk, bulgarsk, slovensk, tysk, spansk, fransk, russisk, svensk, norsk (bokmål) og walisisk."
+
+#: includes/AiSearch/Checks.php:255
+msgid "The analysed document has no Article or BlogPosting node."
+msgstr "Det analyserte dokumentet har ingen Article- eller BlogPosting-node."
+
+#: includes/AiSearch/Checks.php:290
+msgid "The analysed document has no publication date."
+msgstr "Det analyserte dokumentet har ingen publiseringsdato."
+
+#: includes/Editor/MetaBox.php:202
+msgid "The analysis could not be loaded."
+msgstr "Analysen kunne ikke lastes inn."
+
+#: includes/Editor/ContentAnalysis.php:448
+msgid "The content contains an H1 heading."
+msgstr "Innholdet inneholder en H1-overskrift."
+
+#: includes/AiSearch/Checks.php:183
+msgid "The content does not have exactly one H1 heading."
+msgstr "Innholdet har ikke nøyaktig én H1-overskrift."
+
+#: includes/AiSearch/Checks.php:286
+msgid "The content does not point to primary documentation or research."
+msgstr "Innholdet peker ikke til primær dokumentasjon eller forskning."
+
+#: includes/Editor/ContentAnalysis.php:609
+msgid "The content has %d words. This is informational, not a ranking factor."
+msgstr "Innholdet har %d ord. Dette er informativt og ikke en rangeringsfaktor."
+
+#: includes/AiSearch/Checks.php:266
+msgid "The content has few concrete facts such as numbers, dates or units."
+msgstr "Innholdet har få konkrete fakta som tall, datoer eller enheter."
+
+#: includes/Editor/ContentAnalysis.php:449
+msgid "The content has no H1 heading. The theme may render the post title as H1, so check the page."
+msgstr "Innholdet har ingen H1-overskrift. Temaet kan gjengi innleggets tittel som H1, så sjekk siden."
+
+#: includes/AiSearch/Checks.php:199
+msgid "The content has no clear introductory paragraph before the first subheading."
+msgstr "Innholdet har ingen tydelig innledende avsnitt før første underoverskrift."
+
+#: includes/AiSearch/Checks.php:281
+msgid "The content has no external links."
+msgstr "Innholdet har ingen eksterne lenker."
+
+#: includes/Editor/ContentAnalysis.php:460
+msgid "The content has no images. Add relevant images when they help the reader."
+msgstr "Innholdet har ingen bilder. Legg til relevante bilder når de hjelper leseren."
+
+#: includes/AiSearch/Checks.php:282
+msgid "The content has no internal links."
+msgstr "Innholdet har ingen interne lenker."
+
+#: includes/AiSearch/Checks.php:223
+msgid "The content has no question-shaped headings."
+msgstr "Innholdet har ingen spørsmålsformede overskrifter."
+
+#: includes/AiSearch/Checks.php:263
+msgid "The content is too short to cover the topic."
+msgstr "Innholdet er for kort til å dekke emnet."
+
+#: includes/AiSearch/Content/SourceChecker.php:135
+msgid "The content points to primary documentation, research or a sources section."
+msgstr "Innholdet peker til primær dokumentasjon, forskning eller en kildeseksjon."
+
+#: includes/Admin/Dashboard.php:165
+msgid "The core sitemap is disabled or empty."
+msgstr "Kjernenettstedskartet er deaktivert eller tomt."
+
+#: admin/views/ai/crawlers.php:46
+msgid "The crawler check has not run yet. It fetches robots.txt, the homepage and the sitemap once, then caches the result for one hour."
+msgstr "Crawlersjekken har ikke kjørt ennå. Den henter robots.txt, hjemmesiden og nettstedskartet én gang og bufrer deretter resultatet i én time."
+
+#: includes/Redirects/UrlValidator.php:263
+msgid "The destination URL cannot contain a username or password."
+msgstr "Destinasjons-URL-en kan ikke inneholde et brukernavn eller passord."
+
+#: includes/Redirects/UrlValidator.php:269
+#: includes/Redirects/UrlValidator.php:315
+msgid "The destination URL has an invalid host name."
+msgstr "Destinasjons-URL-en har et ugyldig vertsnavn."
+
+#: includes/Redirects/UrlValidator.php:443
+msgid "The destination URL has an invalid port number."
+msgstr "Destinasjons-URL-en har et ugyldig portnummer."
+
+#: includes/Redirects/UrlValidator.php:180
+#: includes/Redirects/UrlValidator.php:287
+#: includes/Redirects/UrlValidator.php:332
+msgid "The destination URL is too long. The maximum is %d characters."
+msgstr "Destinasjons-URL-en er for lang. Maksimalt antall tegn er %d."
+
+#: includes/Redirects/UrlValidator.php:259
+msgid "The destination URL must use http or https."
+msgstr "Destinasjons-URL-en må bruke http eller https."
+
+#: includes/Redirects/UrlValidator.php:148
+#: includes/Redirects/UrlValidator.php:357
+msgid "The destination contains characters that are not allowed in a URL. Encode spaces as %20."
+msgstr "Destinasjonen inneholder tegn som ikke er tillatt i en URL. Kode mellomrom som %20."
+
+#: includes/Redirects/RuleDiagnostics.php:85
+msgid "The destination is redirected again by additional rules (%d hops after this rule). Point this rule directly to the final URL to avoid a redirect chain."
+msgstr "Destinasjonen omdirigeres igjen av andre regler (%d hopp etter denne regelen). Pek denne regelen direkte til den endelige URL-en for å unngå en omdirigeringskjede."
+
+#: includes/Redirects/RuleDiagnostics.php:56
+msgid "The destination is the home page. Sending many URLs to the home page can be treated as a soft 404 error by search engines."
+msgstr "Destinasjonen er forsiden. Å sende mange URL-er til forsiden kan bli behandlet som en soft 404-feil av søkemotorer."
+
+#: includes/Redirects/RuleDiagnostics.php:57
+msgid "The destination is the home page. Use it only when the old URL was consolidated into the home page."
+msgstr "Destinasjonen er forsiden. Bruk den bare når den gamle URL-en ble konsolidert på forsiden."
+
+#: includes/Redirects/UrlValidator.php:361
+msgid "The destination path cannot contain \".\" or \"..\" segments."
+msgstr "Destinasjonsbanen kan ikke inneholde segmentene \".\" eller \"..\"."
+
+#: includes/AiSearch/Checks.php:291
+msgid "The document does not report when it was last updated."
+msgstr "Dokumentet oppgir ikke når det sist ble oppdatert."
+
+#: includes/AiSearch/Checks.php:267
+msgid "The document has no author information."
+msgstr "Dokumentet har ingen forfatterinformasjon."
+
+#: includes/AiSearch/Checks.php:292
+msgid "The document has not been updated for a long time."
+msgstr "Dokumentet har ikke blitt oppdatert på lenge."
+
+#: includes/Redirects/RuleValidator.php:160
+msgid "The end date must be after the start date."
+msgstr "Sluttdatoen må være etter startdatoen."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:69
+msgid "The entity \"%s\" appears in the title."
+msgstr "Entiteten «%s» vises i tittelen."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:71
+msgid "The entity \"%s\" does not appear in the title."
+msgstr "Entiteten «%s» vises ikke i tittelen."
+
+#: includes/AiSearch/Checks.php:278
+msgid "The entity has no declared relationship to the content."
+msgstr "Entiteten har ingen deklarert relasjon til innholdet."
+
+#: includes/AiSearch/Checks.php:274
+msgid "The entity name does not appear in the title."
+msgstr "Entitetsnavnet vises ikke i tittelen."
+
+#: includes/AiSearch/Checks.php:275
+msgid "The entity name is not used consistently in the content."
+msgstr "Entitetsnavnet brukes ikke konsekvent i innholdet."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1092
+msgid "The export could not be generated."
+msgstr "Eksporten kunne ikke genereres."
+
+#: includes/Redirects/Cli.php:490
+#: includes/Redirects/Cli.php:627
+msgid "The export file could not be written."
+msgstr "Eksportfilen kunne ikke skrives."
+
+#: admin/views/help.php:62
+msgid "The file can also contain related_keywords, as in the example below. SeoMila accepts the structure, but the plugin has no related-keyword field, so related_keywords is not imported."
+msgstr "Filen kan også inneholde related_keywords, som i eksempelet nedenfor. SeoMila godtar strukturen, men pluginen har ikke noe felt for relaterte søkeord, så related_keywords importeres ikke."
+
+#: includes/Editor/MetaBox.php:207
+msgid "The file is not valid JSON or is not a supported SEO file."
+msgstr "Filen er ikke gyldig JSON eller er ikke en støttet SEO-fil."
+
+#: includes/Redirects/Importer.php:372
+msgid "The file is not valid JSON."
+msgstr "Filen er ikke gyldig JSON."
+
+#: includes/Editor/MetaBox.php:206
+msgid "The file is too large (maximum 512 KB)."
+msgstr "Filen er for stor (maksimalt 512 KB)."
+
+#: includes/Editor/ContentAnalysis.php:728
+msgid "The first heading is deeper than H2, so the outline starts below the top level."
+msgstr "Den første overskriften er dypere enn H2, så disposisjonen starter under toppnivået."
+
+#: includes/Editor/ContentAnalysis.php:430
+msgid "The focus keyword appears %1$d times (%2$s%% of the content)."
+msgstr "Fokusnøkkelordet forekommer %1$d ganger (%2$s%% av innholdet)."
+
+#: includes/Editor/ContentAnalysis.php:418
+msgid "The focus keyword appears %1$d times (%2$s%% of the content). Avoid repeating it unnaturally."
+msgstr "Fokusnøkkelordet forekommer %1$d ganger (%2$s%% av innholdet). Unngå unaturlige gjentakelser."
+
+#: includes/Editor/ContentAnalysis.php:533
+msgid "The focus keyword appears in image ALT text %d times. Use natural descriptions instead of repeating it."
+msgstr "Fokusnøkkelordet forekommer i bildenes ALT-tekst %d ganger. Bruk naturlige beskrivelser i stedet for å gjenta det."
+
+#: includes/Editor/ContentAnalysis.php:410
+msgid "The focus keyword does not appear in the content."
+msgstr "Fokusnøkkelordet forekommer ikke i innholdet."
+
+#: includes/Editor/ContentAnalysis.php:634
+msgid "The focus keyword was found."
+msgstr "Fokusnøkkelordet ble funnet."
+
+#: includes/Editor/ContentAnalysis.php:635
+msgid "The focus keyword was not found here. Google understands synonyms and variations, so treat this as a suggestion rather than a strict rule."
+msgstr "Fokusnøkkelordet ble ikke funnet her. Google forstår synonymer og varianter, så behandle dette som et forslag og ikke en streng regel."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:969
+msgid "The form could not be saved. Check the values and try again."
+msgstr "Skjemaet kunne ikke lagres. Kontroller verdiene og prøv igjen."
+
+#: includes/Editor/ContentAnalysis.php:353
+msgid "The generated meta description has %d characters. Search engines may truncate it, especially on mobile; add a custom meta description with the key message first."
+msgstr "Den genererte metabeskrivelsen har %d tegn. Søkemotorer kan avkorte den, spesielt på mobil; legg til en egendefinert metabeskrivelse med hovedbudskapet først."
+
+#: includes/AiSearch/Checks.php:253
+msgid "The graph has no Organization or Person node."
+msgstr "Grafen har ingen Organisasjon- eller Person-node."
+
+#: includes/AiSearch/Checks.php:254
+msgid "The graph has no WebSite node."
+msgstr "Grafen har ingen WebSite-node."
+
+#: admin/views/ai/schema.php:26
+msgid "The graph has no nodes."
+msgstr "Grafen har ingen noder."
+
+#: includes/Redirects/UrlValidator.php:118
+msgid "The home page cannot be used as a redirect source."
+msgstr "Forsiden kan ikke brukes som omdirigeringskilde."
+
+#: includes/AiSearch/Checks.php:149
+msgid "The homepage did not return a successful HTTP status."
+msgstr "Hjemmesiden returnerte ingen vellykket HTTP-status."
+
+#: includes/AiSearch/Checks.php:165
+msgid "The homepage has no self-referencing canonical URL."
+msgstr "Hjemmesiden har ingen selv-refererende kanonisk URL."
+
+#: includes/AiSearch/Checks.php:157
+msgid "The homepage meta robots tag contains noindex."
+msgstr "Hjemmesidens meta robots-tagg inneholder noindex."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:48
+msgid "The identity falls back to the site name \"%s\"; set an organization or person identity."
+msgstr "Identiteten faller tilbake på nettstedsnavnet «%s»; angi en organisasjons- eller personidentitet."
+
+#: includes/Admin/Dashboard.php:136
+msgid "The identity node is disabled in the Schema settings."
+msgstr "Identitetsnoden er deaktivert i schema-innstillingene."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:116
+msgid "The identity node is disabled in the settings."
+msgstr "Identitetsnoden er deaktivert i innstillingene."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:131
+msgid "The identity node matches the configured entity name."
+msgstr "Identitetsnoden samsvarer med det konfigurerte entitetsnavnet."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:132
+msgid "The identity node name differs from the configured entity name."
+msgstr "Identitetsnodens navn avviker fra det konfigurerte entitetsnavnet."
+
+#: admin/views/setup.php:227
+#: includes/Admin/SettingsPages.php:350
+msgid "The identity node of the structured data graph."
+msgstr "Identitetsnoden i grafen for strukturerte data."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1093
+msgid "The import could not be completed. See the message above the form for details."
+msgstr "Importen kunne ikke fullføres. Se meldingen over skjemaet for detaljer."
+
+#: includes/Redirects/Importer.php:349
+#: includes/Redirects/Importer.php:386
+msgid "The import file contains too many rows. The maximum is 1000."
+msgstr "Importfilen inneholder for mange rader. Maksimalt antall er 1000."
+
+#: includes/Redirects/Cli.php:411
+#: includes/Redirects/Cli.php:418
+msgid "The import file could not be read."
+msgstr "Importfilen kunne ikke leses."
+
+#: includes/Redirects/Importer.php:356
+msgid "The import file does not contain any redirect rows."
+msgstr "Importfilen inneholder ingen omdirigeringsrader."
+
+#: includes/Redirects/Importer.php:42
+msgid "The import file is empty."
+msgstr "Importfilen er tom."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:598
+#: includes/Redirects/Importer.php:36
+msgid "The import file is too large. The maximum size is 1 MB."
+msgstr "Importfilen er for stor. Maksimal størrelse er 1 MB."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:739
+msgid "The import preview has expired. Upload the file again."
+msgstr "Importforhåndsvisningen er utløpt. Last opp filen på nytt."
+
+#: includes/AiSearch/Content/SourceChecker.php:141
+msgid "The link check has not run."
+msgstr "Lenkesjekken har ikke kjørt."
+
+#: includes/AiSearch/Checks.php:270
+msgid "The main topic or focus keyword is missing from the title."
+msgstr "Hovedemnet eller fokusnøkkelordet mangler i tittelen."
+
+#: includes/Editor/ContentAnalysis.php:386
+msgid "The meta description has %d characters."
+msgstr "Meta-beskrivelsen har %d tegn."
+
+#: includes/Editor/ContentAnalysis.php:364
+msgid "The meta description has %d characters. Search engines may truncate it, especially on mobile; put the key message first."
+msgstr "Metabeskrivelsen har %d tegn. Søkemotorer kan avkorte den, spesielt på mobil; sett hovedbudskapet først."
+
+#: includes/Editor/ContentAnalysis.php:376
+msgid "The meta description is generated from the excerpt or content (%d characters). Add a custom meta description to control the wording."
+msgstr "Metabeskrivelsen genereres fra utdraget eller innholdet (%d tegn). Legg til en egendefinert metabeskrivelse for å styre ordlyden."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:261
+msgid "The modified date is missing."
+msgstr "Endringsdatoen mangler."
+
+#: admin/views/redirects/settings.php:77
+msgid "The module is enabled, but there are no active rules yet."
+msgstr "Modulen er aktivert, men det finnes ingen aktive regler ennå."
+
+#: includes/AiSearch/Checks.php:264
+msgid "The opening does not name the main topic."
+msgstr "Innledningen nevner ikke hovedemnet."
+
+#: includes/Editor/ContentAnalysis.php:164
+msgid "The post could not be found."
+msgstr "Innlegget kunne ikke finnes."
+
+#: admin/views/help.php:55
+msgid "The preview and character counters help you write a clear title and description, and the content analysis runs locally while you edit. Save the post to apply the changes."
+msgstr "Forhåndsvisningen og tegntellerne hjelper deg å skrive en tydelig tittel og beskrivelse, og innholdsanalysen kjører lokalt mens du redigerer. Lagre innlegget for å bruke endringene."
+
+#: admin/views/ai/llms.php:126
+msgid "The preview is generated from the current public content. Password-protected, private, draft and noindex entries are excluded."
+msgstr "Forhåndsvisningen genereres fra det gjeldende offentlige innholdet. Passordbeskyttede, private, utkast og noindex-oppføringer utelates."
+
+#: admin/views/meta-box.php:301
+msgid "The preview is illustrative and does not guarantee the exact appearance of search results."
+msgstr "Forhåndsvisningen er illustrerende og garanterer ikke nøyaktig utseende på søkeresultatene."
+
+#: includes/AiSearch/Checks.php:273
+msgid "The primary entity of the site is not clearly identified."
+msgstr "Nettstedets primære entitet er ikke tydelig identifisert."
+
+#: includes/Redirects/QueryCondition.php:46
+msgid "The query condition cannot contain a fragment (#)."
+msgstr "Spørringsbetingelsen kan ikke inneholde et fragment (#)."
+
+#: includes/Redirects/QueryCondition.php:58
+#: includes/Redirects/QueryCondition.php:78
+msgid "The query condition is too long. The maximum is %d characters."
+msgstr "Spørringsbetingelsen er for lang. Maksimum er %d tegn."
+
+#: admin/views/ai/dashboard.php:23
+#: admin/views/ai/recommendations.php:14
+msgid "The recommendation could not be updated."
+msgstr "Anbefalingen kunne ikke oppdateres."
+
+#: admin/views/help.php:61
+msgid "The recommended structure uses three main keys: title, description and primary_keyword. You can also include the optional keys canonical and robots_index (default, index, noindex) and robots_follow (default, follow, nofollow). The values may be placed directly at the top level or inside a nested “seo” object."
+msgstr "Den anbefalte strukturen bruker tre hovednøkler: title, description og primary_keyword. Du kan også inkludere de valgfrie nøklene canonical og robots_index (default, index, noindex) samt robots_follow (default, follow, nofollow). Verdiene kan plasseres direkte på toppnivå eller i et nestet «seo»-objekt."
+
+#: admin/views/ai/visibility.php:18
+msgid "The record could not be saved."
+msgstr "Registreringen kunne ikke lagres."
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:112
+msgid "The record is incomplete or invalid."
+msgstr "Registreringen er ufullstendig eller ugyldig."
+
+#: admin/views/redirects/log.php:63
+msgid "The redirect module is disabled, so 404 requests are not being logged. Existing entries stay available below."
+msgstr "Omdirigeringsmodulen er deaktivert, så 404-forespørsler logges ikke. Eksisterende oppføringer er fortsatt tilgjengelige nedenfor."
+
+#: admin/views/redirects/list.php:88
+msgid "The redirect module is disabled. Rules are stored and editable, but they are not applied on the frontend until you enable the module."
+msgstr "Omdirigeringsmodulen er deaktivert. Reglene lagres og kan redigeres, men de brukes ikke på frontend før du aktiverer modulen."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1087
+#: includes/Redirects/Cli.php:263
+#: includes/Redirects/RedirectRepository.php:415
+msgid "The redirect rule could not be found."
+msgstr "Omdirigeringsregelen kunne ikke finnes."
+
+#: includes/Redirects/RedirectRepository.php:398
+#: includes/Redirects/RedirectRepository.php:431
+msgid "The redirect rule could not be saved because of a database error."
+msgstr "Omdirigeringsregelen kunne ikke lagres på grunn av en databasefeil."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1088
+msgid "The redirect rule could not be saved. Check the fields below."
+msgstr "Omdirigeringsregelen kunne ikke lagres. Kontroller feltene nedenfor."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1091
+msgid "The redirect table could not be created or updated. Check database permissions and try again."
+msgstr "Omdirigeringstabellen kunne ikke opprettes eller oppdateres. Kontroller databasetillatelsene og prøv igjen."
+
+#: admin/views/redirects/settings.php:50
+msgid "The redirect table does not exist yet. Enable the module and save settings to create it."
+msgstr "Omdirigeringstabellen finnes ikke ennå. Aktiver modulen og lagre innstillingene for å opprette den."
+
+#: admin/views/redirects/list.php:81
+msgid "The redirect table is not available yet. Reload this screen or enable the module in Settings to create it."
+msgstr "Omdirigeringstabellen er ikke tilgjengelig ennå. Last inn denne skjermen på nytt eller aktiver modulen i innstillingene for å opprette den."
+
+#: includes/Redirects/RuleValidator.php:231
+msgid "The regular expression cannot contain #. Use \\x23 for a literal hash."
+msgstr "Det regulære uttrykket kan ikke inneholde #. Bruk \\x23 for et bokstavelig nummertegn."
+
+#: includes/Redirects/RuleValidator.php:224
+msgid "The regular expression is too long. The maximum is %d characters."
+msgstr "Det regulære uttrykket er for langt. Maksimum er %d tegn."
+
+#: admin/views/ai/llms.php:21
+#: includes/Admin/Setup.php:232
+msgid "The request could not be completed."
+msgstr "Forespørselen kunne ikke fullføres."
+
+#: includes/AiSearch/Checks.php:173
+msgid "The response header contains a restrictive X-Robots-Tag."
+msgstr "Svarhodet inneholder en begrensende X-Robots-Tag."
+
+#: includes/AiSearch/Checks.php:119
+msgid "The robots.txt file could not be read, so access rules could not be evaluated."
+msgstr "robots.txt-filen kunne ikke leses, så tilgangsreglene kunne ikke evalueres."
+
+#: includes/AiSearch/Checks.php:131
+msgid "The robots.txt rules block %s from the site."
+msgstr "robots.txt-reglene blokkerer %s fra nettstedet."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1089
+msgid "The rule was not activated because it would create a redirect loop."
+msgstr "Regelen ble ikke aktivert fordi den ville opprette en omdirigeringsløkke."
+
+#: includes/Redirects/Importer.php:147
+msgid "The rule would create a redirect loop and was not imported."
+msgstr "Regelen ville opprette en omdirigeringsløkke og ble ikke importert."
+
+#: includes/Redirects/Cli.php:194
+#: includes/Redirects/Cli.php:320
+msgid "The rule would create a redirect loop."
+msgstr "Regelen ville opprette en omdirigeringsløkke."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:352
+msgid "The rule would create a redirect loop. Choose a destination outside the source path."
+msgstr "Regelen ville opprette en omdirigeringsløkke. Velg en destinasjon utenfor kildebanen."
+
+#: admin/views/ai/content.php:14
+msgid "The selected document is not available for analysis."
+msgstr "Det valgte dokumentet er ikke tilgjengelig for analyse."
+
+#: includes/Admin/Dashboard.php:303
+msgid "The site identity is Organization, but no organization name is set. The Organization node will be omitted from the structured data."
+msgstr "Nettstedets identitet er Organisasjon, men ingen organisasjonsnavn er angitt. Organisasjon-noden utelates fra de strukturerte dataene."
+
+#: includes/Redirects/UrlValidator.php:75
+msgid "The source URL must use http or https."
+msgstr "Kilde-URL-en må bruke http eller https."
+
+#: includes/Redirects/UrlValidator.php:55
+#: includes/Redirects/UrlValidator.php:108
+msgid "The source contains characters that are not allowed in a URL path. Encode spaces as %20."
+msgstr "Kilden inneholder tegn som ikke er tillatt i en URL-bane. Kode mellomrom som %20."
+
+#: includes/Redirects/UrlValidator.php:59
+#: includes/Redirects/UrlValidator.php:102
+msgid "The source must be a path without a query string or fragment. Redirect rules match paths only in this version."
+msgstr "Kilden må være en bane uten spørringsstreng eller fragment. Omdirigeringsregler matcher bare baner i denne versjonen."
+
+#: includes/Redirects/UrlValidator.php:89
+msgid "The source must be on this site. Enter only the path, or a full URL on this site."
+msgstr "Kilden må være på dette nettstedet. Skriv inn bare banen eller en fullstendig URL på dette nettstedet."
+
+#: includes/Redirects/UrlValidator.php:112
+msgid "The source path cannot contain \".\" or \"..\" segments."
+msgstr "Kildebanen kan ikke inneholde segmentene \".\" eller \"..\"."
+
+#: includes/Redirects/UrlValidator.php:126
+msgid "The source path is too long. The maximum is %d characters."
+msgstr "Kildebanen er for lang. Maksimalt antall tegn er %d."
+
+#: includes/Redirects/RuleDiagnostics.php:66
+msgid "The source path matches published content (post ID %d). This redirect will take precedence over that URL; update internal links and the sitemap if needed."
+msgstr "Kildebanen samsvarer med publisert innhold (innleggs-ID %d). Denne omdirigeringen vil ha forrang overfor den URL-en; oppdater interne lenker og nettstedskartet ved behov."
+
+#: includes/AiSearch/Checks.php:277
+msgid "The structured data does not describe the configured entity."
+msgstr "De strukturerte dataene beskriver ikke den konfigurerte entiteten."
+
+#: includes/AiSearch/Checks.php:252
+msgid "The structured data graph is missing or is not valid JSON."
+msgstr "Grafen for strukturerte data mangler eller er ikke gyldig JSON."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:154
+msgid "The structured data links the identity to the content."
+msgstr "De strukturerte dataene kobler identiteten til innholdet."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:236
+msgid "The structured data matches the visible page data."
+msgstr "De strukturerte dataene samsvarer med den synlige sidens data."
+
+#: includes/Admin/Dashboard.php:125
+msgid "The template hides the post title."
+msgstr "Malen skjuler innleggets tittel."
+
+#: includes/Admin/Dashboard.php:299
+msgid "The title template has no {title} placeholder, so the post title will not appear in generated titles."
+msgstr "Tittelmallen mangler plassholderen {title}, så innleggets tittel vises ikke i genererte titler."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:211
+msgid "The topic \"%s\" appears early."
+msgstr "Emnet «%s» vises tidlig."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:296
+msgid "The topic \"%s\" appears in the title."
+msgstr "Emnet «%s» vises i tittelen."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:214
+msgid "The topic \"%s\" does not appear in the opening."
+msgstr "Emnet «%s» vises ikke i innledningen."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:299
+msgid "The topic \"%s\" is missing from the title."
+msgstr "Emnet «%s» mangler i tittelen."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:591
+#: includes/Redirects/Admin/RedirectsAdmin.php:606
+msgid "The uploaded file could not be read."
+msgstr "Den opplastede filen kunne ikke leses."
+
+#: admin/views/dashboard.php:78
+msgid "Theme also prints metadata"
+msgstr "Temaet skriver også ut metadata"
+
+#: admin/views/setup.php:143
+#: includes/Admin/SettingsPages.php:565
+msgid "Theme metadata output"
+msgstr "Tema-metadatautskrift"
+
+#: admin/views/redirects/import-export.php:287
+msgid "There are no valid new or updated rules to apply. Fix the reported errors and upload the file again."
+msgstr "Det finnes ingen gyldige nye eller oppdaterte regler å bruke. Rett de rapporterte feilene og last opp filen på nytt."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:76
+#: includes/AiSearch/Content/ContentAnalyzer.php:116
+#: includes/Editor/ContentAnalysis.php:440
+#: includes/Editor/ContentAnalysis.php:441
+msgid "There is no content to analyse."
+msgstr "Det er ingen innhold å analysere."
+
+#: includes/AiSearch/Checks.php:276
+msgid "There is no description for the site entity."
+msgstr "Det finnes ingen beskrivelse for nettstedentiteten."
+
+#: includes/Redirects/UrlValidator.php:297
+msgid "This destination is on another domain. Tick \"External destination\" to confirm it."
+msgstr "Denne destinasjonen ligger på et annet domene. Merk «Ekstern destinasjon» for å bekrefte."
+
+#: includes/Redirects/Handler.php:299
+msgid "This page is no longer available."
+msgstr "Denne siden er ikke lenger tilgjengelig."
+
+#: includes/Redirects/Handler.php:296
+msgid "This page is unavailable for legal reasons."
+msgstr "Denne siden er utilgjengelig av juridiske årsaker."
+
+#: includes/Redirects/UrlValidator.php:122
+msgid "This path belongs to WordPress system routes and cannot be redirected."
+msgstr "Denne banen tilhører WordPress' systembaner og kan ikke omdirigeres."
+
+#: includes/Redirects/CompetitorImporter.php:92
+msgid "This redirect source is not supported."
+msgstr "Denne omdirigeringskilden støttes ikke."
+
+#: includes/Admin/SettingsPages.php:224
+msgid "Title separator"
+msgstr "Tittelavskiller"
+
+#: includes/Admin/SettingsPages.php:201
+msgid "Title template"
+msgstr "Tittelmal"
+
+#: includes/Admin/Dashboard.php:121
+msgid "Title template contains {title}"
+msgstr "Tittelmalen inneholder {title}"
+
+#: includes/Admin/SettingsPages.php:180
+msgid "Titles and descriptions"
+msgstr "Titler og beskrivelser"
+
+#: admin/views/content-seo.php:18
+msgid "Titles, descriptions, content types, taxonomy terms and the sitemap. Edit SEO fields on each post, page, product or term screen."
+msgstr "Titler, beskrivelser, innholdstyper, taksonomitermer og nettstedskartet. Rediger SEO-felt på hver innleggs-, side-, produkt- eller termskjerm."
+
+#: includes/Editor/ContentAnalysis.php:511
+msgid "Too short or too long ALT text: %d. Use a brief description under 200 characters."
+msgstr "For kort eller for lang ALT-tekst: %d. Bruk en kort beskrivelse under 200 tegn."
+
+#: includes/AiSearch/Checks.php:270
+msgid "Topic in title"
+msgstr "Emne i tittelen"
+
+#: admin/views/redirects/import-export.php:225
+msgid "Total rows: %d"
+msgstr "Totalt antall rader: %d"
+
+#: admin/views/redirects/list.php:367
+msgid "Total rules: %d"
+msgstr "Totalt antall regler: %d"
+
+#: includes/AiSearch/Checks.php:256
+msgid "Two structured data nodes share the same @id."
+msgstr "To noder for strukturerte data deler samme @id."
+
+#: admin/views/ai/partials/check-table.php:39
+#: admin/views/ai/partials/check-table.php:59
+#: admin/views/ai/schema.php:33
+msgid "Type"
+msgstr "Type"
+
+#: admin/views/ai/visibility.php:94
+#: admin/views/ai/visibility.php:106
+msgid "URL"
+msgstr "URL"
+
+#: admin/views/ai/visibility.php:63
+msgid "URL observed"
+msgstr "Observert URL"
+
+#: admin/views/ai/dashboard.php:205
+msgid "Unavailable checks are excluded; the category becomes \"Not checked\" instead of passing."
+msgstr "Utilgjengelige sjekker utelates; kategorien blir «Ikke sjekket» i stedet for å bestå."
+
+#: includes/AiSearch/Checks.php:256
+msgid "Unique identifiers"
+msgstr "Unike identifikatorer"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:54
+msgid "Unknown"
+msgstr "Ukjent"
+
+#: admin/views/redirects/list.php:312
+msgid "Until: %s"
+msgstr "Til: %s"
+
+#: admin/views/redirects/import-export.php:71
+#: admin/views/redirects/import-export.php:164
+msgid "Update existing rules"
+msgstr "Oppdater eksisterende regler"
+
+#: admin/views/redirects/import-export.php:227
+msgid "Update: %d"
+msgstr "Oppdater: %d"
+
+#: includes/Redirects/Cli.php:329
+msgid "Updated redirect rule #%d."
+msgstr "Oppdaterte omdirigeringsregel #%d."
+
+#: admin/views/redirects/form.php:146
+msgid "Use 301 or 308 for permanent moves. Use 302 or 307 only while the change is temporary so search engines keep the original URL. 410 tells search engines and visitors that the content is gone and has no replacement. 451 is used when a page is unavailable for legal reasons."
+msgstr "Bruk 301 eller 308 for permanente flyttinger. Bruk 302 eller 307 bare mens endringen er midlertidig, slik at søkemotorer beholder den opprinnelige URL-en. 410 forteller søkemotorer og besøkende at innholdet er borte og ikke har noen erstatning. 451 brukes når en side er utilgjengelig av juridiske årsaker."
+
+#: includes/AiSearch/Checks.php:216
+msgid "Use a list for steps and a table for comparisons where it helps the reader."
+msgstr "Bruk en liste for trinn og en tabell for sammenligninger der det hjelper leseren."
+
+#: admin/views/redirects/form.php:178
+msgid "Use a site-relative path such as /new-page/ or a full http(s) URL. For a same-site URL, the domain is removed and the path is stored. If the destination already has query parameters, they take precedence over incoming ones. Regex rules can use $1-$9 in the destination path or query."
+msgstr "Bruk en nettstedsrelativ bane som /new-page/ eller en full http(s)-URL. For en URL på samme nettsted fjernes domenet og banen lagres. Hvis destinasjonen allerede har spørringsparametere, har de forrang foran innkommende parametere. Regex-regler kan bruke $1-$9 i målbanen eller spørringen."
+
+#: includes/AiSearch/Checks.php:259
+msgid "Use absolute URLs with the site scheme and host."
+msgstr "Bruk absolutte URL-er med nettstedets protokoll og vert."
+
+#: admin/views/redirects/form.php:60
+msgid "Use an exact path for a single URL, a prefix to cover a folder, or a regular expression for advanced patterns. Use 301 for permanent moves, temporary codes for short-term changes, 410 when content is permanently removed without a replacement, and 451 when content is unavailable for legal reasons."
+msgstr "Bruk en exact-bane for én URL, et prefiks for en mappe eller et regulært uttrykk for avanserte mønstre. Bruk 301 for permanente flyttinger, midlertidige koder for kortsiktige endringer, 410 når innholdet fjernes permanent uten erstatning og 451 når innholdet er utilgjengelig av juridiske årsaker."
+
+#: includes/AiSearch/Checks.php:248
+msgid "Use an ordered list for procedures so the sequence is explicit."
+msgstr "Bruk en nummerert liste for prosedyrer slik at rekkefølgen er tydelig."
+
+#: includes/AiSearch/Checks.php:184
+msgid "Use one H1 that states the page topic; the theme may already render the post title as H1."
+msgstr "Bruk én H1 som oppgir sidens emne; temaet kan allerede gjengi innleggets tittel som H1."
+
+#: includes/AiSearch/Checks.php:275
+msgid "Use one canonical spelling of the entity name."
+msgstr "Bruk én kanonisk stavemåte for entitetsnavnet."
+
+#: includes/Admin/Assets.php:131
+#: includes/Editor/MetaBox.php:196
+msgid "Use this image"
+msgstr "Bruk dette bildet"
+
+#: admin/views/setup.php:176
+#: includes/Admin/SettingsPages.php:192
+msgid "Used by the {site_name} placeholder. Empty means the WordPress site title: %s"
+msgstr "Brukes av plassholderen {site_name}. Tomt betyr WordPress' nettstedstittel: %s"
+
+#: admin/views/meta-box.php:332
+msgid "Used only for the local content analysis, not a ranking factor."
+msgstr "Brukes bare for den lokale innholdsanalysen, ikke en rangeringsfaktor."
+
+#: admin/views/term-meta-box.php:179
+msgid "Used when a term archive is shared. Falls back to the WooCommerce term image, then to the default social image from the settings."
+msgstr "Brukes når et termarkiv deles. Faller tilbake på WooCommerce-termbildet, deretter standardbildet for sosiale medier fra innstillingene."
+
+#: includes/AiSearch/Checks.php:38
+msgid "User-initiated OpenAI fetch, not an automated crawler."
+msgstr "Brukerinitiert OpenAI-henting, ikke en automatisk crawler."
+
+#: admin/views/ai/schema.php:15
+msgid "Validation of the JSON-LD graph SeoMila generates: syntax, required and recommended Schema.org properties, URLs and consistency with the page. A valid node does not imply a search rich result."
+msgstr "Validering av JSON-LD-grafen SeoMila genererer: syntaks, påkrevde og anbefalte Schema.org-egenskaper, URL-er og konsistens med siden. En gyldig node innebærer ikke et søkerikt utdrag."
+
+#: admin/views/content-seo.php:48
+msgid "Values are validated and sanitized on save."
+msgstr "Verdiene valideres og renses ved lagring."
+
+#: includes/Admin/SettingsPages.php:498
+msgid "Verification code or full meta tag. Get your verification code in %s."
+msgstr "Verifiseringskode eller fullstendig metatagg. Hent verifiseringskoden din i %s."
+
+#: includes/Admin/SettingsPages.php:475
+msgid "Verification tags are printed on the homepage only when Meta output is Active and no other SEO plugin is detected. In Compatibility or Disabled mode the codes are stored but not printed. Enter a verification code or paste the full verification meta tag; only the content value is kept."
+msgstr "Verifiseringstagger skrives bare ut på forsiden når Metadata-utdata er i modusen Aktiv og ingen annen SEO-plugin oppdages. I modusene Kompatibilitet eller Deaktivert lagres kodene, men de skrives ikke ut. Skriv inn en verifiseringskode eller lim inn hele verifiseringsmetataggen; bare innholdsverdien beholdes."
+
+#: admin/views/ai/partials/check-table.php:21
+#: admin/views/ai/recommendations.php:72
+msgid "Warning"
+msgstr "Advarsel"
+
+#: admin/views/redirects/import-export.php:230
+msgid "Warnings: %d"
+msgstr "Advarsler: %d"
+
+#: admin/views/meta-box.php:261
+msgid "Web"
+msgstr "Web"
+
+#: includes/Admin/SettingsPages.php:437
+#: includes/AiSearch/Checks.php:254
+msgid "WebSite node"
+msgstr "WebSite-node"
+
+#: admin/views/ai/dashboard.php:190
+msgid "Weight"
+msgstr "Vekt"
+
+#: admin/views/about.php:31
+msgid "What SeoMila does"
+msgstr "Hva SeoMila gjør"
+
+#: admin/views/help.php:93
+msgid "What happens to my data?"
+msgstr "Hva skjer med dataene mine?"
+
+#: admin/views/redirects/import-export.php:72
+msgid "When a rule with the same source path and match type exists, update it instead of skipping it."
+msgstr "Når en regel med samme kildebane og matchtype finnes, oppdaterer du den i stedet for å hoppe over den."
+
+#: admin/views/redirects/settings.php:120
+msgid "When disabled, rules remain stored and editable but no redirects or 410 responses are sent. Redirects are independent of the metadata output mode and of third-party SEO plugins."
+msgstr "Når modulen er deaktivert, lagres reglene og kan redigeres, men ingen omdirigeringer eller 410-svar sendes. Omdirigeringer er uavhengige av utdata-modus for metadata og tredjeparts SEO-plugins."
+
+#: admin/views/redirects/settings.php:194
+msgid "When the log exceeds this many grouped paths, the oldest entries are removed first (100-50000)."
+msgstr "Når loggen overstiger dette antallet grupperte baner, fjernes de eldste oppføringene først (100-50000)."
+
+#: includes/Admin/SettingsPages.php:587
+msgid "When this is off, deactivating or uninstalling SeoMila deletes the SeoMila options, post metadata and term metadata. Nothing else is touched."
+msgstr "Når dette er slått av, sletter deaktivering eller avinstallering av SeoMila SeoMila-alternativene, innleggsmetadata og termmetadata. Ingenting annet berøres."
+
+#: admin/views/help.php:45
+msgid "When you edit a post or page of an enabled post type, a “SeoMila SEO” box appears in the editor. Fill in only what you need; every field is optional and has a sensible fallback."
+msgstr "Når du redigerer et innlegg eller en side av en aktivert innholdstype, vises en «SeoMila SEO»-boks i redigereren. Fyll bare inn det du trenger; hvert felt er valgfritt og har en fornuftig fallback."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:198
+msgid "Words: %d."
+msgstr "Ord: %d."
+
+#: admin/views/ai/crawlers.php:98
+msgid "X-Robots-Tag"
+msgstr "X-Robots-Tag"
+
+#: includes/AiSearch/Checks.php:170
+msgid "X-Robots-Tag header"
+msgstr "X-Robots-Tag-hode"
+
+#: includes/Redirects/CompetitorImporter.php:27
+msgid "Yoast SEO Premium"
+msgstr "Yoast SEO Premium"
+
+#: includes/Admin/Dashboard.php:36
+#: includes/Admin/SettingsPages.php:74
+#: includes/Admin/Setup.php:193
+#: includes/Admin/Setup.php:225
+#: includes/AiSearch/Admin/AiAdmin.php:596
+#: includes/Redirects/Admin/RedirectsAdmin.php:1199
+msgid "You are not allowed to access this page."
+msgstr "Du har ikke tilgang til denne siden."
+
+#: admin/views/help.php:49
+msgid "a short summary for search results. Leave it empty to use the excerpt or an automatic content summary."
+msgstr "et kort sammendrag for søkeresultater. La det stå tomt for å bruke utdraget eller et automatisk innholdssammendrag."
+
+#: admin/views/setup.php:127
+#: admin/views/setup.php:138
+#: includes/Admin/SettingsPages.php:558
+#: includes/Admin/SettingsPages.php:566
+msgid "active"
+msgstr "aktiv"
+
+#: admin/views/help.php:51
+msgid "advanced: set it only when this page should point search engines to a different address. Leave it empty to use the post permalink."
+msgstr "avansert: angi det bare når denne siden skal peke søkemotorer til en annen adresse. La det stå tomt for å bruke innleggets permalenke."
+
+#: admin/views/redirects/list.php:261
+msgid "contains"
+msgstr "inneholder"
+
+#: admin/views/ai/recommendations.php:91
+msgid "content heuristic"
+msgstr "innholdsheuristikk"
+
+#: admin/views/redirects/list.php:261
+msgid "exact"
+msgstr "eksakt"
+
+#: admin/views/meta-box.php:161
+#: admin/views/term-meta-box.php:116
+msgid "follow"
+msgstr "følg"
+
+#: admin/views/meta-box.php:144
+#: admin/views/term-meta-box.php:106
+msgid "index"
+msgstr "indekser"
+
+#: admin/views/help.php:52
+msgid "leave on “Default (inherit)” for normal pages. Choose “noindex” to keep a page out of search results; it is also excluded from the sitemap when that option is enabled."
+msgstr "la stå på «Standard (arv)» for vanlige sider. Velg «noindex» for å holde en side utenfor søkeresultater; den utelates også fra nettstedskartet når alternativet er aktivert."
+
+#: admin/views/ai/llms.php:24
+#: includes/AiSearch/Admin/AiAdmin.php:110
+#: includes/AiSearch/Admin/AiAdmin.php:177
+msgid "llms.txt"
+msgstr "llms.txt"
+
+#: admin/views/dashboard.php:277
+#: admin/views/partials/sidebar.php:141
+msgid "llms.txt disabled"
+msgstr "llms.txt deaktivert"
+
+#: admin/views/dashboard.php:277
+#: admin/views/partials/sidebar.php:141
+msgid "llms.txt enabled"
+msgstr "llms.txt aktivert"
+
+#: admin/views/ai/llms.php:19
+msgid "llms.txt regenerated."
+msgstr "llms.txt regenerert."
+
+#: admin/views/ai/llms.php:18
+msgid "llms.txt settings saved."
+msgstr "llms.txt-innstillinger lagret."
+
+#: admin/views/ai/dashboard.php:119
+msgid "no published document found"
+msgstr "ingen publisert dokument funnet"
+
+#: admin/views/meta-box.php:164
+#: admin/views/term-meta-box.php:117
+msgid "nofollow"
+msgstr "nofollow"
+
+#: admin/views/meta-box.php:147
+#: admin/views/term-meta-box.php:107
+msgid "noindex"
+msgstr "noindex"
+
+#: admin/views/setup.php:127
+#: admin/views/setup.php:138
+#: includes/Admin/SettingsPages.php:558
+#: includes/Admin/SettingsPages.php:566
+msgid "not detected"
+msgstr "ikke oppdaget"
+
+#: admin/views/ai/crawlers.php:91
+#: admin/views/ai/crawlers.php:95
+msgid "not found"
+msgstr "ikke funnet"
+
+#: admin/views/ai/crawlers.php:99
+msgid "not sent"
+msgstr "ikke sendt"
+
+#: admin/views/ai/crawlers.php:63
+msgid "robots.txt"
+msgstr "robots.txt"
+
+#: includes/AiSearch/Checks.php:116
+msgid "robots.txt reachable"
+msgstr "robots.txt tilgjengelig"
+
+#: admin/views/ai/recommendations.php:91
+msgid "technical measurement"
+msgstr "teknisk måling"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:210
+msgid "the headline differs from the page title"
+msgstr "overskriften avviker fra sidetittelen"
+
+#: admin/views/help.php:53
+msgid "the image used when the page is shared. Without it, SeoMila uses the featured or term image, then the default social image from the settings."
+msgstr "bildet som brukes når siden deles. Uten det bruker SeoMila det utvalgte bildet eller termbildet, deretter standardbildet for sosiale medier fra innstillingene."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:231
+msgid "the modification date differs from the post date"
+msgstr "endringsdatoen avviker fra innleggsdatoen"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:222
+msgid "the publication date differs from the post date"
+msgstr "publiseringsdatoen avviker fra innleggsdatoen"
+
+#: admin/views/help.php:48
+msgid "the title shown in the search result preview. Leave it empty to use the title template from the settings."
+msgstr "tittelen som vises i forhåndsvisningen av søkeresultatet. La det stå tomt for å bruke tittelmalen fra innstillingene."
+
+#: admin/views/ai/llms.php:66
+msgid "unknown content type"
+msgstr "ukjent innholdstype"
+
+#: admin/views/help.php:50
+msgid "used only for the local content analysis; it is not a ranking factor."
+msgstr "brukes bare for den lokale innholdsanalysen; det er ikke en rangeringsfaktor."

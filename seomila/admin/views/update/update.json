@@ -1,0 +1,17 @@
+
+{
+    "version": "0.7.0",
+    "download_url": "https://github.com/cicozeljko/seomila/releases/download/0.7.0/seomila.zip",
+    "homepage": "https://github.com/cicozeljko/seomila",
+    "author": "Cico Zeljko",
+    "requires": "7.0",
+    "tested": "7.2",
+    "requires_php": "8.0",
+    "last_updated": "2026-12-23",
+    "sections": {
+        "description": "SeoMila is an independent SEO plugin for WordPress.",
+        "changelog": "<h4>Version 0.7.0</h4><ul><li>Bug fixes.</li><li>Performance improvements.</li></ul>",
+        "installation": "Install and activate the plugin.",
+        "faq": "Updates are delivered through GitHub."
+    }
+}

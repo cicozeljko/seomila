@@ -1,0 +1,4789 @@
+# SeoMila translation.
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: SeoMila 0.7.0\n"
+"Language: bs_BA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: seomila\n"
+
+#: admin/views/ai/dashboard.php:149
+msgid "%1$d of %2$d checks measured, weight %3$d%%."
+msgstr "%1$d od %2$d provjera izmjereno, težina %3$d%%."
+
+#: includes/Editor/ContentAnalysis.php:469
+msgid "%1$d of %2$d images have no ALT attribute. Use empty ALT text only for decorative images."
+msgstr "%1$d od %2$d slika nema ALT atribut. Prazan ALT koristite samo za dekorativne slike."
+
+#: admin/views/content-seo.php:23
+msgid "%1$d of %2$d post types"
+msgstr "%1$d od %2$d tipova sadržaja"
+
+#: includes/Editor/ContentAnalysis.php:777
+msgid "%1$d passed, %2$d warnings, %3$d issues, %4$d notes"
+msgstr "%1$d prošlo, %2$d upozorenja, %3$d problema, %4$d napomena"
+
+#: admin/views/social-schema.php:31
+msgid "%d nodes enabled"
+msgstr "Omogućeno %d čvorova"
+
+#: admin/views/ai/dashboard.php:169
+msgid "%d open recommendation."
+msgid_plural "%d open recommendations."
+msgstr[0] "%d otvorena preporuka."
+msgstr[1] "%d otvorene preporuke."
+msgstr[2] "%d otvorenih preporuka."
+
+#: includes/Admin/Dashboard.php:114
+msgid "%d post types enabled."
+msgstr "Omogućeno %d tipova sadržaja."
+
+#: admin/views/ai/answers.php:37
+msgid "%d question heading found in the content."
+msgid_plural "%d question headings found in the content."
+msgstr[0] "%d naslov u obliku pitanja pronađen je u sadržaju."
+msgstr[1] "%d naslova u obliku pitanja pronađena su u sadržaju."
+msgstr[2] "%d naslova u obliku pitanja pronađeno je u sadržaju."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:162
+msgid "%d recommended properties are missing."
+msgstr "Nedostaje %d preporučenih svojstava."
+
+#: admin/views/content-seo.php:32
+msgid "%d sitemap types"
+msgstr "%d tipova u sitemapu"
+
+#: admin/views/dashboard.php:45
+#: admin/views/dashboard.php:118
+msgid "%d%% ready"
+msgstr "%d%% spremno"
+
+#: includes/AiSearch/Checks.php:127
+msgid "%s access"
+msgstr "Pristup za %s"
+
+#: admin/views/help.php:92
+msgid "/llms.txt returns 404?"
+msgstr "/llms.txt vraća 404?"
+
+#: admin/views/help.php:32
+msgid "1. Quick start"
+msgstr "1. Brzi početak"
+
+#: admin/views/help.php:44
+msgid "2. Edit SEO fields on a post, page or term"
+msgstr "2. Uređivanje SEO polja na objavi, stranici ili terminu"
+
+#: admin/views/help.php:59
+msgid "3. Import an SEO JSON file"
+msgstr "3. Uvoz SEO JSON datoteke"
+
+#: admin/views/redirects/list.php:28
+msgid "301 Moved Permanently"
+msgstr "301 Trajno premješteno"
+
+#: admin/views/redirects/form.php:50
+msgid "301 Moved Permanently (permanent, default)"
+msgstr "301 Trajno premješteno (trajno, zadano)"
+
+#: admin/views/redirects/form.php:52
+#: admin/views/redirects/list.php:29
+msgid "302 Found (temporary)"
+msgstr "302 Pronađeno (privremeno)"
+
+#: admin/views/redirects/list.php:30
+msgid "307 Temporary Redirect"
+msgstr "307 Privremeno preusmjeravanje"
+
+#: admin/views/redirects/form.php:53
+msgid "307 Temporary Redirect (temporary, keeps request method)"
+msgstr "307 Privremeno preusmjeravanje (privremeno, čuva metodu zahtjeva)"
+
+#: admin/views/redirects/list.php:31
+msgid "308 Permanent Redirect"
+msgstr "308 Trajno preusmjeravanje"
+
+#: admin/views/redirects/form.php:51
+msgid "308 Permanent Redirect (permanent, keeps request method)"
+msgstr "308 Trajno preusmjeravanje (trajno, čuva metodu zahtjeva)"
+
+#: admin/views/help.php:78
+msgid "4. AI Search (optional)"
+msgstr "4. AI pretraga (opcionalno)"
+
+#: admin/views/redirects/log.php:29
+#: includes/Redirects/Admin/RedirectsAdmin.php:165
+#: includes/Redirects/Admin/RedirectsAdmin.php:224
+msgid "404 Log"
+msgstr "404 dnevnik"
+
+#: admin/views/redirects/settings.php:133
+msgid "404 log and automation"
+msgstr "404 dnevnik i automatizacija"
+
+#: includes/Redirects/Cli.php:567
+msgid "404 log cleanup removed %d entries."
+msgstr "Čišćenje 404 dnevnika uklonilo je %d zapisa."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1136
+msgid "404 log cleared. Removed entries: %d."
+msgstr "404 dnevnik je očišćen. Uklonjeno zapisa: %d."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1127
+msgid "404 log entries deleted: %d."
+msgstr "Obrisano zapisa 404 dnevnika: %d."
+
+#: admin/views/redirects/log.php:264
+msgid "404 log pages"
+msgstr "Stranice 404 dnevnika"
+
+#: admin/views/redirects/settings.php:85
+msgid "404 log: %1$d grouped paths, %2$d total hits."
+msgstr "404 dnevnik: %1$d grupisanih putanja, %2$d ukupno posjeta."
+
+#: admin/views/redirects/settings.php:143
+msgid "404 logging"
+msgstr "Bilježenje 404"
+
+#: admin/views/redirects/log.php:34
+msgid "404 logging disabled"
+msgstr "Bilježenje 404 je onemogućeno"
+
+#: admin/views/redirects/log.php:34
+msgid "404 logging enabled"
+msgstr "Bilježenje 404 je omogućeno"
+
+#: admin/views/redirects/log.php:71
+msgid "404 logging is disabled in Redirect settings. Existing entries stay available below."
+msgstr "Bilježenje 404 je onemogućeno u postavkama preusmjeravanja. Postojeći zapisi ostaju dostupni ispod."
+
+#: admin/views/redirects/settings.php:215
+msgid "404 logging runs on template_redirect priority 20 after SeoMila and WordPress redirects. Only frontend GET/HEAD 404 responses are recorded; static assets, feeds, previews and reserved system paths are skipped."
+msgstr "Bilježenje 404 se izvršava na template_redirect s prioritetom 20 nakon SeoMila i WordPress preusmjeravanja. Beleže se samo 404 odgovori na GET/HEAD zahtjeve na frontendu; statičke datoteke, feedovi, pregledi i rezervisane sistemske putanje se preskaču."
+
+#: includes/Redirects/CompetitorImporter.php:36
+msgid "404 to 301"
+msgstr "404 to 301"
+
+#: admin/views/redirects/list.php:32
+msgid "410 Gone"
+msgstr "410 Gone (sadržaj uklonjen)"
+
+#: admin/views/redirects/form.php:54
+msgid "410 Gone (no destination)"
+msgstr "410 Gone (bez odredišta)"
+
+#: admin/views/redirects/list.php:33
+msgid "451 Unavailable For Legal Reasons"
+msgstr "451 Unavailable For Legal Reasons"
+
+#: admin/views/redirects/form.php:55
+msgid "451 Unavailable For Legal Reasons (no destination)"
+msgstr "451 Unavailable For Legal Reasons (bez odredišta)"
+
+#: admin/views/help.php:87
+msgid "5. Troubleshooting"
+msgstr "5. Rješavanje problema"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:168
+msgid "A definition pattern was found."
+msgstr "Pronađen je obrazac definicije."
+
+#: includes/AiSearch/Checks.php:247
+msgid "A how-to page has no ordered steps."
+msgstr "Stranica sa uputstvom nema numerirane korake."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:185
+msgid "A how-to page without an ordered step list."
+msgstr "Stranica sa uputstvom bez numerirane liste koraka."
+
+#: includes/Redirects/UrlValidator.php:163
+msgid "A local destination must start with /. For another domain, enter a full https:// URL and confirm that it is external."
+msgstr "Lokalno odredište mora početi sa /. Za drugu domenu unesite puni https:// URL i potvrdite da je eksterno."
+
+#: includes/AiSearch/Checks.php:215
+msgid "A long page has no lists or tables to structure the information."
+msgstr "Duga stranica nema liste ni tabele za strukturiranje informacija."
+
+#: admin/views/meta-box.php:353
+msgid "A non-scoring reminder based on Google's people-first content questions."
+msgstr "Podsjetnik bez ocjene zasnovan na Googleovim pitanjima o sadržaju usmjerenom na ljude."
+
+#: admin/views/ai/dashboard.php:206
+msgid "A pass is worth 1, a warning 0.5, a failure 0; within a category every measured check has equal weight."
+msgstr "Prošlo vredi 1, upozorenje 0,5, neuspjeh 0; unutar kategorije svaka izmjerena provjera ima jednaku težinu."
+
+#: admin/views/help.php:12
+#: admin/views/partials/sidebar.php:117
+msgid "A practical guide for beginners: set up SeoMila, edit SEO fields and import an SEO JSON file."
+msgstr "Praktičan vodič za početnike: postavite SeoMila, uredite SEO polja i uvezite SEO JSON datoteku."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:329
+#: includes/Redirects/RedirectRepository.php:395
+#: includes/Redirects/RedirectRepository.php:428
+msgid "A redirect rule for this source and match type already exists."
+msgstr "Pravilo preusmjeravanja za ovaj izvor i ovu vrstu poklapanja već postoji."
+
+#: includes/AiSearch/Checks.php:259
+msgid "A structured data URL is not an absolute http(s) URL."
+msgstr "URL u strukturiranim podacima nije apsolutni http(s) URL."
+
+#: includes/AiSearch/Checks.php:257
+msgid "A structured data node is missing required Schema.org properties."
+msgstr "Čvoru strukturiranih podataka nedostaju obavezna Schema.org svojstva."
+
+#: admin/views/ai/crawlers.php:25
+msgid "AI Crawler Checker"
+msgstr "AI provjera crawlera"
+
+#: admin/views/dashboard.php:274
+#: admin/views/partials/ai-page-start.php:13
+#: admin/views/partials/primary-nav.php:38
+#: admin/views/partials/sidebar.php:48
+#: admin/views/setup.php:28
+#: admin/views/setup.php:313
+#: includes/AiSearch/Admin/AiAdmin.php:96
+#: includes/AiSearch/Admin/AiAdmin.php:97
+msgid "AI Search"
+msgstr "AI pretraga"
+
+#: admin/views/ai/dashboard.php:26
+#: admin/views/dashboard.php:66
+msgid "AI Search Optimization"
+msgstr "Optimizacija za AI pretragu"
+
+#: admin/views/ai/recommendations.php:30
+msgid "AI Search Recommendations"
+msgstr "Preporuke za AI pretragu"
+
+#: admin/views/ai/visibility.php:21
+#: includes/AiSearch/Admin/AiAdmin.php:111
+#: includes/AiSearch/Admin/AiAdmin.php:178
+msgid "AI Visibility Monitor"
+msgstr "Praćenje AI vidljivosti"
+
+#: includes/Admin/SettingsPages.php:601
+msgid "AI analysis runs are cached for 15 minutes per document, settings, crawler and link-check result."
+msgstr "Rezultati AI analize se čuvaju u kešu 15 minuta po dokumentu, postavkama, rezultatu crawlera i provjere veza."
+
+#: includes/AiSearch/Checks.php:76
+msgid "AI crawler accessibility"
+msgstr "Pristupačnost za AI crawlere"
+
+#: admin/views/partials/sidebar.php:68
+#: includes/Admin/Admin.php:149
+#: includes/Admin/Dashboard.php:330
+msgid "About"
+msgstr "O pluginu"
+
+#: admin/views/about.php:11
+#: admin/views/settings.php:66
+msgid "About SeoMila"
+msgstr "O pluginu SeoMila"
+
+#: admin/views/meta-box.php:358
+msgid "Accurate, up-to-date and written for the intended audience"
+msgstr "Tačno, ažurno i napisano za ciljnu publiku"
+
+#: admin/views/ai/visibility.php:96
+#: admin/views/ai/visibility.php:114
+msgid "Action"
+msgstr "Akcija"
+
+#: admin/views/redirects/list.php:207
+#: admin/views/redirects/list.php:326
+#: admin/views/redirects/log.php:149
+#: admin/views/redirects/log.php:199
+msgid "Actions"
+msgstr "Radnje"
+
+#: admin/views/redirects/list.php:133
+#: admin/views/redirects/list.php:337
+msgid "Activate"
+msgstr "Aktiviraj"
+
+#: admin/views/partials/app-header.php:36
+#: admin/views/partials/sidebar.php:18
+#: admin/views/redirects/list.php:155
+#: admin/views/redirects/list.php:205
+#: admin/views/redirects/list.php:221
+#: admin/views/redirects/list.php:298
+#: includes/Admin/Dashboard.php:222
+#: includes/Admin/SettingsPages.php:466
+msgid "Active"
+msgstr "Aktivno"
+
+#: admin/views/setup.php:113
+#: includes/Admin/SettingsPages.php:536
+msgid "Active - SeoMila prints title, description, canonical, robots, social tags and structured data."
+msgstr "Aktivno - SeoMila ispisuje naslov, opis, kanonski URL, robots, oznake za društvene mreže i strukturirane podatke."
+
+#: admin/views/dashboard.php:216
+msgid "Active theme metadata output"
+msgstr "Metapodaci aktivne teme se ispisuju"
+
+#: includes/AiSearch/Checks.php:200
+msgid "Add a short introduction that states the topic and what the page answers."
+msgstr "Dodajte kratak uvod koji navodi temu i na šta stranica odgovara."
+
+#: includes/AiSearch/Checks.php:266
+msgid "Add concrete, verifiable details. SeoMila cannot verify whether a fact is true."
+msgstr "Dodajte konkretne, provjerljive detalje. SeoMila ne može da potvrdi da li je činjenica tačna."
+
+#: includes/Editor/ContentAnalysis.php:408
+msgid "Add more content (at least 50 words) to measure focus keyword density."
+msgstr "Dodajte više sadržaja (najmanje 50 riječi) da izmjerite gustinu fokus ključne riječi."
+
+#: admin/views/redirects/list.php:111
+msgid "Add new redirect"
+msgstr "Dodaj novo preusmjeravanje"
+
+#: admin/views/ai/visibility.php:33
+msgid "Add observation"
+msgstr "Dodaj zapažanje"
+
+#: admin/views/ai/visibility.php:75
+msgid "Add record"
+msgstr "Dodaj zapis"
+
+#: admin/views/redirects/form.php:59
+#: includes/Redirects/Admin/RedirectsAdmin.php:164
+msgid "Add redirect rule"
+msgstr "Dodaj pravilo preusmjeravanja"
+
+#: includes/AiSearch/Checks.php:263
+msgid "Add the information a reader needs; length is informational, not a ranking factor."
+msgstr "Dodajte informacije koje su čitaocu potrebne; dužina je samo informativna, nije faktor rangiranja."
+
+#: includes/AiSearch/Checks.php:258
+msgid "Add the recommended properties that describe real page data."
+msgstr "Dodajte preporučena svojstva koja opisuju stvarne podatke stranice."
+
+#: admin/views/redirects/settings.php:175
+msgid "Adds 301 exact rules for published public posts, pages, products and public taxonomy terms when their URL changes. Older automatic rules for the same content are flattened to the newest URL, and a rule is removed when a URL becomes live again. Existing manual and imported rules are never overwritten."
+msgstr "Dodaje tačna 301 pravila za objavljene javne objave, stranice, proizvode i termine javnih taksonomija kada se promijeni njihov URL. Starija automatska pravila za isti sadržaj se svode na najnoviji URL, a pravilo se briše kada URL ponovo postane aktivan. Postojeća ručna i uvezena pravila se nikada ne prepisuju."
+
+#: includes/Admin/SettingsPages.php:577
+msgid "Advanced"
+msgstr "Napredno"
+
+#: admin/views/ai/recommendations.php:21
+msgid "All"
+msgstr "Sve"
+
+#: includes/Editor/ContentAnalysis.php:480
+msgid "All %d images have an ALT attribute."
+msgstr "Sve slike (%d) imaju ALT atribut."
+
+#: admin/views/redirects/list.php:169
+msgid "All HTTP statuses"
+msgstr "Svi HTTP statusi"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:180
+msgid "All URLs in the graph are absolute http(s) URLs."
+msgstr "Svi URL-ovi u grafu su apsolutni http(s) URL-ovi."
+
+#: includes/Redirects/CompetitorImporter.php:29
+msgid "All in One SEO"
+msgstr "All in One SEO"
+
+#: admin/views/redirects/list.php:162
+msgid "All match types"
+msgstr "Sve vrste poklapanja"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:154
+msgid "All recommended properties are present."
+msgstr "Sva preporučena svojstva su prisutna."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:148
+msgid "All required properties are present for the detected types."
+msgstr "Sva obavezna svojstva su prisutna za otkrivene tipove."
+
+#: includes/Admin/Dashboard.php:186
+msgid "All schema nodes are disabled."
+msgstr "Svi čvorovi šeme su onemogućeni."
+
+#: admin/views/redirects/list.php:154
+msgid "All statuses"
+msgstr "Svi statusi"
+
+#: admin/views/ai/crawlers.php:127
+msgid "Allowed"
+msgstr "Dozvoljeno"
+
+#: includes/Editor/ContentAnalysis.php:337
+msgid "An SEO title with %d characters is available."
+msgstr "Dostupan je SEO naslov sa %d znakova."
+
+#: admin/views/about.php:12
+msgid "An independent, lightweight SEO plugin for WordPress."
+msgstr "Nezavisan i lak SEO dodatak za WordPress."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:182
+msgid "An ordered step list is present."
+msgstr "Numerirana lista koraka je prisutna."
+
+#: admin/views/ai/partials/document-selector.php:36
+msgid "Analyse this document"
+msgstr "Analiziraj ovaj dokument"
+
+#: admin/views/ai/dashboard.php:86
+msgid "Analysis generated: %s"
+msgstr "Analiza generisana: %s"
+
+#: admin/views/ai/dashboard.php:21
+msgid "Analysis updated."
+msgstr "Analiza je ažurirana."
+
+#: admin/views/setup.php:158
+#: includes/Admin/Dashboard.php:289
+#: includes/Admin/SettingsPages.php:483
+msgid "Another SEO plugin is active: %s. SeoMila does not print metadata while it is detected."
+msgstr "Aktivan je drugi SEO plugin: %s. SeoMila ne ispisuje metapodatke dok se on otkriva."
+
+#: admin/views/help.php:90
+msgid "Another SEO plugin or your theme is printing tags too. Use Compatibility mode in Settings or turn off the other source. The Overview warns you when it detects another output source."
+msgstr "Još jedan SEO dodatak ili vaša tema također ispisuje oznake. Koristite režim Kompatibilnost u Postavkama ili isključite drugi izvor. Pregled vas upozorava kada otkrije drugi izvor ispisa."
+
+#: admin/views/redirects/list.php:99
+#: admin/views/redirects/settings.php:228
+msgid "Another redirect manager is active: %s. Rules from multiple managers can compete for the same URL; prefer a single manager for each redirect."
+msgstr "Aktivan je drugi menadžer preusmjeravanja: %s. Pravila više menadžera mogu se takmičiti za isti URL; koristite jedan menadžer za svako preusmjeravanje."
+
+#: admin/views/ai/answers.php:22
+#: includes/AiSearch/Admin/AiAdmin.php:106
+#: includes/AiSearch/Admin/AiAdmin.php:173
+msgid "Answer Optimization"
+msgstr "Optimizacija odgovora"
+
+#: includes/AiSearch/Checks.php:232
+msgid "Answer the question in the first one or two sentences before adding detail."
+msgstr "Odgovorite na pitanje u prvoj ili drugoj rečenici prije dodavanja detalja."
+
+#: includes/AiSearch/Checks.php:58
+msgid "Anthropic crawler."
+msgstr "Anthropic crawler."
+
+#: includes/AiSearch/Checks.php:63
+msgid "Anthropic search crawler."
+msgstr "Anthropic crawler za pretragu."
+
+#: admin/views/redirects/form.php:233
+msgid "Any query string (default)"
+msgstr "Bilo koji niz upita (podrazumijevano)"
+
+#: admin/views/redirects/list.php:138
+msgid "Apply"
+msgstr "Primijeni"
+
+#: admin/views/redirects/import-export.php:281
+msgid "Apply import"
+msgstr "Primijeni uvoz"
+
+#: admin/views/meta-box.php:180
+msgid "Apply to fields"
+msgstr "Primeni na polja"
+
+#: includes/Admin/SettingsPages.php:438
+#: includes/AiSearch/Checks.php:255
+msgid "Article node"
+msgstr "Čvor Article"
+
+#: includes/AiSearch/Checks.php:267
+msgid "Assign a real author and keep the author archive reachable."
+msgstr "Dodelite stvarnog autora i omogućite dostupnost arhive autora."
+
+#: includes/Admin/Dashboard.php:185
+msgid "At least one JSON-LD node is enabled."
+msgstr "Omogućen je najmanje jedan JSON-LD čvor."
+
+#: admin/views/setup.php:308
+#: includes/Admin/SettingsPages.php:330
+msgid "Attachment ID of the image used when neither a custom social image nor a featured or term image exists."
+msgstr "ID priloga slike koja se koristi kada ne postoji ni prilagođena slika za društvene mreže ni istaknuta slika ni slika termina."
+
+#: admin/views/setup.php:256
+#: includes/Admin/SettingsPages.php:388
+msgid "Attachment ID of the logo image."
+msgstr "ID priloga slike logotipa."
+
+#: includes/AiSearch/Checks.php:267
+msgid "Author attribution"
+msgstr "Navođenje autora"
+
+#: includes/AiSearch/Checks.php:285
+msgid "Author information is not verifiable from the page."
+msgstr "Podaci o autoru nisu provjerljivi sa stranice."
+
+#: includes/AiSearch/Content/SourceChecker.php:112
+msgid "Author name present but no author archive URL."
+msgstr "Ime autora je prisutno, ali nema URL-a arhive autora."
+
+#: includes/AiSearch/Content/SourceChecker.php:109
+msgid "Author page available for %s."
+msgstr "Stranica autora je dostupna za %s."
+
+#: includes/AiSearch/Checks.php:285
+msgid "Author transparency"
+msgstr "Transparentnost autora"
+
+#: admin/views/meta-box.php:363
+msgid "Author: %s"
+msgstr "Autor: %s"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:247
+msgid "Author: %s."
+msgstr "Autor: %s."
+
+#: admin/views/redirects/list.php:278
+msgid "Auto"
+msgstr "Auto"
+
+#: admin/views/redirects/settings.php:216
+msgid "Automatic slug redirects use origin Auto and are updated when the same content changes URL again. Editing an automatic rule manually detaches it from future updates."
+msgstr "Automatska preusmjeravanja po slug-u koriste izvor Auto i ažuriraju se kada isti sadržaj ponovo promijeni URL. Ručno uređivanje automatskog pravila ga odvaja od budućih ažuriranja."
+
+#: admin/views/ai/llms.php:20
+msgid "Availability check completed."
+msgstr "Provjera dostupnosti je završena."
+
+#: includes/Admin/SettingsPages.php:205
+msgid "Available placeholders: {title}, {site_name}, {separator}, {category}. The template is used when a post, page or term has no custom SEO title."
+msgstr "Dostupni čuvari mjesta: {title}, {site_name}, {separator}, {category}. Šablon se koristi kada objava, stranica ili termin nema sopstveni SEO naslov."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:109
+msgid "Average paragraph: %1$d words, longest: %2$d."
+msgstr "Prosečan pasus: %1$d riječi, najduži: %2$d."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:233
+msgid "Average sentence: %d words."
+msgstr "Prosečna rečenica: %d riječi."
+
+#: admin/views/ai/recommendations.php:56
+msgid "Back to the dashboard"
+msgstr "Nazad na kontrolnu tablu"
+
+#: admin/views/redirects/import-export.php:24
+msgid "Back up redirect rules, move them between sites, or prepare bulk changes in a spreadsheet. Imports are validated and previewed before any rule is saved."
+msgstr "Pravite sigurnosne kopije pravila preusmjeravanja, prenosite ih između sajtova ili pripremajte skupne izmjene u tabeli. Uvozi se provjeravaju i prikazuju u pregledu prije čuvanja bilo kojeg pravila."
+
+#: admin/views/setup.php:26
+#: admin/views/setup.php:104
+msgid "Basics"
+msgstr "Osnove"
+
+#: admin/views/help.php:15
+msgid "Beginner guide"
+msgstr "Vodič za početnike"
+
+#: includes/AiSearch/Checks.php:48
+msgid "Bing search crawler."
+msgstr "Bing crawler za pretragu."
+
+#: admin/views/ai/crawlers.php:129
+msgid "Blocked"
+msgstr "Blokirano"
+
+#: includes/Admin/SettingsPages.php:439
+msgid "BreadcrumbList node"
+msgstr "Čvor BreadcrumbList"
+
+#: includes/AiSearch/Checks.php:287
+msgid "Broken external links"
+msgstr "Neispravni vanjski linkovi"
+
+#: admin/views/ai/sources.php:45
+msgid "Broken-link results are cached for one day and only report 404 or 410 responses as broken; timeouts and server errors are reported as unverified."
+msgstr "Rezultati provjere neispravnih linkova keširaju se jedan dan i kao neispravni se prijavljuju samo odgovori 404 ili 410; isteci i greške servera prijavljuju se kao neprovjereni."
+
+#: admin/views/redirects/list.php:130
+msgid "Bulk action"
+msgstr "Skupna radnja"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1117
+msgid "Bulk action completed, but %d rule(s) were not activated because they would create a redirect loop."
+msgstr "Skupna radnja je završena, ali %d pravilo(a) nije aktivirano jer bi stvorilo petlju preusmjeravanja."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1107
+msgid "Bulk action completed. Changed rules: %d."
+msgstr "Skupna radnja je završena. Promijenjenih pravila: %d."
+
+#: admin/views/redirects/list.php:132
+msgid "Bulk actions"
+msgstr "Skupne radnje"
+
+#: admin/views/redirects/form.php:238
+msgid "By default the query string is ignored when matching and only the path decides. Exact requires the incoming query string to match the condition with no extra parameters. Contains requires every condition parameter to be present with the same value, and allows extra parameters. Query matching is evaluated after the path match and before outgoing query handling."
+msgstr "Podrazumijevano se niz upita zanemaruje pri upoređivanju i odlučuje samo putanja. Exact zahtijeva da dolazni niz upita odgovara uslovu bez dodatnih parametara. Contains zahtijeva da svaki parametar uslova postoji s istom vrijednošću i dozvoljava dodatne parametre. Upoređivanje upita izvodi se nakon podudaranja putanje i prije obrade odlaznog upita."
+
+#: admin/views/redirects/import-export.php:58
+msgid "CSV"
+msgstr "CSV"
+
+#: admin/views/redirects/import-export.php:117
+msgid "CSV (spreadsheet)"
+msgstr "CSV (tabela)"
+
+#: admin/views/redirects/import-export.php:82
+msgid "CSV columns: source_path, match_type, target_url, status_code, query_mode, append_path, is_external, is_active, note, starts_at, ends_at, query_match, source_query. Required columns: source_path, target_url, status_code. Match type can be exact, prefix or regex. query_match can be any, exact or contains; source_query holds the query condition such as utm_source=news. For 410 Gone and 451 Unavailable For Legal Reasons rules leave target_url empty. Schedule columns use UTC (YYYY-MM-DD HH:MM:SS) and are optional. JSON exports from SeoMila are accepted as-is."
+msgstr "CSV kolone: source_path, match_type, target_url, status_code, query_mode, append_path, is_external, is_active, note, starts_at, ends_at, query_match, source_query. Obavezne kolone: source_path, target_url, status_code. Vrsta podudaranja može biti exact, prefix ili regex. query_match može biti any, exact ili contains; source_query sadrži uslov upita, na primjer utm_source=news. Za pravila 410 Gone i 451 Unavailable For Legal Reasons ostavite target_url prazno. Kolone rasporeda koriste UTC (YYYY-MM-DD HH:MM:SS) i nisu obavezne. JSON izvoz iz SeoMila prihvata se kakav jest."
+
+#: admin/views/redirects/import-export.php:120
+msgid "CSV is convenient for editing in a spreadsheet. JSON preserves the full rule set for backup or transfer to another SeoMila installation."
+msgstr "CSV je pogodan za uređivanje u tabeli. JSON čuva cijeli skup pravila za sigurnosnu kopiju ili prijenos u drugu SeoMila instalaciju."
+
+#: admin/views/redirects/import-export.php:44
+msgid "CSV or JSON file"
+msgstr "CSV ili JSON datoteka"
+
+#: includes/Admin/SettingsPages.php:597
+msgid "Caching and requests"
+msgstr "Keširanje i zahtevi"
+
+#: admin/views/redirects/form.php:344
+msgid "Cancel"
+msgstr "Otkaži"
+
+#: admin/views/ai/crawlers.php:90
+msgid "Canonical"
+msgstr "Kanonski"
+
+#: admin/views/help.php:51
+#: admin/views/meta-box.php:118
+#: admin/views/term-meta-box.php:159
+#: includes/AiSearch/Checks.php:162
+msgid "Canonical URL"
+msgstr "Kanonski URL"
+
+#: admin/views/redirects/list.php:275
+msgid "Carries suffix"
+msgstr "Prenosi sufiks"
+
+#: admin/views/redirects/form.php:196
+msgid "Carry over the remaining path"
+msgstr "Prenosi preostalu putanju"
+
+#: admin/views/help.php:46
+msgid "Categories, tags, product categories and product tags have their own SeoMila fields on the term edit screen: SEO title, meta description, canonical URL, robots directives and social image. These fields control the term archive page and are excluded from the sitemap when “noindex” is selected."
+msgstr "Kategorije, oznake, kategorije proizvoda i oznake proizvoda imaju sopstvena SeoMila polja na ekranu za uređivanje termina: SEO naslov, meta opis, kanonski URL, robots direktive i slika za društvene mreže. Ova polja kontroliraju stranicu arhive termina, a termin se izuzima iz sitemapa kada je izabran „noindex“."
+
+#: admin/views/ai/dashboard.php:189
+msgid "Category"
+msgstr "Kategorija"
+
+#: admin/views/ai/dashboard.php:186
+msgid "Category weights"
+msgstr "Težine kategorija"
+
+#: admin/views/dashboard.php:184
+msgid "Change output mode"
+msgstr "Promijeni režim ispisa"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:37
+msgid "ChatGPT"
+msgstr "ChatGPT"
+
+#: admin/views/ai/partials/check-table.php:38
+msgid "Check"
+msgstr "Provjera"
+
+#: admin/views/ai/llms.php:118
+msgid "Check availability"
+msgstr "Provjeri dostupnost"
+
+#: admin/views/ai/sources.php:34
+msgid "Check external links"
+msgstr "Provjeri vanjske linkove"
+
+#: admin/views/ai/partials/check-table.php:35
+msgid "Check results"
+msgstr "Rezultati provjera"
+
+#: admin/views/help.php:91
+msgid "Check that the file is valid JSON, not larger than 512 KB, and contains at least one of the supported keys listed above."
+msgstr "Provjerite je li datoteka valjan JSON, da nije veća od 512 KB i sadrži barem jedan od podržanih ključeva navedenih gore."
+
+#: includes/AiSearch/Checks.php:252
+msgid "Check the Schema settings and enable the nodes that apply to your content."
+msgstr "Provjerite postavke šeme i omogućite čvorove koji odgovaraju vašem sadržaju."
+
+#: includes/AiSearch/Checks.php:174
+msgid "Check the server or proxy configuration for noindex headers on public content."
+msgstr "Provjerite konfiguraciju servera ili proxyja za noindex zaglavlja na javnom sadržaju."
+
+#: admin/views/ai/recommendations.php:90
+msgid "Check type: %s"
+msgstr "Tip provjere: %s"
+
+#: admin/views/meta-box.php:342
+msgid "Checks run locally in this installation. The result is not a search engine ranking score and the content is never modified."
+msgstr "Provjere se izvršavaju lokalno u ovoj instalaciji. Rezultat nije ocjena rangiranja u pretraživačima i sadržaj se nikada ne mijenja."
+
+#: admin/views/ai/sources.php:37
+msgid "Checks up to 10 links with a short timeout. This is the only action that contacts third-party sites, and only when you click it."
+msgstr "Provjerava do 10 linkova sa kratkim istekom. Ovo je jedina akcija koja kontaktira sajtove trećih strana, i to samo kada je kliknete."
+
+#: admin/views/ai/dashboard.php:72
+msgid "Checks: %1$d passed, %2$d warnings, %3$d failed, %4$d not checked."
+msgstr "Provjere: %1$d prošlo, %2$d upozorenja, %3$d neuspješno, %4$d nije provjereno."
+
+#: includes/Redirects/Importer.php:53
+msgid "Choose CSV or JSON as the import format."
+msgstr "Odaberite CSV ili JSON kao format uvoza."
+
+#: admin/views/meta-box.php:185
+msgid "Choose a .json file with title, description and primary_keyword. Slug, related keywords and images are not changed. Review the fields and save the post."
+msgstr "Izaberite .json datoteku sa naslovom, opisom i primary_keyword. Slug, povezane ključne riječi i slike se ne mijenjaju. Pregledajte polja i sačuvajte objavu."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:584
+msgid "Choose a CSV or JSON file to import."
+msgstr "Odaberite CSV ili JSON datoteku za uvoz."
+
+#: includes/Redirects/RuleValidator.php:71
+msgid "Choose a supported HTTP status code."
+msgstr "Odaberite podržani HTTP statusni kod."
+
+#: includes/Redirects/RuleValidator.php:63
+msgid "Choose a supported match type."
+msgstr "Odaberite podržanu vrstu poklapanja."
+
+#: includes/Redirects/RuleValidator.php:97
+msgid "Choose exact or contains to use a query string condition."
+msgstr "Odaberite Exact ili Contains za korištenje uslova niza upita."
+
+#: includes/Redirects/RuleValidator.php:78
+msgid "Choose how query strings are handled."
+msgstr "Odaberite kako se obrađuje niz upita."
+
+#: includes/Redirects/RuleValidator.php:87
+msgid "Choose how the incoming query string is matched."
+msgstr "Odaberite kako se dolazni niz upita upoređuje."
+
+#: admin/views/help.php:81
+msgid "Choose the document analysed with “Document analysed”, then run the checks you need. The crawler check and the broken-link check contact the network only when you click their buttons; broken-link results are cached for one day."
+msgstr "Izaberite dokument pomoću polja „Dokument je analiziran“ i pokrenite potrebne provjere. Provjera crawlera i provjera neispravnih veza kontaktiraju mrežu samo kada kliknete na njihova dugmad; rezultati provjere veza se čuvaju u kešu jedan dan."
+
+#: admin/views/ai/visibility.php:51
+#: admin/views/ai/visibility.php:93
+#: admin/views/ai/visibility.php:105
+msgid "Citation"
+msgstr "Citiranje"
+
+#: includes/AiSearch/Checks.php:283
+msgid "Cite primary or authoritative documentation where relevant. A domain is a signal, not proof of authority."
+msgstr "Citirajte primarnu ili referentnu dokumentaciju gdje je relevantno. Domen je signal, ne dokaz autoriteta."
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:52
+msgid "Cited"
+msgstr "Citirano"
+
+#: admin/views/dashboard.php:198
+msgid "Clean"
+msgstr "Čisto"
+
+#: admin/views/meta-box.php:356
+msgid "Clear author or byline information"
+msgstr "Jasne informacije o autoru ili potpisu"
+
+#: admin/views/redirects/log.php:111
+msgid "Clear log"
+msgstr "Očisti dnevnik"
+
+#: admin/views/redirects/log.php:107
+msgid "Clear the entire 404 log? This cannot be undone."
+msgstr "Očistiti cijeli 404 dnevnik? Ova radnja se ne može poništiti."
+
+#: admin/views/help.php:39
+msgid "Click “Save changes” on each settings page. The Overview then shows the configuration status and any warning that needs attention."
+msgstr "Kliknite na „Sačuvaj izmjene“ na svakoj stranici postavki. Pregled zatim prikazuje stanje konfiguracije i sva upozorenja koja zahtijevaju pažnju."
+
+#: includes/Admin/Assets.php:140
+msgid "Close"
+msgstr "Zatvori"
+
+#: admin/views/partials/app-header.php:40
+#: admin/views/partials/sidebar.php:24
+#: admin/views/redirects/settings.php:222
+#: includes/Admin/Dashboard.php:226
+#: includes/Admin/Dashboard.php:328
+#: includes/Admin/SettingsPages.php:470
+#: includes/Admin/SettingsPages.php:525
+msgid "Compatibility"
+msgstr "Kompatibilnost"
+
+#: admin/views/setup.php:114
+#: includes/Admin/SettingsPages.php:537
+msgid "Compatibility - SeoMila edits and stores metadata but prints nothing; another plugin or the theme owns the output."
+msgstr "Kompatibilnost - SeoMila uređuje i čuva metapodatke, ali ništa ne ispisuje; ispis preuzima drugi plugin ili tema."
+
+#: admin/views/dashboard.php:192
+msgid "Competing output"
+msgstr "Konkurentski ispis"
+
+#: admin/views/ai/recommendations.php:19
+#: includes/AiSearch/Recommendations.php:188
+msgid "Completed"
+msgstr "Završeno"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:240
+msgid "Concrete data points such as years, numbers or units: %d."
+msgstr "Konkretni podaci kao što su godine, brojevi ili jedinice: %d."
+
+#: admin/views/dashboard.php:97
+msgid "Configuration needs attention"
+msgstr "Konfiguracija zahteva pažnju"
+
+#: admin/views/dashboard.php:42
+#: admin/views/dashboard.php:112
+#: admin/views/dashboard.php:134
+msgid "Configuration readiness"
+msgstr "Spremnost konfiguracije"
+
+#: admin/views/dashboard.php:125
+msgid "Configured checks"
+msgstr "Konfigurisane provjere"
+
+#: includes/AiSearch/Checks.php:278
+msgid "Connect author or publisher to the content and link related internal pages."
+msgstr "Povežite autora ili izdavača sa sadržajem i linkujte povezane interne stranice."
+
+#: admin/views/redirects/form.php:235
+msgid "Contains all condition parameters"
+msgstr "Sadrži sve parametre uslova"
+
+#: admin/views/ai/content.php:17
+#: includes/AiSearch/Admin/AiAdmin.php:105
+#: includes/AiSearch/Admin/AiAdmin.php:172
+msgid "Content Analyzer"
+msgstr "Analizator sadržaja"
+
+#: admin/views/content-seo.php:17
+#: admin/views/partials/primary-nav.php:30
+#: admin/views/partials/sidebar.php:38
+#: includes/Admin/Admin.php:107
+#: includes/Admin/Admin.php:108
+#: includes/Admin/Dashboard.php:325
+msgid "Content SEO"
+msgstr "SEO sadržaja"
+
+#: admin/views/meta-box.php:71
+msgid "Content analysis"
+msgstr "Analiza sadržaja"
+
+#: admin/views/ai/dashboard.php:118
+msgid "Content checks are measured on: %s"
+msgstr "Provjere sadržaja se mere na: %s"
+
+#: includes/AiSearch/Checks.php:260
+msgid "Content consistency"
+msgstr "Konzistentnost sadržaja"
+
+#: includes/AiSearch/Checks.php:100
+msgid "Content freshness"
+msgstr "Svežina sadržaja"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:130
+msgid "Content is short, question headings are optional."
+msgstr "Sadržaj je kratak, pitanja u naslovima su opcionalna."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:164
+msgid "Content is too short for a definition check."
+msgstr "Sadržaj je prekratak za provjeru definicije."
+
+#: includes/AiSearch/Checks.php:263
+#: includes/Editor/ContentAnalysis.php:606
+msgid "Content length"
+msgstr "Dužina sadržaja"
+
+#: includes/AiSearch/Checks.php:88
+msgid "Content quality"
+msgstr "Kvalitet sadržaja"
+
+#: includes/AiSearch/Checks.php:292
+msgid "Content recency"
+msgstr "Novost sadržaja"
+
+#: includes/AiSearch/Checks.php:80
+msgid "Content structure"
+msgstr "Struktura sadržaja"
+
+#: admin/views/dashboard.php:266
+msgid "Content type settings"
+msgstr "Postavke tipova sadržaja"
+
+#: admin/views/dashboard.php:256
+msgid "Content types"
+msgstr "Tipovi sadržaja"
+
+#: includes/Admin/SettingsPages.php:241
+msgid "Content types and taxonomies"
+msgstr "Tipovi sadržaja i taksonomije"
+
+#: admin/views/redirects/settings.php:32
+msgid "Control whether saved redirect rules are applied on the frontend. Redirects work independently of the metadata output mode."
+msgstr "Kontroliše da li se sačuvana pravila preusmjeravanja primjenjuju na frontend. Preusmjeravanja rade nezavisno od načina izlaza metapodataka."
+
+#: includes/Admin/Assets.php:128
+msgid "Copied to clipboard."
+msgstr "Kopirano u privremenu memoriju."
+
+#: admin/views/dashboard.php:244
+msgid "Copy URL"
+msgstr "Kopiraj URL"
+
+#: includes/Admin/Assets.php:129
+msgid "Copy failed. Select the URL and copy it manually."
+msgstr "Kopiranje nije uspelo. Izaberite URL i kopirajte ga ručno."
+
+#: includes/Admin/Dashboard.php:164
+msgid "Core sitemap enabled with %d post types."
+msgstr "Osnovni sitemap je omogućen sa %d tipova sadržaja."
+
+#: admin/views/ai/crawlers.php:112
+msgid "Crawler"
+msgstr "Crawler"
+
+#: includes/AiSearch/Admin/AiAdmin.php:104
+#: includes/AiSearch/Admin/AiAdmin.php:171
+msgid "Crawler Checker"
+msgstr "Provjera crawlera"
+
+#: admin/views/ai/crawlers.php:20
+msgid "Crawler check completed."
+msgstr "Provjera crawlera je završena."
+
+#: includes/Admin/SettingsPages.php:602
+msgid "Crawler checks are cached for one hour, link checks for one day and the llms.txt probe for one hour."
+msgstr "Provjere crawlera se čuvaju u kešu jedan sat, provjere veza jedan dan, a provjera llms.txt jedan sat."
+
+#: admin/views/ai/crawlers.php:106
+msgid "Crawler rules"
+msgstr "Pravila za crawlere"
+
+#: admin/views/redirects/log.php:202
+msgid "Create redirect"
+msgstr "Napravi preusmjeravanje"
+
+#: admin/views/redirects/settings.php:170
+msgid "Create redirects automatically when slugs change"
+msgstr "Automatski pravi preusmjeravanja kada se promijene slugovi"
+
+#: admin/views/redirects/list.php:188
+msgid "Create your first redirect rule or import a CSV or JSON file."
+msgstr "Napravite svoje prvo pravilo preusmjeravanja ili uvezite CSV ili JSON datoteku."
+
+#: admin/views/redirects/import-export.php:226
+msgid "Create: %d"
+msgstr "Napravi: %d"
+
+#: includes/Redirects/Cli.php:203
+msgid "Created redirect rule #%d."
+msgstr "Napravljeno pravilo preusmjeravanja #%d."
+
+#: includes/AiSearch/Scoring.php:159
+msgid "Critical"
+msgstr "Kritično"
+
+#: includes/AiSearch/Admin/AiAdmin.php:170
+msgid "Dashboard"
+msgstr "Kontrolna tabla"
+
+#: admin/views/settings.php:24
+msgid "Data kept on deactivate or uninstall"
+msgstr "Podaci se čuvaju pri deaktivaciji ili deinstalaciji"
+
+#: includes/Admin/SettingsPages.php:583
+msgid "Data on uninstall"
+msgstr "Podaci pri deinstalaciji"
+
+#: admin/views/settings.php:24
+msgid "Data removed on deactivate or uninstall"
+msgstr "Podaci se brišu pri deaktivaciji ili deinstalaciji"
+
+#: admin/views/redirects/settings.php:61
+msgid "Database table missing"
+msgstr "Nedostaje tabela baze podataka"
+
+#: admin/views/redirects/settings.php:61
+msgid "Database table ready"
+msgstr "Tabela baze podataka je spremna"
+
+#: admin/views/ai/visibility.php:39
+#: admin/views/ai/visibility.php:90
+msgid "Date"
+msgstr "Datum"
+
+#: includes/AiSearch/Checks.php:268
+msgid "Dates"
+msgstr "Datumi"
+
+#: admin/views/redirects/list.php:134
+#: admin/views/redirects/list.php:337
+msgid "Deactivate"
+msgstr "Deaktiviraj"
+
+#: admin/views/about.php:47
+msgid "Deactivation and uninstall keep data by default; when “Keep settings and metadata when SeoMila is deactivated or uninstalled” is off, either action removes SeoMila data. robots.txt and content are never modified automatically."
+msgstr "Deaktivacija i deinstalacija podrazumevano čuvaju podatke; kada je isključeno „Zadrži postavke i metapodatke kada se SeoMila deaktivira ili deinstalira“, bilo koja od tih radnji briše SeoMila podatke. robots.txt i sadržaj se nikada ne mijenjaju automatski."
+
+#: admin/views/settings.php:42
+msgid "Deactivation or uninstall removes only SeoMila data when removal is enabled."
+msgstr "Deaktivacija ili deinstalacija briše samo SeoMila podatke kada je brisanje omogućeno."
+
+#: admin/views/ai/crawlers.php:113
+#: admin/views/ai/crawlers.php:123
+msgid "Decision"
+msgstr "Odluka"
+
+#: admin/views/meta-box.php:141
+#: admin/views/meta-box.php:158
+#: admin/views/term-meta-box.php:105
+#: admin/views/term-meta-box.php:115
+msgid "Default (inherit)"
+msgstr "Podrazumevano (nasleđeno)"
+
+#: admin/views/term-meta-box.php:173
+msgid "Default inherits the site rules."
+msgstr "Podrazumevano nasleđuje pravila sajta."
+
+#: admin/views/term-meta-box.php:167
+msgid "Default inherits the site rules. Choose “noindex” to keep this term archive out of search results; it is also excluded from the sitemap when that option is enabled."
+msgstr "Podrazumevano nasleđuje pravila sajta. Izaberite „noindex“ da zadržite ovu arhivu termina van rezultata pretrage; ona se također izuzima iz sitemapa kada je ta opcija omogućena."
+
+#: admin/views/setup.php:306
+#: includes/Admin/Dashboard.php:150
+#: includes/Admin/SettingsPages.php:326
+msgid "Default social image"
+msgstr "Podrazumevana slika za društvene mreže"
+
+#: admin/views/social-schema.php:22
+msgid "Default social image and the structured data identity and nodes included in the JSON-LD graph. Only real site data is emitted."
+msgstr "Podrazumevana slika za društvene mreže, kao i identitet i čvorovi strukturiranih podataka u JSON-LD grafu. Emituju se samo stvarni podaci sajta."
+
+#: includes/AiSearch/Checks.php:240
+msgid "Define key terms in plain language the first time they appear."
+msgstr "Definišite ključne pojmove jednostavnim jezikom kada se prvi put pojave."
+
+#: includes/AiSearch/Checks.php:236
+msgid "Definitions"
+msgstr "Definicije"
+
+#: admin/views/ai/visibility.php:119
+#: admin/views/redirects/list.php:136
+#: admin/views/redirects/list.php:350
+#: admin/views/redirects/log.php:214
+msgid "Delete"
+msgstr "Obriši"
+
+#: admin/views/redirects/log.php:101
+msgid "Delete selected"
+msgstr "Obriši odabrane"
+
+#: admin/views/redirects/log.php:97
+msgid "Delete the selected 404 log entries? This cannot be undone."
+msgstr "Obrisati odabrane zapise 404 dnevnika? Ova radnja se ne može poništiti."
+
+#: admin/views/redirects/list.php:126
+msgid "Delete the selected redirect rules? This cannot be undone."
+msgstr "Obrisati odabrana pravila preusmjeravanja? Ova radnja se ne može poništiti."
+
+#: admin/views/redirects/log.php:208
+msgid "Delete this 404 log entry?"
+msgstr "Obrisati ovaj zapis 404 dnevnika?"
+
+#: admin/views/redirects/list.php:344
+msgid "Delete this redirect rule? This cannot be undone."
+msgstr "Obrisati ovo pravilo preusmjeravanja? Ova radnja se ne može poništiti."
+
+#: includes/AiSearch/Checks.php:269
+msgid "Describe each image briefly in its ALT attribute."
+msgstr "Kratko opišite svaku sliku u njenom ALT atributu."
+
+#: includes/AiSearch/Checks.php:284
+msgid "Describe the destination in the link text."
+msgstr "Opišite odredište u tekstu linka."
+
+#: admin/views/redirects/form.php:156
+#: admin/views/redirects/list.php:203
+#: admin/views/redirects/list.php:281
+msgid "Destination"
+msgstr "Odredište"
+
+#: admin/views/redirects/settings.php:212
+msgid "Destination loops and cycles are blocked on save and activation. Chains, overlapping rules, home page destinations and sources matching published content are reported as warnings."
+msgstr "Petlje i ciklusi odredišta se blokiraju pri čuvanju i aktivaciji. Lanci, pravila koja se preklapaju, odredišta na početnoj stranici i izvori koji odgovaraju objavljenom sadržaju prikazuju se kao upozorenja."
+
+#: admin/views/redirects/import-export.php:57
+msgid "Detect automatically"
+msgstr "Automatski otkrij"
+
+#: admin/views/dashboard.php:199
+msgid "Detected"
+msgstr "Otkriveno"
+
+#: admin/views/ai/entities.php:24
+msgid "Detected entity"
+msgstr "Otkriveni entitet"
+
+#: admin/views/ai/schema.php:24
+msgid "Detected nodes"
+msgstr "Otkriveni čvorovi"
+
+#: admin/views/setup.php:122
+#: includes/Admin/SettingsPages.php:549
+msgid "Detected output sources"
+msgstr "Otkriveni izvori ispisa"
+
+#: includes/Admin/SettingsPages.php:572
+msgid "Detected sources are reported for information only. SeoMila never disables or deletes data of another plugin."
+msgstr "Otkriveni izvori se prijavljuju samo informativno. SeoMila nikada ne onemogućava niti briše podatke drugog plugina."
+
+#: admin/views/dashboard.php:82
+msgid "Detected: %s"
+msgstr "Otkriveno: %s"
+
+#: admin/views/ai/content.php:18
+msgid "Deterministic structure and quality checks for the selected document. The analyzer never changes the content and runs entirely on this installation."
+msgstr "Determinističke provjere strukture i kvaliteta za izabrani dokument. Analizator nikada ne mijenja sadržaj i radi u potpunosti u ovoj instalaciji."
+
+#: includes/AiSearch/Checks.php:228
+msgid "Direct answers"
+msgstr "Direktni odgovori"
+
+#: admin/views/ai/llms.php:40
+#: admin/views/dashboard.php:232
+#: admin/views/partials/app-header.php:38
+#: admin/views/partials/sidebar.php:21
+#: includes/Admin/Dashboard.php:224
+#: includes/Admin/SettingsPages.php:468
+msgid "Disabled"
+msgstr "Onemogućeno"
+
+#: admin/views/setup.php:115
+#: includes/Admin/SettingsPages.php:538
+msgid "Disabled - nothing is printed on the frontend."
+msgstr "Onemogućeno - ništa se ne ispisuje na frontendu."
+
+#: admin/views/redirects/import-export.php:283
+msgid "Discard preview"
+msgstr "Odbaci pregled"
+
+#: admin/views/ai/partials/document-selector.php:28
+msgid "Document analysed"
+msgstr "Dokument je analiziran"
+
+#: admin/views/ai/content.php:13
+msgid "Document selected."
+msgstr "Dokument je izabran."
+
+#: admin/views/about.php:52
+msgid "Documentation is provided in readme.txt. The plugin is licensed under GPL-2.0-or-later."
+msgstr "Dokumentacija se nalazi u readme.txt. Dodatak je licenciran pod GPL-2.0-or-later."
+
+#: admin/views/dashboard.php:154
+msgid "Done"
+msgstr "Urađeno"
+
+#: admin/views/redirects/import-export.php:191
+msgid "Download .htaccess or Nginx snippets for active, unscheduled exact and prefix rules without query conditions, including 410 and 451 responses. Regex rules, scheduled rules, query-conditioned rules and Nginx rules with 307/308 suffix capture are left to WordPress and listed as excluded in the file header. SeoMila never writes server files automatically; paste the snippet manually and keep a backup."
+msgstr "Preuzmite .htaccess ili Nginx isječke za aktivna, nezakazana exact i prefix pravila bez uslova upita, uključujući odgovore 410 i 451. Regex pravila, zakazana pravila, pravila s uslovima upita i Nginx pravila s prijenosom sufiksa 307/308 ostaju na WordPressu i navedena su kao isključena u zaglavlju datoteke. SeoMila nikada automatski ne upisuje serverske datoteke; zalijepite isječak ručno i sačuvajte sigurnosnu kopiju."
+
+#: admin/views/redirects/import-export.php:200
+msgid "Download .htaccess snippet"
+msgstr "Preuzmi .htaccess isječak"
+
+#: admin/views/redirects/import-export.php:209
+msgid "Download Nginx snippet"
+msgstr "Preuzmi Nginx isječak"
+
+#: includes/Redirects/Cli.php:441
+msgid "Dry run: %1$d create, %2$d update, %3$d skip, %4$d error."
+msgstr "Probni rad: %1$d napraviti, %2$d ažurirati, %3$d preskočiti, %4$d grešaka."
+
+#: includes/Editor/ContentAnalysis.php:522
+msgid "Duplicate ALT text: %d. Use unique descriptions for different images."
+msgstr "Duplicirani ALT tekst: %d. Koristite jedinstvene opise za različite slike."
+
+#: includes/Redirects/Importer.php:111
+msgid "Duplicate source and match type in the import file (first seen on row %d)."
+msgstr "Duplikat izvora i vrste poklapanja u datoteci za uvoz (prvo viđeno u redu %d)."
+
+#: includes/Redirects/CompetitorImporter.php:32
+msgid "EPS 301 Redirects"
+msgstr "EPS 301 Redirects"
+
+#: admin/views/redirects/settings.php:214
+msgid "Each matched rule increments a privacy-friendly hit counter and stores only the last hit UTC timestamp. No visitor IP address, user agent, referrer or query string is stored in hit statistics."
+msgstr "Svako pogođeno pravilo povećava brojač posjeta koji ne narušava privatnost i čuva samo UTC vrijeme posljednjeg posjeta. U statistici posjeta ne čuvaju se IP adresa posjetioca, user-agent, referrer ni niz upita."
+
+#: admin/views/redirects/list.php:329
+msgid "Edit"
+msgstr "Uredi"
+
+#: admin/views/redirects/form.php:59
+msgid "Edit redirect rule"
+msgstr "Uredi pravilo preusmjeravanja"
+
+#: admin/views/meta-box.php:351
+msgid "Editorial checklist"
+msgstr "Urednička kontrolna lista"
+
+#: admin/views/social-schema.php:47
+msgid "Empty fields are omitted from the graph, never invented."
+msgstr "Prazna polja se izostavljaju iz grafa i nikada se ne izmišljaju."
+
+#: admin/views/setup.php:267
+#: includes/Admin/SettingsPages.php:399
+msgid "Empty means the site home URL."
+msgstr "Prazno znači početni URL sajta."
+
+#: admin/views/help.php:92
+msgid "Enable it on the llms.txt screen and save, and make sure search engines are allowed to index the site in WordPress Settings → Reading."
+msgstr "Omogućite ga na ekranu llms.txt i sačuvajte, i uvjerite se da pretraživači smeju da indeksiraju sajt u WordPress postavkama → Čitanje."
+
+#: admin/views/redirects/settings.php:115
+msgid "Enable redirect rules on the frontend"
+msgstr "Omogući pravila preusmjeravanja na frontendu"
+
+#: includes/AiSearch/Checks.php:254
+msgid "Enable the WebSite node in the Schema settings."
+msgstr "Omogućite čvor WebSite u postavkama šeme."
+
+#: includes/AiSearch/Checks.php:255
+msgid "Enable the article node and give the post type SEO fields."
+msgstr "Omogućite čvor Article i dodelite tipu sadržaja SEO polja."
+
+#: includes/AiSearch/Checks.php:277
+msgid "Enable the identity node and keep the name identical to the visible name."
+msgstr "Omogućite čvor identiteta i zadržite ime identično vidljivom nazivu."
+
+#: admin/views/ai/llms.php:40
+#: admin/views/dashboard.php:232
+msgid "Enabled"
+msgstr "Omogućeno"
+
+#: admin/views/redirects/form.php:283
+msgid "End date and time"
+msgstr "Datum i vrijeme završetka"
+
+#: includes/AiSearch/Checks.php:166
+msgid "Ensure the canonical link points to the page itself and uses the same scheme and host."
+msgstr "Provjerite da kanonski link pokazuje na samu stranicu i koristi istu šemu i host."
+
+#: includes/Redirects/UrlValidator.php:144
+msgid "Enter a destination URL or choose 410 Gone as the status."
+msgstr "Unesite URL odredišta ili odaberite 410 Gone kao status."
+
+#: includes/Redirects/QueryCondition.php:42
+#: includes/Redirects/QueryCondition.php:68
+msgid "Enter a query string such as utm_source=newsletter."
+msgstr "Unesite niz upita kao utm_source=newsletter."
+
+#: includes/Redirects/RuleValidator.php:216
+msgid "Enter a regular expression pattern."
+msgstr "Unesite uzorak regularnog izraza."
+
+#: includes/Redirects/UrlValidator.php:51
+msgid "Enter a source path."
+msgstr "Unesite putanju izvora."
+
+#: includes/Redirects/RuleValidator.php:339
+#: includes/Redirects/RuleValidator.php:355
+msgid "Enter a valid date and time, or leave the field empty."
+msgstr "Unesite valjan datum i vrijeme ili ostavite polje prazno."
+
+#: includes/Redirects/UrlValidator.php:169
+#: includes/Redirects/UrlValidator.php:253
+#: includes/Redirects/UrlValidator.php:303
+#: includes/Redirects/UrlValidator.php:309
+#: includes/Redirects/UrlValidator.php:351
+msgid "Enter a valid local path starting with / or a full http(s) URL."
+msgstr "Unesite valjanu lokalnu putanju koja počinje sa / ili puni http(s) URL."
+
+#: includes/Redirects/QueryCondition.php:50
+msgid "Enter a valid query string."
+msgstr "Unesite valjan niz upita."
+
+#: includes/Redirects/RuleValidator.php:235
+#: includes/Redirects/RuleValidator.php:241
+msgid "Enter a valid regular expression pattern."
+msgstr "Unesite valjan regularni izraz."
+
+#: includes/Redirects/UrlValidator.php:69
+#: includes/Redirects/UrlValidator.php:79
+#: includes/Redirects/UrlValidator.php:85
+msgid "Enter a valid site-relative path such as /old-page/."
+msgstr "Unesite valjanu putanju relativnu prema sajtu, npr. /old-page/."
+
+#: includes/Redirects/Cli.php:651
+msgid "Enter at least one redirect rule ID."
+msgstr "Unesite barem jedan ID pravila preusmjeravanja."
+
+#: admin/views/ai/entities.php:14
+#: includes/AiSearch/Admin/AiAdmin.php:107
+#: includes/AiSearch/Admin/AiAdmin.php:174
+msgid "Entity Analysis"
+msgstr "Analiza entiteta"
+
+#: includes/AiSearch/Checks.php:92
+msgid "Entity clarity"
+msgstr "Jasnoća entiteta"
+
+#: includes/AiSearch/Checks.php:275
+msgid "Entity consistency"
+msgstr "Konzistentnost entiteta"
+
+#: includes/AiSearch/Checks.php:276
+msgid "Entity description"
+msgstr "Opis entiteta"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:98
+msgid "Entity description: %s"
+msgstr "Opis entiteta: %s"
+
+#: includes/AiSearch/Checks.php:274
+msgid "Entity in title"
+msgstr "Entitet u naslovu"
+
+#: includes/AiSearch/Checks.php:277
+msgid "Entity markup"
+msgstr "Označavanje entiteta"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:91
+msgid "Entity name occurrences in the content: %d."
+msgstr "Pojavljivanja imena entiteta u sadržaju: %d."
+
+#: includes/AiSearch/Checks.php:278
+msgid "Entity relationships"
+msgstr "Odnosi entiteta"
+
+#: admin/views/ai/entities.php:45
+msgid "Entity relationships are read from the JSON-LD graph (publisher, author) and from internal links. Absence of a relationship is reported as a recommendation, not as an error."
+msgstr "Odnosi entiteta se čitaju iz JSON-LD grafa (izdavač, autor) i iz internih linkova. Odsustvo odnosa se prijavljuje kao preporuka, a ne kao greška."
+
+#: admin/views/redirects/settings.php:185
+msgid "Entries not seen within this many days are removed by a daily WP-Cron cleanup (1-365)."
+msgstr "Zapisi koji nisu viđeni ovaj broj dana uklanjaju se dnevnim WP-Cron čišćenjem (1-365)."
+
+#: admin/views/redirects/import-export.php:229
+msgid "Errors: %d"
+msgstr "Greške: %d"
+
+#: admin/views/dashboard.php:27
+#: admin/views/setup.php:50
+msgid "Essential SEO for this site: metadata, social tags, structured data, sitemap and local content analysis."
+msgstr "Osnovni SEO za ovaj sajt: metapodaci, oznake za društvene mreže, strukturirani podaci, sitemap i lokalna analiza sadržaja."
+
+#: admin/views/ai/dashboard.php:176
+msgid "Every recommendation comes from a measured check and explains what to change; nothing is applied automatically."
+msgstr "Svaka preporuka proizlazi iz izmjerene provjere i objašnjava šta treba promijeniti; ništa se ne primenjuje automatski."
+
+#: admin/views/about.php:44
+msgid "Everything runs locally: no accounts, no external services, no tracking, no AI APIs and no scraping."
+msgstr "Sve radi lokalno: bez naloga, vanjskih servisa, praćenja, AI API-ja i parsiranja."
+
+#: admin/views/redirects/list.php:44
+#: admin/views/redirects/list.php:163
+#: includes/Redirects/RuleDiagnostics.php:330
+msgid "Exact"
+msgstr "Tačno"
+
+#: admin/views/redirects/form.php:127
+msgid "Exact matches one path. Prefix matches the path itself and every path below it on a segment boundary, so /old does not match /older. Regex rules run only when no exact rule and no longer prefix rule matches."
+msgstr "Exact odgovara jednoj putanji. Prefix odgovara putanji i svim putanjama ispod nje na granici segmenta, pa /old ne odgovara /older. Regex pravila se izvršavaju samo kada ne odgovara nijedno exact pravilo ni duže prefix pravilo."
+
+#: admin/views/redirects/form.php:122
+msgid "Exact path"
+msgstr "Tačna putanja"
+
+#: admin/views/redirects/form.php:234
+msgid "Exact query string match"
+msgstr "Tačno podudaranje niza upita"
+
+#: admin/views/redirects/form.php:201
+msgid "Example: with source /old-blog/, destination /blog/ and this option on, /old-blog/vest/ redirects to /blog/vest/. Leave it off to send every matching path to the same destination."
+msgstr "Primjer: s izvorom /old-blog/, odredištem /blog/ i uključenom opcijom, /old-blog/vest/ se preusmjerava na /blog/vest/. Isključite opciju da biste sve odgovarajuće putanje poslali na isto odredište."
+
+#: admin/views/setup.php:203
+#: includes/Admin/SettingsPages.php:304
+msgid "Exclude noindex content"
+msgstr "Izuzmi noindex sadržaj"
+
+#: admin/views/redirects/import-export.php:65
+msgid "Existing rules"
+msgstr "Postojeća pravila"
+
+#: admin/views/redirects/list.php:158
+#: admin/views/redirects/list.php:224
+msgid "Expired"
+msgstr "Isteklo"
+
+#: admin/views/redirects/import-export.php:113
+msgid "Export format"
+msgstr "Format izvoza"
+
+#: admin/views/redirects/import-export.php:96
+#: admin/views/redirects/import-export.php:126
+msgid "Export rules"
+msgstr "Izvezi pravila"
+
+#: includes/Redirects/Cli.php:493
+msgid "Exported %d redirect rules."
+msgstr "Izvezeno je %d pravila preusmjeravanja."
+
+#: admin/views/redirects/list.php:289
+msgid "External"
+msgstr "Eksterno"
+
+#: admin/views/redirects/form.php:173
+msgid "External destination (another domain)"
+msgstr "Eksterno odredište (druga domena)"
+
+#: includes/AiSearch/Checks.php:281
+#: includes/Editor/ContentAnalysis.php:559
+#: includes/Editor/ContentAnalysis.php:567
+msgid "External links"
+msgstr "Vanjski linkovi"
+
+#: includes/Editor/ContentAnalysis.php:562
+msgid "External links in the content: %d."
+msgstr "Vanjski linkovi u sadržaju: %d."
+
+#: includes/AiSearch/Content/SourceChecker.php:77
+msgid "External links: %d."
+msgstr "Vanjski linkovi: %d."
+
+#: admin/views/ai/llms.php:88
+#: admin/views/setup.php:330
+msgid "Extra documentation pages"
+msgstr "Dodatne stranice dokumentacije"
+
+#: admin/views/meta-box.php:357
+msgid "Facts backed by trustworthy sources when needed"
+msgstr "Činjenice potkrijepljene pouzdanim izvorima kada je potrebno"
+
+#: includes/AiSearch/Checks.php:266
+msgid "Factual signals"
+msgstr "Signali činjenica"
+
+#: admin/views/meta-box.php:251
+msgid "Falls back to the featured image, then to the default social image from the settings."
+msgstr "Prebacuje se na istaknutu sliku, zatim na podrazumevanu sliku za društvene mreže iz postavke."
+
+#: includes/Editor/MetaBox.php:210
+msgid "Fields updated. Review the content and save the post."
+msgstr "Polja su ažurirana. Pregledajte sadržaj i sačuvajte objavu."
+
+#: admin/views/redirects/import-export.php:53
+msgid "File format"
+msgstr "Format datoteke"
+
+#: includes/Editor/MetaBox.php:209
+msgid "File loaded. Click Apply to fill the fields."
+msgstr "Datoteka je učitana. Kliknite Primijeni da popunite polja."
+
+#: includes/AiSearch/Checks.php:257
+msgid "Fill the missing properties, or remove the node if the data does not exist."
+msgstr "Popunite svojstva koja nedostaju ili uklonite čvor ako podaci ne postoje."
+
+#: admin/views/redirects/list.php:174
+#: admin/views/redirects/log.php:132
+msgid "Filter"
+msgstr "Filtriraj"
+
+#: admin/views/redirects/list.php:167
+msgid "Filter by HTTP status"
+msgstr "Filtriraj po HTTP statusu"
+
+#: admin/views/redirects/list.php:160
+msgid "Filter by match type"
+msgstr "Filtriraj po vrsti poklapanja"
+
+#: admin/views/redirects/list.php:152
+msgid "Filter by status"
+msgstr "Filtriraj po statusu"
+
+#: admin/views/ai/recommendations.php:41
+msgid "Filter recommendations by status"
+msgstr "Filtriraj preporuke po statusu"
+
+#: admin/views/setup.php:369
+msgid "Finish setup"
+msgstr "Završi podešavanje"
+
+#: admin/views/redirects/log.php:186
+msgid "First seen: %s"
+msgstr "Prvo viđenje: %s"
+
+#: includes/AiSearch/Checks.php:150
+msgid "Fix the server or redirect issue so crawlers receive a 2xx response."
+msgstr "Otklonite problem servera ili preusmeravanja kako bi crawleri dobili 2xx odgovor."
+
+#: admin/views/help.php:50
+#: admin/views/meta-box.php:319
+#: includes/Editor/ContentAnalysis.php:393
+msgid "Focus keyword"
+msgstr "Fokus ključna riječ"
+
+#: includes/Editor/ContentAnalysis.php:406
+#: includes/Editor/ContentAnalysis.php:408
+#: includes/Editor/ContentAnalysis.php:410
+#: includes/Editor/ContentAnalysis.php:414
+#: includes/Editor/ContentAnalysis.php:426
+msgid "Focus keyword density"
+msgstr "Gustina fokus ključne riječi"
+
+#: includes/Editor/ContentAnalysis.php:401
+msgid "Focus keyword in the SEO title"
+msgstr "Fokus ključna riječ u SEO naslovu"
+
+#: includes/Editor/ContentAnalysis.php:403
+msgid "Focus keyword in the content"
+msgstr "Fokus ključna riječ u sadržaju"
+
+#: includes/Editor/ContentAnalysis.php:402
+msgid "Focus keyword in the meta description"
+msgstr "Fokus ključna riječ u meta opisu"
+
+#: includes/Editor/ContentAnalysis.php:397
+msgid "Focus keyword: %s"
+msgstr "Fokus ključna riječ: %s"
+
+#: admin/views/redirects/list.php:306
+msgid "From: %s"
+msgstr "Od: %s"
+
+#: admin/views/redirects/settings.php:106
+msgid "Frontend"
+msgstr "Frontend"
+
+#: includes/Admin/SettingsPages.php:600
+msgid "Frontend output enqueues no plugin CSS or JavaScript."
+msgstr "Prikaz na frontendu ne učitava CSS ni JavaScript dodatka."
+
+#: admin/views/about.php:46
+msgid "Frontend output is controlled by one mode: Active, Compatibility or Disabled. Compatibility keeps another theme or plugin in charge without duplicate tags."
+msgstr "Prikaz na prednjem dijelu sajta kontrolira jedan režim: Aktivno, Kompatibilnost ili Onemogućeno. Kompatibilnost ostavlja drugoj temi ili dodatku da ispisuje oznake bez dupliranja."
+
+#: admin/views/redirects/settings.php:58
+msgid "Frontend redirects disabled"
+msgstr "Preusmjeravanja na frontendu su onemogućena"
+
+#: admin/views/redirects/settings.php:58
+msgid "Frontend redirects enabled"
+msgstr "Preusmjeravanja na frontendu su omogućena"
+
+#: admin/views/about.php:19
+msgid "GPL-2.0-or-later"
+msgstr "GPL-2.0-or-later"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:38
+msgid "Gemini"
+msgstr "Gemini"
+
+#: includes/Admin/Dashboard.php:124
+msgid "Generated titles keep the post title."
+msgstr "Generisani naslovi zadržavaju naslov objave."
+
+#: admin/views/ai/llms.php:50
+msgid "Generated: %1$s, %2$d bytes."
+msgstr "Generisano: %1$s, %2$d bajtova."
+
+#: includes/AiSearch/Content/SourceChecker.php:100
+msgid "Generic link texts such as \"click here\": %d."
+msgstr "Generički tekstovi linkova kao što je \"klikni ovdje\": %d."
+
+#: includes/Editor/ContentAnalysis.php:589
+msgid "Generic or empty link text: %d. Use descriptive link text instead of phrases like \"click here\" or \"read more\"."
+msgstr "Generički ili prazan tekst linka: %d. Koristite opisan tekst linka umjesto fraza poput „kliknite ovdje“ ili „pročitajte više“."
+
+#: includes/AiSearch/Scoring.php:155
+msgid "Good"
+msgstr "Dobro"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:41
+msgid "Google AI Overviews"
+msgstr "Google AI Overviews"
+
+#: includes/AiSearch/Checks.php:43
+msgid "Google search crawler."
+msgstr "Google crawler za pretragu."
+
+#: includes/AiSearch/Checks.php:180
+#: includes/Editor/ContentAnalysis.php:440
+#: includes/Editor/ContentAnalysis.php:445
+msgid "H1 heading"
+msgstr "H1 naslov"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:46
+msgid "H1 headings found: %d."
+msgstr "Pronađeno H1 naslova: %d."
+
+#: admin/views/redirects/form.php:137
+#: admin/views/redirects/list.php:204
+#: admin/views/redirects/list.php:293
+msgid "HTTP status"
+msgstr "HTTP status"
+
+#: includes/AiSearch/Checks.php:188
+#: includes/Editor/ContentAnalysis.php:441
+#: includes/Editor/ContentAnalysis.php:717
+#: includes/Editor/ContentAnalysis.php:724
+#: includes/Editor/ContentAnalysis.php:728
+#: includes/Editor/ContentAnalysis.php:734
+msgid "Heading hierarchy"
+msgstr "Hijerarhija naslova"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:71
+msgid "Heading levels are consistent across %d headings."
+msgstr "Nivoi naslova su konzistentni kroz %d naslova."
+
+#: includes/Editor/ContentAnalysis.php:734
+msgid "Heading levels follow a logical order."
+msgstr "Nivoi naslova prate logičan redosled."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:69
+msgid "Heading levels skip a step or start deeper than H2."
+msgstr "Nivoi naslova preskaču korak ili počinju dublje od H2."
+
+#: includes/AiSearch/Checks.php:191
+msgid "Heading levels skip a step or start too deep."
+msgstr "Nivoi naslova preskaču korak ili počinju previše duboko."
+
+#: includes/Editor/ContentAnalysis.php:724
+msgid "Heading levels skip a step, for example H2 followed by H4."
+msgstr "Nivoi naslova preskaču korak, na primer H2 pa H4."
+
+#: admin/views/help.php:11
+#: admin/views/partials/sidebar.php:63
+#: includes/Admin/Admin.php:148
+#: includes/Admin/Dashboard.php:329
+msgid "Help"
+msgstr "Pomoć"
+
+#: admin/views/settings.php:60
+msgid "Help - beginner guide, JSON import and troubleshooting"
+msgstr "Pomoć - vodič za početnike, uvoz JSON-a i rješavanje problema"
+
+#: admin/views/partials/sidebar.php:114
+#: admin/views/settings.php:48
+msgid "Help and information"
+msgstr "Pomoć i informacije"
+
+#: admin/views/content-seo.php:65
+#: admin/views/partials/sidebar.php:121
+msgid "Help page"
+msgstr "Stranica pomoći"
+
+#: admin/views/ai/partials/check-table.php:64
+msgid "Heuristic"
+msgstr "Heuristika"
+
+#: admin/views/ai/partials/check-table.php:82
+msgid "Heuristic checks are deterministic rules, not truth verification. Unavailable checks mean \"not applicable or not measurable\" and are excluded from the score."
+msgstr "Heurističke provjere su deterministička pravila, ne provjera istinitosti. Nedostupne provjere znače \"nije primenljivo ili nije merljivo\" i isključene su iz rezultata."
+
+#: admin/views/ai/dashboard.php:204
+msgid "Heuristic: a deterministic content rule, labelled as a heuristic and never presented as truth verification."
+msgstr "Heuristika: determinističko pravilo sadržaja, označeno kao heuristika i nikada predstavljeno kao provjera istinitosti."
+
+#: includes/AiSearch/Recommendations.php:171
+msgid "High"
+msgstr "Visoko"
+
+#: admin/views/redirects/list.php:206
+#: admin/views/redirects/list.php:318
+#: admin/views/redirects/log.php:147
+#: admin/views/redirects/log.php:193
+msgid "Hits"
+msgstr "Posjete"
+
+#: includes/Schema/Breadcrumb.php:35
+msgid "Home"
+msgstr "Početna"
+
+#: includes/AiSearch/Checks.php:146
+msgid "Homepage response"
+msgstr "Odgovor početne stranice"
+
+#: admin/views/meta-box.php:311
+msgid "How content analysis works"
+msgstr "Kako funkcioniše analiza sadržaja"
+
+#: admin/views/about.php:41
+msgid "How it works"
+msgstr "Kako funkcioniše"
+
+#: admin/views/redirects/import-export.php:293
+msgid "How redirects are served"
+msgstr "Kako se poslužuju preusmjeravanja"
+
+#: admin/views/redirects/settings.php:208
+msgid "How redirects work"
+msgstr "Kako rade preusmjeravanja"
+
+#: admin/views/ai/dashboard.php:184
+msgid "How the score works"
+msgstr "Kako se računa rezultat"
+
+#: admin/views/ai/schema.php:34
+#: admin/views/ai/schema.php:42
+msgid "Identifier"
+msgstr "Identifikator"
+
+#: includes/AiSearch/Checks.php:253
+msgid "Identity node"
+msgstr "Čvor identiteta"
+
+#: includes/Admin/Dashboard.php:144
+msgid "Identity: %s."
+msgstr "Identitet: %s."
+
+#: admin/views/social-schema.php:25
+msgid "Identity: Organization"
+msgstr "Identitet: Organizacija"
+
+#: admin/views/social-schema.php:25
+msgid "Identity: Person"
+msgstr "Identitet: Osoba"
+
+#: admin/views/help.php:82
+msgid "If you want /llms.txt, open AI Search → llms.txt, enable “Serve /llms.txt” and save; the page lists only public content. The score on the dashboard is an internal diagnostic, not a ranking or citation promise."
+msgstr "Ako želite /llms.txt, otvorite AI pretraga → llms.txt, omogućite „Serviraj /llms.txt“ i sačuvajte; stranica navodi samo javni sadržaj. Ocjena na pregledu je interna dijagnostika, a ne obećanje rangiranja ili citiranja."
+
+#: admin/views/redirects/form.php:216
+msgid "Ignore incoming query string"
+msgstr "Zanemari dolazni niz upita"
+
+#: admin/views/ai/recommendations.php:20
+#: includes/AiSearch/Recommendations.php:190
+msgid "Ignored"
+msgstr "Zanemareno"
+
+#: includes/AiSearch/Checks.php:269
+#: includes/Editor/ContentAnalysis.php:458
+#: includes/Editor/ContentAnalysis.php:465
+#: includes/Editor/ContentAnalysis.php:477
+msgid "Image ALT attributes"
+msgstr "ALT atributi slika"
+
+#: includes/Editor/ContentAnalysis.php:489
+#: includes/Editor/ContentAnalysis.php:496
+#: includes/Editor/ContentAnalysis.php:507
+#: includes/Editor/ContentAnalysis.php:518
+#: includes/Editor/ContentAnalysis.php:529
+#: includes/Editor/ContentAnalysis.php:540
+msgid "Image ALT quality"
+msgstr "Kvalitet ALT teksta slika"
+
+#: includes/Editor/ContentAnalysis.php:542
+msgid "Image ALT text looks descriptive."
+msgstr "ALT tekst slika izgleda opisno."
+
+#: admin/views/meta-box.php:241
+#: admin/views/term-meta-box.php:126
+#: includes/Admin/Components.php:277
+msgid "Image selected"
+msgstr "Slika je izabrana"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:283
+msgid "Images without ALT text: %1$d of %2$d."
+msgstr "Slike bez ALT teksta: %1$d od %2$d."
+
+#: admin/views/redirects/import-export.php:23
+#: admin/views/redirects/list.php:115
+#: includes/Redirects/Admin/RedirectsAdmin.php:225
+msgid "Import / Export"
+msgstr "Uvoz / Izvoz"
+
+#: admin/views/meta-box.php:171
+msgid "Import SEO JSON"
+msgstr "Uvezi SEO JSON"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:166
+msgid "Import and export redirects"
+msgstr "Uvoz i izvoz preusmjeravanja"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1151
+#: includes/Redirects/Cli.php:457
+msgid "Import finished: %1$d created, %2$d updated, %3$d skipped, %4$d blocked."
+msgstr "Uvoz je završen: napravljeno %1$d, ažurirano %2$d, preskočeno %3$d, blokirano %4$d."
+
+#: admin/views/redirects/import-export.php:135
+msgid "Import from other plugins"
+msgstr "Uvoz iz drugih dodataka"
+
+#: admin/views/redirects/import-export.php:223
+msgid "Import preview"
+msgstr "Pregled uvoza"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1094
+msgid "Import preview is ready. Review the results below before applying."
+msgstr "Pregled uvoza je spreman. Pregledajte rezultate ispod prije primjene."
+
+#: admin/views/redirects/import-export.php:37
+msgid "Import rules"
+msgstr "Uvezi pravila"
+
+#: includes/AiSearch/Checks.php:239
+msgid "Important terms are not defined in the content."
+msgstr "Važni pojmovi nisu definisani u sadržaju."
+
+#: admin/views/help.php:60
+msgid "In the “SeoMila SEO” box, click “Import SEO JSON”, choose a .json file up to 512 KB, then click “Apply to fields”. The file is read in your browser and nothing is uploaded. Review the filled fields and save the post."
+msgstr "U okviru „SeoMila SEO“ kliknite na „Uvezi SEO JSON“, izaberite .json datoteku do 512 KB, a zatim kliknite na „Primeni na polja“. Datoteka se čita u vašem pregledniku i ništa se ne otprema. Pregledajte popunjena polja i sačuvajte objavu."
+
+#: admin/views/redirects/list.php:156
+#: admin/views/redirects/list.php:222
+msgid "Inactive"
+msgstr "Neaktivno"
+
+#: admin/views/redirects/form.php:314
+msgid "Inactive rules stay in the list but are not applied on the frontend."
+msgstr "Neaktivna pravila ostaju na listi, ali se ne primjenjuju na frontendu."
+
+#: includes/Admin/SettingsPages.php:449
+msgid "Include in the graph"
+msgstr "Uključi u graf"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:238
+msgid "Inconsistencies: %s."
+msgstr "Nedoslednosti: %s."
+
+#: admin/views/dashboard.php:75
+#: admin/views/partials/sidebar.php:137
+msgid "Indexing allowed"
+msgstr "Indeksiranje je dozvoljeno"
+
+#: admin/views/dashboard.php:75
+#: admin/views/partials/sidebar.php:137
+msgid "Indexing discouraged"
+msgstr "Indeksiranje se ne preporučuje"
+
+#: admin/views/dashboard.php:221
+msgid "Inspect detection"
+msgstr "Pregledaj otkrivanje"
+
+#: includes/Editor/ContentAnalysis.php:550
+msgid "Internal links"
+msgstr "Interni linkovi"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:155
+msgid "Internal links connect the content to the site."
+msgstr "Interni linkovi povezuju sadržaj sa sajtom."
+
+#: includes/Editor/ContentAnalysis.php:553
+msgid "Internal links in the content: %d."
+msgstr "Interni linkovi u sadržaju: %d."
+
+#: includes/AiSearch/Content/SourceChecker.php:81
+msgid "Internal links: %d."
+msgstr "Interni linkovi: %d."
+
+#: admin/views/redirects/form.php:333
+msgid "Internal note for colleagues. Not shown on the frontend."
+msgstr "Interna napomena za kolege. Ne prikazuje se na frontendu."
+
+#: includes/AiSearch/Checks.php:282
+msgid "Internal references"
+msgstr "Interne reference"
+
+#: includes/AiSearch/Checks.php:264
+msgid "Intro clarity"
+msgstr "Jasnoća uvoda"
+
+#: includes/AiSearch/Checks.php:196
+msgid "Introduction"
+msgstr "Uvod"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:80
+msgid "Introduction: %d words before the first subheading."
+msgstr "Uvod: %d riječi prije prvog podnaslova."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:84
+msgid "Introduction: %d words; aim for at least 25."
+msgstr "Uvod: %d riječi; ciljajte na najmanje 25."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:182
+msgid "Invalid URLs: %s."
+msgstr "Nevažeći URL-ovi: %s."
+
+#: admin/views/ai/partials/check-table.php:22
+#: admin/views/ai/recommendations.php:72
+#: admin/views/ai/recommendations.php:83
+msgid "Issue"
+msgstr "Problem"
+
+#: admin/views/redirects/import-export.php:59
+msgid "JSON"
+msgstr "JSON"
+
+#: admin/views/redirects/import-export.php:118
+msgid "JSON (backup and restore)"
+msgstr "JSON (sigurnosna kopija i vraćanje)"
+
+#: includes/AiSearch/Checks.php:252
+msgid "JSON-LD syntax"
+msgstr "JSON-LD sintaksa"
+
+#: includes/Admin/SettingsPages.php:585
+msgid "Keep settings and metadata when SeoMila is deactivated or uninstalled"
+msgstr "Zadrži postavke i metapodatke kada se SeoMila deaktivira ili deinstalira"
+
+#: admin/views/ai/crawlers.php:54
+msgid "Last check: %s"
+msgstr "Posljednja provjera: %s"
+
+#: admin/views/redirects/list.php:322
+msgid "Last hit: %s"
+msgstr "Posljednji posjet: %s"
+
+#: admin/views/dashboard.php:286
+msgid "Last manual analysis: %s"
+msgstr "Posljednja ručna analiza: %s"
+
+#: admin/views/ai/dashboard.php:96
+msgid "Last manual run: %s"
+msgstr "Posljednje ručno pokretanje: %s"
+
+#: includes/AiSearch/Checks.php:291
+msgid "Last modified date"
+msgstr "Datum posljednje izmjene"
+
+#: admin/views/ai/llms.php:64
+msgid "Last probe: HTTP %1$d, %2$s, %3$d bytes."
+msgstr "Posljednja provjera: HTTP %1$d, %2$s, %3$d bajtova."
+
+#: admin/views/redirects/log.php:148
+#: admin/views/redirects/log.php:196
+msgid "Last seen"
+msgstr "Posljednje viđenje"
+
+#: admin/views/meta-box.php:367
+msgid "Last updated: %s"
+msgstr "Posljednja izmjena: %s"
+
+#: admin/views/redirects/form.php:288
+msgid "Leave both fields empty to keep the rule active whenever it is enabled. Times use the site timezone. Before the start time the rule is scheduled; after the end time it is expired and inactive on the frontend. Inactive rules are never applied."
+msgstr "Ostavite oba polja prazna da pravilo ostane aktivno dok je omogućeno. Vremena koriste vremensku zonu stranice. Prije vremena početka pravilo je zakazano; nakon vremena završetka je isteklo i neaktivno na frontendu. Neaktivna pravila se nikada ne primjenjuju."
+
+#: admin/views/meta-box.php:130
+msgid "Leave empty to keep the post permalink as the canonical URL."
+msgstr "Ostavite prazno da permalink objave ostane kanonski URL."
+
+#: admin/views/setup.php:237
+#: includes/Admin/SettingsPages.php:361
+msgid "Leave empty to omit the Organization node."
+msgstr "Ostavite prazno da se čvor Organization izostavi."
+
+#: admin/views/meta-box.php:205
+msgid "Leave empty to use the default SEO title."
+msgstr "Ostavite prazno da biste koristili podrazumijevani SEO naslov."
+
+#: admin/views/meta-box.php:221
+msgid "Leave empty to use the default meta description."
+msgstr "Ostavite prazno da biste koristili podrazumijevani meta opis."
+
+#: admin/views/meta-box.php:112
+msgid "Leave empty to use the excerpt or the generated content summary."
+msgstr "Ostavite prazno da se koristi izvod ili generisani sažetak sadržaja."
+
+#: admin/views/meta-box.php:93
+msgid "Leave empty to use the generated title. Supported placeholders come from the title template in the settings."
+msgstr "Ostavite prazno da se koristi generisani naslov. Podržani placeholderi dolaze iz šablona naslova u postavkama."
+
+#: admin/views/term-meta-box.php:161
+msgid "Leave empty to use the term archive URL."
+msgstr "Ostavite prazno da biste koristili URL arhive termina."
+
+#: admin/views/term-meta-box.php:155
+msgid "Leave empty to use the term description or the configured fallback."
+msgstr "Ostavite prazno da biste koristili opis termina ili podešenu rezervnu vrijednost."
+
+#: admin/views/term-meta-box.php:149
+msgid "Leave empty to use the term name through the title template."
+msgstr "Ostavite prazno da biste koristili naziv termina kroz šablon naslova."
+
+#: admin/views/setup.php:208
+#: includes/Admin/SettingsPages.php:306
+msgid "Leave noindex posts and terms out of the sitemap"
+msgstr "Izuzmi noindex objave i termine iz sitemapa"
+
+#: admin/views/ai/sources.php:13
+msgid "Link check completed."
+msgstr "Provjera linkova je završena."
+
+#: includes/AiSearch/Checks.php:282
+msgid "Link related pages on the site."
+msgstr "Linkujte povezane stranice na sajtu."
+
+#: includes/Editor/ContentAnalysis.php:578
+#: includes/Editor/ContentAnalysis.php:585
+#: includes/Editor/ContentAnalysis.php:596
+msgid "Link text"
+msgstr "Tekst linka"
+
+#: includes/Editor/ContentAnalysis.php:598
+msgid "Link text is descriptive."
+msgstr "Tekst linka je opisan."
+
+#: includes/AiSearch/Checks.php:284
+msgid "Link text quality"
+msgstr "Kvalitet teksta linka"
+
+#: includes/AiSearch/Checks.php:286
+msgid "Link the original source instead of a summary of it."
+msgstr "Linkujte originalni izvor umesto njegovog sažetka."
+
+#: includes/AiSearch/Content/SourceChecker.php:149
+msgid "Links checked: %d, no 404 or 410 responses."
+msgstr "Provjereno linkova: %d, bez odgovora 404 ili 410."
+
+#: includes/AiSearch/Content/SourceChecker.php:145
+msgid "Links returning 404 or 410: %d."
+msgstr "Linkovi koji vraćaju 404 ili 410: %d."
+
+#: includes/AiSearch/Content/SourceChecker.php:90
+msgid "Links to well-known documentation or research: %d."
+msgstr "Linkovi ka poznatoj dokumentaciji ili istraživanjima: %d."
+
+#: includes/AiSearch/Checks.php:212
+msgid "Lists and tables"
+msgstr "Liste i tabele"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:123
+msgid "Lists: %1$d, tables: %2$d."
+msgstr "Liste: %1$d, tabele: %2$d."
+
+#: admin/views/meta-box.php:338
+msgid "Loading local checks…"
+msgstr "Učitavanje lokalnih provjera…"
+
+#: admin/views/redirects/settings.php:151
+msgid "Log frontend 404 requests"
+msgstr "Bilježi 404 zahtjeve na frontendu"
+
+#: admin/views/redirects/settings.php:181
+msgid "Log retention (days)"
+msgstr "Čuvanje dnevnika (dani)"
+
+#: admin/views/redirects/log.php:40
+msgid "Logged URLs: %d"
+msgstr "Zabilježeni URL-ovi: %d"
+
+#: admin/views/redirects/log.php:231
+msgid "Logged paths: %1$d, total hits: %2$d."
+msgstr "Zabilježene putanje: %1$d, ukupno posjeta: %2$d."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:119
+msgid "Long content without lists or tables."
+msgstr "Dugačak sadržaj bez listi ili tabela."
+
+#: includes/AiSearch/Recommendations.php:175
+msgid "Low"
+msgstr "Nisko"
+
+#: includes/AiSearch/Checks.php:120
+msgid "Make sure /robots.txt returns 200 with plain text. SeoMila never modifies the file."
+msgstr "Provjerite da /robots.txt vraća 200 s običnim tekstom. SeoMila nikada ne mijenja tu datoteku."
+
+#: includes/AiSearch/Checks.php:260
+msgid "Make sure headline, dates and image describe the real page."
+msgstr "Provjerite da naslov, datumi i slika opisuju stvarnu stranicu."
+
+#: includes/AiSearch/Checks.php:142
+msgid "Make sure the WordPress sitemap is enabled and reachable, and that robots.txt points to it."
+msgstr "Provjerite da je WordPress sitemap omogućen i dostupan i da robots.txt pokazuje na njega."
+
+#: admin/views/redirects/list.php:55
+msgid "Manage permanent and temporary redirects, 410 and 451 responses, scheduled rules and import or export rule sets. Rules are matched by path before WordPress core redirects."
+msgstr "Upravljajte trajnim i privremenim preusmjeravanjima, odgovorima 410 i 451, zakazanim pravilima te uvozite ili izvozite skupove pravila. Pravila se upoređuju po putanji prije osnovnih WordPress preusmjeravanja."
+
+#: admin/views/ai/partials/check-table.php:64
+msgid "Manual"
+msgstr "Ručno"
+
+#: admin/views/dashboard.php:287
+msgid "Manual analysis has not run yet."
+msgstr "Ručna analiza još nije pokrenuta."
+
+#: admin/views/ai/visibility.php:22
+msgid "Manual tracking of AI citations. SeoMila has no access to private AI indexes and does not scrape any AI platform; every record is entered by an administrator."
+msgstr "Ručno praćenje AI citiranja. SeoMila nema pristup privatnim AI indeksima i ne prikuplja podatke sa AI platformi; svaki zapis unosi administrator."
+
+#: admin/views/dashboard.php:296
+msgid "Manual visibility records: %d"
+msgstr "Ručni zapisi vidljivosti: %d"
+
+#: admin/views/redirects/list.php:202
+#: admin/views/redirects/list.php:272
+msgid "Match"
+msgstr "Poklapanje"
+
+#: admin/views/redirects/form.php:118
+msgid "Match type"
+msgstr "Vrsta poklapanja"
+
+#: admin/views/ai/crawlers.php:114
+#: admin/views/ai/crawlers.php:132
+msgid "Matching rule"
+msgstr "Pravilo podudaranja"
+
+#: admin/views/redirects/import-export.php:48
+msgid "Maximum file size: 1 MB. Maximum rows: 1000. CSV files may use comma or semicolon delimiters."
+msgstr "Maksimalna veličina datoteke: 1 MB. Maksimalno redova: 1000. CSV datoteke mogu koristiti zarez ili tačku-zarez kao razdjelnik."
+
+#: admin/views/redirects/settings.php:190
+msgid "Maximum log rows"
+msgstr "Maksimalno redova dnevnika"
+
+#: admin/views/ai/crawlers.php:115
+#: admin/views/ai/crawlers.php:139
+msgid "Meaning"
+msgstr "Značenje"
+
+#: admin/views/ai/dashboard.php:60
+msgid "Measured weight: %1$d%% of %2$d%%. Unchecked categories are excluded from the score instead of being counted as pass."
+msgstr "Izmjerena težina: %1$d%% od %2$d%%. Neprovjerene kategorije se isključuju iz rezultata umesto da se računaju kao prošle."
+
+#: admin/views/ai/partials/check-table.php:41
+#: admin/views/ai/partials/check-table.php:73
+msgid "Measurement"
+msgstr "Mjerenje"
+
+#: includes/AiSearch/Recommendations.php:173
+msgid "Medium"
+msgstr "Srednje"
+
+#: includes/AiSearch/Checks.php:274
+msgid "Mention the entity naturally in the title where it is relevant."
+msgstr "Pomenite entitet prirodno u naslovu gdje je relevantno."
+
+#: admin/views/help.php:49
+#: admin/views/meta-box.php:99
+#: admin/views/term-meta-box.php:153
+#: includes/Editor/ContentAnalysis.php:344
+#: includes/Editor/ContentAnalysis.php:349
+#: includes/Editor/ContentAnalysis.php:360
+#: includes/Editor/ContentAnalysis.php:372
+#: includes/Editor/ContentAnalysis.php:383
+msgid "Meta description"
+msgstr "Meta opis"
+
+#: includes/Admin/SettingsPages.php:213
+msgid "Meta description template"
+msgstr "Šablon meta opisa"
+
+#: admin/views/dashboard.php:38
+#: admin/views/dashboard.php:168
+#: admin/views/partials/app-header.php:53
+#: admin/views/setup.php:108
+#: includes/Admin/SettingsPages.php:531
+msgid "Meta output"
+msgstr "Ispis metapodataka"
+
+#: includes/Admin/Dashboard.php:283
+msgid "Meta output is active while the theme also prints description, social tags and structured data. Turn on compatibility mode or update the theme, otherwise the page will contain duplicate tags."
+msgstr "Ispis metapodataka je aktivan dok i tema ispisuje opis, oznake za društvene mreže i strukturirane podatke. Uključite režim kompatibilnosti ili ažurirajte temu, inače će stranica sadržati duple oznake."
+
+#: admin/views/ai/crawlers.php:94
+msgid "Meta robots"
+msgstr "Meta robots"
+
+#: includes/AiSearch/Checks.php:154
+msgid "Meta robots directives"
+msgstr "Meta robots direktive"
+
+#: admin/views/dashboard.php:180
+msgid "Metadata is stored and editable, but another source prints the tags on the frontend."
+msgstr "Metapodaci se čuvaju i mogu se uređivati, ali ih na frontendu ispisuje drugi izvor."
+
+#: admin/views/about.php:45
+msgid "Metadata is stored with WordPress APIs: one settings option, the AI module options and _seomila_ post meta. No custom tables are created."
+msgstr "Metapodaci se čuvaju kroz WordPress API: jedna opcija postavke, opcije AI modula i _seomila_ metapodaci objave. Prilagođene tabele se ne kreiraju."
+
+#: includes/Admin/Dashboard.php:169
+msgid "Metadata output decision"
+msgstr "Odluka o ispisu metapodataka"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:40
+msgid "Microsoft Copilot"
+msgstr "Microsoft Copilot"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:158
+msgid "Missing recommended properties: %s."
+msgstr "Nedostaju preporučena svojstva: %s."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:150
+msgid "Missing required properties: %s."
+msgstr "Nedostaju obavezna svojstva: %s."
+
+#: admin/views/meta-box.php:264
+msgid "Mobile"
+msgstr "Mobilno"
+
+#: admin/views/redirects/list.php:59
+#: admin/views/redirects/settings.php:36
+msgid "Module disabled"
+msgstr "Modul je onemogućen"
+
+#: admin/views/redirects/list.php:59
+#: admin/views/redirects/settings.php:36
+msgid "Module enabled"
+msgstr "Modul je omogućen"
+
+#: admin/views/redirects/settings.php:55
+msgid "Module status"
+msgstr "Status modula"
+
+#: admin/views/redirects/log.php:128
+msgid "Most hits"
+msgstr "Najviše posjeta"
+
+#: admin/views/ai/schema.php:35
+#: admin/views/ai/schema.php:43
+msgid "Name"
+msgstr "Naziv"
+
+#: includes/AiSearch/Checks.php:264
+msgid "Name the main topic early, in the title and the first paragraph."
+msgstr "Navedite glavnu temu rano, u naslovu i prvom pasusu."
+
+#: admin/views/content-seo.php:64
+msgid "Need a walkthrough? Open the %s."
+msgstr "Potreban vam je vodič? Otvorite %s."
+
+#: includes/AiSearch/Scoring.php:157
+msgid "Needs improvement"
+msgstr "Potrebno poboljšanje"
+
+#: includes/Admin/Assets.php:138
+msgid "Network request failed. Check your connection and try again."
+msgstr "Mrežni zahtjev nije uspio. Provjerite vezu i pokušajte ponovo."
+
+#: admin/views/redirects/form.php:80
+msgid "New redirect rule"
+msgstr "Novo pravilo preusmjeravanja"
+
+#: admin/views/ai/visibility.php:146
+#: admin/views/redirects/list.php:401
+#: admin/views/redirects/log.php:258
+#: admin/views/setup.php:369
+msgid "Next"
+msgstr "Sljedeće"
+
+#: admin/views/redirects/log.php:81
+msgid "No 404 requests found"
+msgstr "Nisu pronađeni 404 zahtjevi"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:119
+msgid "No Organization or Person node in the graph."
+msgstr "U grafu nema čvora Organization ni Person."
+
+#: includes/Editor/ContentAnalysis.php:318
+msgid "No SEO title. The post title or the title template is used instead."
+msgstr "Nema SEO naslova. Umesto njega koristi se naslov objave ili šablon naslova."
+
+#: admin/views/help.php:89
+msgid "No SeoMila box in the editor?"
+msgstr "Nema SeoMila okvira u uređivaču?"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:199
+msgid "No article node to compare with the document."
+msgstr "Nema čvora Article za poređenje sa dokumentom."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:250
+#: includes/AiSearch/Content/SourceChecker.php:115
+msgid "No author information."
+msgstr "Nema podataka o autoru."
+
+#: admin/views/redirects/settings.php:236
+msgid "No competing redirect provider was detected."
+msgstr "Nije otkriven konkurentski provajder preusmjeravanja."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:158
+msgid "No declared relationship between the entity and this content."
+msgstr "Nema deklarisanog odnosa između entiteta i ovog sadržaja."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:169
+msgid "No definition pattern such as \"X is ...\" was found."
+msgstr "Nije pronađen obrazac definicije kao što je \"X je ...\"."
+
+#: includes/Editor/ContentAnalysis.php:491
+msgid "No descriptive ALT text to review."
+msgstr "Nema opisnog ALT teksta za provjeru."
+
+#: admin/views/redirects/list.php:285
+msgid "No destination (Gone)"
+msgstr "Bez odredišta (Gone)"
+
+#: admin/views/redirects/list.php:283
+msgid "No destination (legal reasons)"
+msgstr "Bez odredišta (pravni razlozi)"
+
+#: admin/views/ai/sources.php:14
+msgid "No document available for the link check."
+msgstr "Nema dostupnog dokumenta za provjeru linkova."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:185
+msgid "No document to compare the structured data with."
+msgstr "Nema dokumenta za poređenje sa strukturiranim podacima."
+
+#: admin/views/ai/entities.php:37
+#: includes/AiSearch/Content/EntityAnalyzer.php:55
+msgid "No entity name available."
+msgstr "Nema dostupnog naziva entiteta."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:62
+msgid "No entity name to look for."
+msgstr "Nema naziva entiteta za pretragu."
+
+#: includes/Admin/SettingsPages.php:603
+msgid "No external HTTP requests are made on normal page loads; network checks run only when an administrator clicks the check button."
+msgstr "Pri normalnom učitavanju stranica ne šalju se vanjski HTTP zahtevi; mrežne provjere se pokreću samo kada administrator klikne na dugme za provjeru."
+
+#: includes/AiSearch/Content/SourceChecker.php:85
+#: includes/AiSearch/Content/SourceChecker.php:129
+msgid "No external links to judge."
+msgstr "Nema vanjskih linkova za ocjenu."
+
+#: includes/Editor/ContentAnalysis.php:569
+msgid "No external links. Linking to sources is optional but can help trust when relevant."
+msgstr "Nema vanjskih linkova. Povezivanje izvora je opcionalno, ali može pomoći povjerenju kada je relevantno."
+
+#: includes/Editor/ContentAnalysis.php:398
+msgid "No focus keyword. The keyword checks stay inactive until one is set."
+msgstr "Nema fokus ključne riječi. Provjere ključne riječi ostaju neaktivne dok se ne postavi."
+
+#: admin/views/redirects/log.php:84
+msgid "No frontend 404 requests have been logged yet."
+msgstr "Još nema zabilježenih 404 zahtjeva na frontendu."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:65
+msgid "No headings found."
+msgstr "Nema pronađenih naslova."
+
+#: includes/Editor/ContentAnalysis.php:717
+msgid "No headings found. Use H2 and H3 to structure the content."
+msgstr "Nema pronađenih naslova. Koristite H2 i H3 za strukturiranje sadržaja."
+
+#: admin/views/meta-box.php:241
+#: admin/views/term-meta-box.php:126
+#: includes/Admin/Assets.php:132
+#: includes/Admin/Components.php:278
+#: includes/Editor/MetaBox.php:197
+msgid "No image selected"
+msgstr "Nema izabrane slike"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:271
+msgid "No images in the content."
+msgstr "Nema slika u sadržaju."
+
+#: includes/Redirects/CompetitorImporter.php:120
+msgid "No importable redirect rules were found for this source. Unsupported rule types were skipped."
+msgstr "Za ovaj izvor nisu pronađena pravila preusmjeravanja koja se mogu uvesti. Nepodržane vrste pravila su preskočene."
+
+#: includes/AiSearch/Checks.php:283
+msgid "No link to a well-known documentation, research or government source was found."
+msgstr "Nije pronađen link ka poznatoj dokumentaciji, istraživanju ili državnom izvoru."
+
+#: includes/AiSearch/Content/SourceChecker.php:91
+msgid "No link to a well-known documentation, research or government source."
+msgstr "Nema linka ka poznatoj dokumentaciji, istraživanju ili državnom izvoru."
+
+#: includes/AiSearch/Content/SourceChecker.php:136
+msgid "No link to primary documentation or research and no sources section."
+msgstr "Nema linka ka primarnoj dokumentaciji ili istraživanju i nema odeljka sa izvorima."
+
+#: includes/AiSearch/Content/SourceChecker.php:96
+msgid "No links to judge."
+msgstr "Nema linkova za ocjenu."
+
+#: includes/Editor/ContentAnalysis.php:580
+msgid "No links to review."
+msgstr "Nema linkova za provjeru."
+
+#: includes/AiSearch/Content/SourceChecker.php:152
+msgid "No links were checked."
+msgstr "Nijedan link nije provjeren."
+
+#: admin/views/redirects/log.php:83
+msgid "No logged paths match the current filters. Reset the filters to see all entries."
+msgstr "Nijedna zabilježena putanja ne odgovara trenutnim filterima. Resetujte filtere da biste vidjeli sve zapise."
+
+#: includes/Redirects/Cli.php:590
+msgid "No matching redirect rule."
+msgstr "Nijedno pravilo preusmjeravanja ne odgovara."
+
+#: includes/Editor/ContentAnalysis.php:344
+msgid "No meta description or content summary is available. Add a meta description or content."
+msgstr "Nema meta opisa ni sažetka sadržaja. Dodajte meta opis ili sadržaj."
+
+#: admin/views/ai/visibility.php:83
+msgid "No observations recorded yet."
+msgstr "Još nema zabeleženih zapažanja."
+
+#: admin/views/dashboard.php:206
+#: admin/views/setup.php:151
+msgid "No other SEO plugin and no theme metadata output was detected."
+msgstr "Nije otkriven drugi SEO plugin niti ispis metapodataka teme."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:95
+msgid "No paragraphs found."
+msgstr "Nema pronađenih pasusa."
+
+#: includes/Admin/Dashboard.php:295
+msgid "No post type has SEO fields enabled. SEO metadata cannot be edited until one is selected."
+msgstr "Nijedan tip sadržaja nema omogućena SEO polja. SEO metapodaci se ne mogu uređivati dok se ne izabere jedan."
+
+#: includes/Admin/Dashboard.php:311
+msgid "No post type is selected for the sitemap, so every entry will be filtered out."
+msgstr "Nijedan tip sadržaja nije izabran za sitemap, pa će svaki unos biti filtriran."
+
+#: admin/views/dashboard.php:261
+msgid "No post type selected yet."
+msgstr "Još nije izabran nijedan tip sadržaja."
+
+#: includes/Admin/Dashboard.php:115
+msgid "No post type selected."
+msgstr "Nije izabran nijedan tip sadržaja."
+
+#: includes/Admin/SettingsPages.php:775
+msgid "No public post types were found."
+msgstr "Nisu pronađeni javni tipovi sadržaja."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:264
+msgid "No publication date."
+msgstr "Nema datuma objave."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:142
+msgid "No question headings, so there is nothing to answer directly."
+msgstr "Nema pitanja u naslovima, pa nema šta da se direktno odgovori."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:133
+msgid "No question-shaped headings found."
+msgstr "Nisu pronađeni naslovi u obliku pitanja."
+
+#: admin/views/ai/recommendations.php:55
+msgid "No recommendations for this filter. Recompute the analysis if the site changed."
+msgstr "Nema preporuka za ovaj filter. Ponovo izračunajte analizu ako se sajt promijenio."
+
+#: admin/views/redirects/list.php:185
+msgid "No redirect rules found"
+msgstr "Nije pronađeno nijedno pravilo preusmjeravanja"
+
+#: includes/Redirects/Cli.php:687
+msgid "No redirect rules were deleted."
+msgstr "Nijedno pravilo preusmjeravanja nije obrisano."
+
+#: includes/Redirects/CompetitorImporter.php:113
+msgid "No redirect rules were found for this source."
+msgstr "Za ovaj izvor nisu pronađena pravila preusmjeravanja."
+
+#: includes/Redirects/Cli.php:687
+msgid "No redirect rules were updated."
+msgstr "Nijedno pravilo preusmjeravanja nije ažurirano."
+
+#: admin/views/redirects/list.php:187
+msgid "No rules match the current filters. Reset the filters to see all rules."
+msgstr "Nijedno pravilo ne odgovara trenutnim filterima. Resetujte filtere da biste vidjeli sva pravila."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:220
+msgid "No sentences found."
+msgstr "Nema pronađenih rečenica."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:101
+msgid "No site tagline or entity description."
+msgstr "Nema slogana sajta ni opisa entiteta."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:135
+#: includes/AiSearch/Schema/SchemaValidator.php:137
+#: includes/AiSearch/Schema/SchemaValidator.php:139
+#: includes/AiSearch/Schema/SchemaValidator.php:141
+msgid "No structured data nodes to validate."
+msgstr "Nema čvorova strukturiranih podataka za validaciju."
+
+#: includes/Editor/MetaBox.php:208
+msgid "No supported fields were found in the file."
+msgstr "U datoteci nisu pronađena podržana polja."
+
+#: admin/views/redirects/import-export.php:140
+msgid "No supported third-party redirect sources with rules were found. Supported sources are Redirection, Rank Math, Yoast SEO Premium, SEOPress PRO, All in One SEO, Simple 301 Redirects, Safe Redirect Manager, EPS 301 Redirects, Quick Page/Post Redirect, Pretty Links, Slim SEO and 404 to 301."
+msgstr "Nisu pronađeni podržani izvori drugih dodataka za preusmjeravanja s pravilima. Podržani izvori su Redirection, Rank Math, Yoast SEO Premium, SEOPress PRO, All in One SEO, Simple 301 Redirects, Safe Redirect Manager, EPS 301 Redirects, Quick Page/Post Redirect, Pretty Links, Slim SEO i 404 to 301."
+
+#: includes/Admin/SettingsPages.php:263
+msgid "No taxonomies available"
+msgstr "Nema dostupnih taksonomija"
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:202
+#: includes/AiSearch/Content/ContentAnalyzer.php:288
+msgid "No topic to compare against."
+msgstr "Nema teme za poređenje."
+
+#: includes/Editor/ContentAnalysis.php:500
+msgid "Non-descriptive ALT text: %d. Describe what the image shows and avoid filenames or phrases like \"image of\"."
+msgstr "Neopisan ALT tekst: %d. Opišite šta slika prikazuje i izbjegavajte nazive datoteka ili fraze poput „slika od“."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:179
+msgid "Not a how-to page, steps are optional."
+msgstr "Nije stranica sa uputstvom, koraci su opcionalni."
+
+#: admin/views/ai/crawlers.php:125
+#: admin/views/ai/partials/check-table.php:23
+#: admin/views/ai/partials/check-table.php:70
+#: includes/AiSearch/Scoring.php:161
+msgid "Not checked"
+msgstr "Nije provjereno"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:53
+msgid "Not cited"
+msgstr "Nije citirano"
+
+#: admin/views/ai/llms.php:54
+msgid "Not generated yet."
+msgstr "Još nije generisano."
+
+#: admin/views/redirects/form.php:321
+msgid "Note"
+msgstr "Napomena"
+
+#: admin/views/ai/visibility.php:71
+#: admin/views/ai/visibility.php:95
+#: admin/views/ai/visibility.php:113
+msgid "Notes"
+msgstr "Beleške"
+
+#: admin/views/redirects/import-export.php:285
+msgid "Nothing has been saved yet. Applying the import checks loops again; rules that would create a loop are blocked."
+msgstr "Još ništa nije sačuvano. Primjena uvoza ponovo provjerava petlje; pravila koja bi stvorila petlju se blokiraju."
+
+#: admin/views/ai/visibility.php:81
+msgid "Observations"
+msgstr "Zapažanja"
+
+#: admin/views/dashboard.php:155
+msgid "Off"
+msgstr "Isključeno"
+
+#: includes/Admin/SettingsPages.php:205
+msgid "On taxonomy term archives {category} is left empty because {title} already is the term name."
+msgstr "Na arhivama termina taksonomije {category} ostaje prazno jer {title} već predstavlja naziv termina."
+
+#: admin/views/ai/partials/document-selector.php:39
+#: admin/views/ai/recommendations.php:18
+#: admin/views/ai/visibility.php:108
+#: includes/AiSearch/Recommendations.php:192
+msgid "Open"
+msgstr "Otvoreno"
+
+#: admin/views/redirects/settings.php:100
+msgid "Open 404 log"
+msgstr "Otvori 404 dnevnik"
+
+#: admin/views/dashboard.php:304
+msgid "Open AI Search"
+msgstr "Otvori AI pretragu"
+
+#: admin/views/help.php:89
+msgid "Open Content SEO and enable the post type. Only users who can edit the post can see and save the fields."
+msgstr "Otvorite SEO sadržaja i omogućite tip objave. Samo korisnici koji mogu da uređuju objavu mogu da vide i sačuvaju polja."
+
+#: admin/views/help.php:35
+msgid "Open Content SEO and select the post types that should have SEO fields in the editor, for example Posts and Pages. Public taxonomies attached to those post types receive term SEO fields automatically."
+msgstr "Otvorite SEO sadržaja i izaberite tipove objava koji treba da imaju SEO polja u uređivaču, na primer Objave i Stranice. Javne taksonomije tih tipova automatski dobijaju SEO polja za termine."
+
+#: admin/views/help.php:38
+msgid "Open Content SEO and select which post types appear in the native WordPress sitemap. Keep “Exclude noindex content” enabled if you do not want noindex posts or terms in the sitemap."
+msgstr "Otvorite SEO sadržaja i izaberite koji tipovi objava se pojavljuju u izvornom WordPress sitemapu. Ostavite „Izuzmi noindex sadržaj“ omogućeno ako ne želite noindex objave ili termine u sitemapu."
+
+#: admin/views/help.php:34
+msgid "Open SeoMila → Settings and choose the meta output mode under Compatibility. Compatibility is the safe default: SeoMila stores the fields but prints nothing, so your theme or another SEO plugin keeps printing the tags. Switch to Active only when no other source prints SEO tags on your site."
+msgstr "Otvorite SeoMila → Postavke i izaberite režim prikaza metapodataka u odeljku Kompatibilnost. Kompatibilnost je siguran podrazumevani izbor: SeoMila čuva polja ali ništa ne ispisuje, pa vaša tema ili drugi SEO dodatak nastavljaju da ispisuju oznake. Prebacite se na Aktivno samo kada nijedan drugi izvor ne ispisuje SEO oznake na vašem sajtu."
+
+#: admin/views/help.php:37
+msgid "Open Social & Schema and choose a default social image under Social sharing. It is used when a post has no custom social image, no featured image and a term has no term image."
+msgstr "Otvorite Društvene mreže i šema i izaberite podrazumevanu sliku za društvene mreže u odeljku Dijeljenje na društvenim mrežama. Koristi se kada objava nema prilagođenu sliku za društvene mreže niti istaknutu sliku, a termin nema sliku termina."
+
+#: admin/views/help.php:36
+msgid "Open Social & Schema and set the site identity: choose Organization or Person and fill in the name. Add a logo or URL if you have one. Leave a field empty if the data does not exist; empty values are omitted, never invented."
+msgstr "Otvorite Društvene mreže i šema i postavite identitet sajta: izaberite Organizacija ili Osoba i unesite naziv. Dodajte logo ili URL ako ih imate. Ostavite polje prazno ako podatak ne postoji; prazne vrijednosti se izostavljaju, nikada se ne izmišljaju."
+
+#: admin/views/ai/dashboard.php:124
+msgid "Open document"
+msgstr "Otvori dokument"
+
+#: admin/views/redirects/settings.php:96
+msgid "Open redirect rules"
+msgstr "Otvori pravila preusmjeravanja"
+
+#: admin/views/redirects/list.php:89
+#: admin/views/redirects/log.php:64
+#: admin/views/redirects/log.php:72
+msgid "Open redirect settings"
+msgstr "Otvori postavke preusmjeravanja"
+
+#: admin/views/dashboard.php:62
+#: admin/views/partials/sidebar.php:146
+msgid "Open settings"
+msgstr "Otvori postavke"
+
+#: admin/views/ai/recommendations.php:98
+msgid "Open the related document"
+msgstr "Otvori povezani dokument"
+
+#: includes/AiSearch/Checks.php:33
+msgid "OpenAI model-training crawler control; not a search visibility signal by itself."
+msgstr "Kontrola OpenAI crawlera za obuku modela; sama po sebi nije signal vidljivosti u pretrazi."
+
+#: includes/AiSearch/Checks.php:28
+msgid "OpenAI search discovery crawler. Separate from model training."
+msgstr "OpenAI crawler za otkrivanje u pretrazi. Odvojen od obuke modela."
+
+#: includes/Admin/SettingsPages.php:217
+msgid "Optional fallback for the meta description. Placeholders: {title}, {site_name}, {separator}, {category}."
+msgstr "Opcionalna zamena za meta opis. Placeholderi: {title}, {site_name}, {separator}, {category}."
+
+#: admin/views/redirects/form.php:331
+msgid "Optional internal note"
+msgstr "Opcionalna interna napomena"
+
+#: admin/views/ai/llms.php:25
+#: admin/views/setup.php:326
+msgid "Optional plain-text summary for AI tooling. llms.txt is an emerging proposal and not an established ranking factor. Only public content is listed, nothing is written to disk, and the file is served by a virtual route."
+msgstr "Opcionalni sažetak u običnom tekstu za AI alate. llms.txt je predlog u nastajanju i nije ustanovljen faktor rangiranja. Navodi se samo javni sadržaj, ništa se ne upisuje na disk, a datoteka se servira preko virtuelne rute."
+
+#: includes/AiSearch/Checks.php:192
+msgid "Order headings from H2 down without skipping levels."
+msgstr "Poređajte naslove od H2 naniže bez preskakanja nivoa."
+
+#: admin/views/setup.php:223
+#: includes/Admin/SettingsPages.php:345
+msgid "Organization"
+msgstr "Organizacija"
+
+#: includes/Admin/SettingsPages.php:436
+msgid "Organization / Person node"
+msgstr "Čvor Organization / Person"
+
+#: admin/views/setup.php:260
+#: includes/Admin/SettingsPages.php:395
+msgid "Organization URL"
+msgstr "URL organizacije"
+
+#: admin/views/setup.php:254
+#: includes/Admin/SettingsPages.php:384
+msgid "Organization logo"
+msgstr "Logotip organizacije"
+
+#: admin/views/setup.php:231
+#: includes/Admin/SettingsPages.php:357
+msgid "Organization name"
+msgstr "Naziv organizacije"
+
+#: admin/views/setup.php:242
+#: includes/Admin/SettingsPages.php:368
+msgid "Organization type"
+msgstr "Tip organizacije"
+
+#: admin/views/meta-box.php:355
+msgid "Original insight or first-hand experience"
+msgstr "Originalan ugao ili lično iskustvo"
+
+#: includes/AiSearch/Checks.php:286
+msgid "Original references"
+msgstr "Originalni izvori"
+
+#: admin/views/settings.php:17
+msgid "Output compatibility, data retention, performance information and links to the About and Help pages."
+msgstr "Kompatibilnost prikaza, čuvanje podataka, informacije o performansama i veze ka stranicama O dodatku i Pomoć."
+
+#: includes/Admin/Dashboard.php:173
+msgid "Output is disabled, so stored metadata is not used on the frontend."
+msgstr "Ispis je onemogućen, pa se sačuvani metapodaci ne koriste na frontendu."
+
+#: admin/views/dashboard.php:72
+#: admin/views/partials/sidebar.php:133
+#: includes/Admin/SettingsPages.php:476
+msgid "Output: %s"
+msgstr "Ispis: %s"
+
+#: admin/views/settings.php:20
+msgid "Output: Active"
+msgstr "Prikaz: Aktivno"
+
+#: admin/views/settings.php:20
+msgid "Output: Compatibility"
+msgstr "Prikaz: Kompatibilnost"
+
+#: admin/views/settings.php:20
+msgid "Output: Disabled"
+msgstr "Prikaz: Onemogućeno"
+
+#: includes/Redirects/RuleDiagnostics.php:75
+msgid "Overlaps with rule #%1$d (%2$s, %3$s). Priority order is: exact match, then the longest prefix, then the first matching regular expression."
+msgstr "Preklapa se s pravilom #%1$d (%2$s, %3$s). Redoslijed prioriteta: tačno podudaranje, zatim najduži prefiks, zatim prvi odgovarajući regularni izraz."
+
+#: admin/views/partials/primary-nav.php:26
+#: admin/views/partials/sidebar.php:33
+#: includes/Admin/Admin.php:98
+#: includes/Admin/Admin.php:99
+msgid "Overview"
+msgstr "Pregled"
+
+#: admin/views/ai/visibility.php:138
+msgid "Page %1$d of %2$d"
+msgstr "Stranica %1$d od %2$d"
+
+#: includes/Admin/Dashboard.php:153
+msgid "Pages and products without an image get this image."
+msgstr "Stranice i proizvodi bez slike dobijaju ovu sliku."
+
+#: admin/views/ai/llms.php:102
+#: admin/views/setup.php:344
+msgid "Pages with documentation-like slugs are included automatically. Saving flushes the rewrite rule once so the route works immediately."
+msgstr "Stranice sa slugom nalik dokumentaciji uključuju se automatski. Čuvanje jednom osvežava pravilo prepisivanja kako bi ruta odmah radila."
+
+#: includes/AiSearch/Checks.php:204
+msgid "Paragraph length"
+msgstr "Dužina pasusa"
+
+#: includes/AiSearch/Checks.php:207
+msgid "Paragraphs are long enough to be hard to scan."
+msgstr "Pasusi su dovoljno dugi da ih je teško brzo pregledati."
+
+#: admin/views/ai/dashboard.php:51
+msgid "Partial measurement"
+msgstr "Delimično mjerenje"
+
+#: admin/views/ai/partials/check-table.php:20
+msgid "Pass"
+msgstr "Prošlo"
+
+#: admin/views/redirects/log.php:146
+#: admin/views/redirects/log.php:179
+msgid "Path"
+msgstr "Putanja"
+
+#: admin/views/redirects/log.php:130
+msgid "Path (A-Z)"
+msgstr "Putanja (A-Ž)"
+
+#: includes/Admin/SettingsPages.php:591
+msgid "Performance"
+msgstr "Performanse"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:39
+msgid "Perplexity"
+msgstr "Perplexity"
+
+#: includes/AiSearch/Checks.php:53
+msgid "Perplexity crawler."
+msgstr "Perplexity crawler."
+
+#: admin/views/setup.php:224
+#: includes/Admin/SettingsPages.php:346
+msgid "Person"
+msgstr "Osoba"
+
+#: admin/views/setup.php:294
+#: includes/Admin/SettingsPages.php:426
+msgid "Person URL"
+msgstr "URL osobe"
+
+#: admin/views/setup.php:283
+#: includes/Admin/SettingsPages.php:416
+msgid "Person job title"
+msgstr "Radno mjesto osobe"
+
+#: admin/views/setup.php:272
+#: includes/Admin/SettingsPages.php:406
+msgid "Person name"
+msgstr "Ime osobe"
+
+#: includes/AiSearch/Checks.php:224
+msgid "Phrase some H2/H3 headings as real questions that the section answers."
+msgstr "Formulišite neke H2/H3 naslove kao stvarna pitanja na koja odeljak odgovara."
+
+#: admin/views/ai/visibility.php:43
+#: admin/views/ai/visibility.php:91
+#: admin/views/ai/visibility.php:103
+msgid "Platform"
+msgstr "Platforma"
+
+#: admin/views/redirects/form.php:70
+msgid "Please fix the following errors:"
+msgstr "Ispravite sljedeće greške:"
+
+#: admin/views/setup.php:197
+#: includes/Admin/SettingsPages.php:293
+msgid "Post types in the sitemap"
+msgstr "Tipovi sadržaja u sitemapu"
+
+#: admin/views/setup.php:187
+#: includes/Admin/SettingsPages.php:247
+msgid "Post types with SEO fields"
+msgstr "Tipovi sadržaja sa SEO poljima"
+
+#: admin/views/redirects/list.php:45
+#: admin/views/redirects/list.php:164
+#: includes/Redirects/RuleDiagnostics.php:327
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: admin/views/redirects/form.php:123
+msgid "Prefix (folder and everything below it)"
+msgstr "Prefiks (mapa i sve ispod nje)"
+
+#: admin/views/redirects/form.php:188
+msgid "Prefix options"
+msgstr "Opcije prefiksa"
+
+#: admin/views/redirects/form.php:215
+msgid "Preserve incoming query string"
+msgstr "Sačuvaj dolazni niz upita"
+
+#: admin/views/redirects/form.php:219
+msgid "Preserving keeps UTM and other analytics parameters on local redirects. Target query parameters override incoming parameters with the same name. Use Ignore for external destinations unless you explicitly need to forward parameters."
+msgstr "Čuvanje zadržava UTM i druge analitičke parametre na lokalnim preusmjeravanjima. Parametri upita odredišta zamjenjuju dolazne parametre istog naziva. Koristite Zanemari za eksterna odredišta osim ako izričito želite prenijeti parametre."
+
+#: includes/Redirects/CompetitorImporter.php:34
+msgid "Pretty Links"
+msgstr "Pretty Links"
+
+#: admin/views/ai/llms.php:123
+#: admin/views/meta-box.php:68
+msgid "Preview"
+msgstr "Pregled"
+
+#: admin/views/redirects/import-export.php:89
+msgid "Preview import"
+msgstr "Pregled uvoza"
+
+#: admin/views/redirects/import-export.php:175
+msgid "Preview import from %s"
+msgstr "Pregled uvoza iz %s"
+
+#: admin/views/ai/visibility.php:131
+#: admin/views/redirects/list.php:400
+#: admin/views/redirects/log.php:257
+#: admin/views/setup.php:361
+msgid "Previous"
+msgstr "Prethodno"
+
+#: includes/AiSearch/Checks.php:273
+msgid "Primary entity"
+msgstr "Primarni entitet"
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:52
+msgid "Primary entity: %s."
+msgstr "Primarni entitet: %s."
+
+#: admin/views/redirects/import-export.php:240
+msgid "Problem or warning"
+msgstr "Problem ili upozorenje"
+
+#: admin/views/ai/schema.php:56
+msgid "Product, LocalBusiness, FAQPage and HowTo are validated when present in the graph; SeoMila does not generate them, and WooCommerce product schema is not modified."
+msgstr "Product, LocalBusiness, FAQPage i HowTo se validiraju kada su prisutni u grafu; SeoMila ih ne generiše, a WooCommerce šema proizvoda se ne mijenja."
+
+#: includes/Redirects/UrlValidator.php:152
+msgid "Protocol-relative destinations are not supported. Use a full http(s) URL or a site-relative path."
+msgstr "Protokol-relativna odredišta nisu podržana. Koristite puni http(s) URL ili putanju relativnu prema sajtu."
+
+#: includes/AiSearch/Checks.php:290
+msgid "Publication date"
+msgstr "Datum objave"
+
+#: includes/AiSearch/Checks.php:290
+msgid "Publish the document with a real date and do not hide it from the page."
+msgstr "Objavite dokument sa stvarnim datumom i ne skrivajte ga sa stranice."
+
+#: includes/AiSearch/Checks.php:268
+msgid "Publish with a real date and update the modification date when the content changes."
+msgstr "Objavite sa stvarnim datumom i ažurirajte datum izmjene kada se sadržaj promijeni."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:258
+msgid "Published and modified dates are present."
+msgstr "Datumi objave i izmjene su prisutni."
+
+#: includes/AiSearch/Checks.php:268
+msgid "Published or modified date is missing."
+msgstr "Nedostaje datum objave ili izmjene."
+
+#: includes/AiSearch/Checks.php:270
+msgid "Put the main topic in the title and first paragraph."
+msgstr "Stavite glavnu temu u naslov i prvi pasus."
+
+#: admin/views/ai/visibility.php:92
+#: admin/views/ai/visibility.php:104
+msgid "Query"
+msgstr "Upit"
+
+#: admin/views/redirects/list.php:260
+msgid "Query (%1$s): ?%2$s"
+msgstr "Upit (%1$s): ?%2$s"
+
+#: admin/views/redirects/form.php:264
+msgid "Query parameters without the leading ?. Parameter order does not matter; the condition is stored in a canonical order. Example: utm_source=newsletter&ref=spring. For exact, the request must contain exactly these parameters; for contains, extra request parameters are allowed."
+msgstr "Parametri upita bez početnog ?. Redoslijed parametara nije važan; uslov se čuva u kanonskom redoslijedu. Primjer: utm_source=newsletter&ref=spring. Za exact zahtjev mora sadržavati tačno ove parametre; za contains dodatni parametri zahtjeva su dozvoljeni."
+
+#: admin/views/redirects/form.php:211
+msgid "Query string"
+msgstr "Niz upita"
+
+#: admin/views/redirects/form.php:248
+msgid "Query string condition"
+msgstr "Uslov niza upita"
+
+#: admin/views/redirects/form.php:229
+msgid "Query string matching"
+msgstr "Upoređivanje niza upita"
+
+#: admin/views/ai/answers.php:48
+msgid "Question detection is a local heuristic based on heading text. SeoMila does not generate answers and cannot verify the facts in them."
+msgstr "Otkrivanje pitanja je lokalna heuristika zasnovana na tekstu naslova. SeoMila ne generiše odgovore i ne može da provjeri činjenice u njima."
+
+#: includes/AiSearch/Checks.php:220
+msgid "Question headings"
+msgstr "Naslovi u obliku pitanja"
+
+#: includes/AiSearch/Checks.php:231
+msgid "Question headings are not followed by a short, direct answer."
+msgstr "Nakon naslova u obliku pitanja ne slijedi kratak, direktan odgovor."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:154
+msgid "Question headings with a short answer: %1$d of %2$d."
+msgstr "Naslovi u obliku pitanja sa kratkim odgovorom: %1$d od %2$d."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:137
+msgid "Question headings: %d."
+msgstr "Naslovi u obliku pitanja: %d."
+
+#: includes/Redirects/CompetitorImporter.php:33
+msgid "Quick Page/Post Redirect"
+msgstr "Quick Page/Post Redirect"
+
+#: admin/views/partials/sidebar.php:83
+msgid "Quick links"
+msgstr "Brzi linkovi"
+
+#: includes/Redirects/CompetitorImporter.php:26
+msgid "Rank Math"
+msgstr "Rank Math"
+
+#: admin/views/ai/crawlers.php:26
+msgid "Read-only check of robots.txt rules, the sitemap, the HTTP response and the robots signals that AI crawlers receive. SeoMila never modifies robots.txt. Access does not guarantee indexing or citation."
+msgstr "Provjera samo za čitanje pravila robots.txt datoteke, sitemapa, HTTP odgovora i robots signala koje dobijaju AI crawleri. SeoMila nikada ne mijenja robots.txt. Pristup ne garantuje indeksiranje ni citiranje."
+
+#: includes/AiSearch/Checks.php:265
+msgid "Readability"
+msgstr "Čitljivost"
+
+#: admin/views/redirects/log.php:129
+msgid "Recently seen"
+msgstr "Nedavno viđeno"
+
+#: admin/views/ai/dashboard.php:22
+#: admin/views/ai/recommendations.php:13
+msgid "Recommendation updated."
+msgstr "Preporuka je ažurirana."
+
+#: admin/views/ai/dashboard.php:163
+#: includes/AiSearch/Admin/AiAdmin.php:112
+#: includes/AiSearch/Admin/AiAdmin.php:179
+msgid "Recommendations"
+msgstr "Preporuke"
+
+#: admin/views/ai/recommendations.php:31
+msgid "Recommendations are generated from failed and warning checks. Mark them as completed or ignored when you decide how to handle them."
+msgstr "Preporuke se generišu iz neuspelih provjera i upozorenja. Označite ih kao završene ili zanemarene kada odlučite kako da ih riješite."
+
+#: admin/views/ai/content.php:34
+msgid "Recommendations for the failing checks are collected on the Recommendations page."
+msgstr "Preporuke za neuspele provjere prikupljaju se na stranici Preporuke."
+
+#: includes/AiSearch/Checks.php:258
+msgid "Recommended properties"
+msgstr "Preporučena svojstva"
+
+#: admin/views/ai/visibility.php:16
+msgid "Record added."
+msgstr "Zapis je dodat."
+
+#: admin/views/ai/visibility.php:17
+msgid "Record deleted."
+msgstr "Zapis je obrisan."
+
+#: admin/views/ai/visibility.php:87
+msgid "Recorded AI citations"
+msgstr "Zabeležena AI citiranja"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1081
+msgid "Redirect rule created."
+msgstr "Pravilo preusmjeravanja je napravljeno."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1083
+msgid "Redirect rule deleted."
+msgstr "Pravilo preusmjeravanja je obrisano."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1084
+msgid "Redirect rule status updated."
+msgstr "Status pravila preusmjeravanja je ažuriran."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1082
+msgid "Redirect rule updated."
+msgstr "Pravilo preusmjeravanja je ažurirano."
+
+#: admin/views/redirects/list.php:407
+msgid "Redirect rules pages"
+msgstr "Stranice pravila preusmjeravanja"
+
+#: includes/Redirects/Cli.php:692
+msgid "Redirect rules updated: %1$d. Blocked: %2$d."
+msgstr "Pravila preusmjeravanja ažurirana: %1$d. Blokirano: %2$d."
+
+#: admin/views/redirects/settings.php:31
+#: includes/Redirects/Admin/RedirectsAdmin.php:167
+msgid "Redirect settings"
+msgstr "Postavke preusmjeravanja"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1090
+msgid "Redirect settings saved."
+msgstr "Postavke preusmjeravanja su sačuvane."
+
+#: includes/Redirects/CompetitorImporter.php:25
+msgid "Redirection"
+msgstr "Redirection"
+
+#: admin/views/partials/primary-nav.php:42
+#: admin/views/partials/sidebar.php:53
+#: admin/views/redirects/list.php:54
+#: admin/views/redirects/partials/page-start.php:13
+#: includes/Redirects/Admin/RedirectsAdmin.php:156
+#: includes/Redirects/Admin/RedirectsAdmin.php:157
+#: includes/Redirects/Admin/RedirectsAdmin.php:223
+msgid "Redirects"
+msgstr "Preusmjeravanja"
+
+#: includes/AiSearch/Checks.php:281
+msgid "Reference the sources a reader can verify."
+msgstr "Navedite izvore koje čitalac može da provjeri."
+
+#: admin/views/ai/llms.php:113
+msgid "Regenerate now"
+msgstr "Regeneriši sada"
+
+#: admin/views/redirects/list.php:46
+#: admin/views/redirects/list.php:165
+#: includes/Redirects/RuleDiagnostics.php:330
+msgid "Regex"
+msgstr "Regex"
+
+#: admin/views/redirects/form.php:124
+msgid "Regular expression (advanced)"
+msgstr "Regularni izraz (napredno)"
+
+#: admin/views/redirects/form.php:108
+msgid "Regular expression without delimiters, matched against the normalized path with a leading slash and no trailing slash, for example /old-([0-9]+)/? or /category/(.*)/page/([0-9]+). The pattern is fully anchored and cannot contain #. Use $1-$9 in the destination to insert capture groups."
+msgstr "Regularni izraz bez graničnika, upoređuje se s normalizovanom putanjom s početnom kosom crtom i bez završne kose crte, na primjer /old-([0-9]+)/? ili /category/(.*)/page/([0-9]+). Uzorak je potpuno usidren i ne može sadržavati #. Koristite $1-$9 u odredištu za umetanje grupa hvatanja."
+
+#: admin/views/meta-box.php:247
+#: admin/views/term-meta-box.php:128
+#: includes/Admin/Components.php:297
+msgid "Remove"
+msgstr "Ukloni"
+
+#: includes/AiSearch/Checks.php:158
+msgid "Remove noindex from the meta robots output if the page should be discoverable, and check the WordPress visibility setting."
+msgstr "Uklonite noindex iz meta robots ispisa ako stranica treba da bude pronađena, i provjerite WordPress postavljanje vidljivosti."
+
+#: includes/AiSearch/Checks.php:256
+msgid "Remove the duplicate node or give each node a distinct @id."
+msgstr "Uklonite dupli čvor ili dodelite svakom čvoru jedinstven @id."
+
+#: includes/Admin/SettingsPages.php:237
+msgid "Replaces the {separator} placeholder."
+msgstr "Zamjenjuje placeholder {separator}."
+
+#: includes/Admin/Assets.php:139
+msgid "Request failed (%s)."
+msgstr "Zahtjev nije uspio (%s)."
+
+#: admin/views/redirects/form.php:174
+msgid "Required for a different host. Confirm that you control the destination. Query strings are not forwarded to external destinations by default."
+msgstr "Obavezno za drugi host. Potvrdite da kontrolišete odredište. Nizovi upita se po defaultu ne prenose na eksterna odredišta."
+
+#: includes/AiSearch/Checks.php:257
+msgid "Required properties"
+msgstr "Obavezna svojstva"
+
+#: admin/views/redirects/list.php:176
+#: admin/views/redirects/log.php:134
+msgid "Reset filters"
+msgstr "Resetuj filtere"
+
+#: admin/views/redirects/list.php:135
+msgid "Reset hit counters"
+msgstr "Resetuj brojače posjeta"
+
+#: admin/views/ai/crawlers.php:87
+msgid "Response signals"
+msgstr "Signali odgovora"
+
+#: admin/views/meta-box.php:313
+msgid "Results refresh automatically shortly after you edit the title, description, keyword or content. The checks run locally in this installation through the plugin's own REST endpoint; nothing is sent to external services and the content is never modified. Treat the results as editorial guidance, not a search engine ranking score."
+msgstr "Rezultati se automatski osvježavaju ubrzo nakon izmjene naslova, opisa, ključne riječi ili sadržaja. Provjere se izvode lokalno na ovoj instalaciji putem vlastite REST tačke dodatka; ništa se ne šalje vanjskim servisima i sadržaj se nikada ne mijenja. Rezultate koristite kao uredničke smjernice, a ne kao ocjenu rangiranja na pretraživačima."
+
+#: admin/views/dashboard.php:155
+msgid "Review"
+msgstr "Pregled"
+
+#: admin/views/redirects/log.php:30
+msgid "Review grouped frontend 404 requests and turn them into redirects. SeoMila stores only the normalized path, hit count and first/last seen timestamps: no IP address, user agent, referrer or query string."
+msgstr "Pregledajte grupisane 404 zahtjeve na frontendu i pretvorite ih u preusmjeravanja. SeoMila čuva samo normalizovanu putanju, broj posjeta i vremena prvog/zadnjeg viđenja: bez IP adrese, user-agenta, referrera i niza upita."
+
+#: admin/views/ai/content.php:37
+#: admin/views/ai/dashboard.php:179
+msgid "Review recommendations"
+msgstr "Pregledaj preporuke"
+
+#: includes/AiSearch/Checks.php:292
+msgid "Review the content, refresh outdated facts and update the modification date."
+msgstr "Pregledajte sadržaj, osvežite zastarele činjenice i ažurirajte datum izmjene."
+
+#: includes/AiSearch/Checks.php:132
+msgid "Review the robots.txt rules for this agent and decide whether the block is intended. SeoMila never changes robots.txt automatically."
+msgstr "Pregledajte robots.txt pravila za ovog agenta i odlučite da li je blokada namerna. SeoMila nikada automatski ne mijenja robots.txt."
+
+#: admin/views/ai/crawlers.php:109
+msgid "Robots.txt decision per crawler"
+msgstr "Odluka o robots.txt po crawlera"
+
+#: admin/views/meta-box.php:154
+#: admin/views/term-meta-box.php:171
+msgid "Robots: follow"
+msgstr "Robots: follow"
+
+#: admin/views/meta-box.php:137
+#: admin/views/term-meta-box.php:165
+msgid "Robots: index"
+msgstr "Robots: index"
+
+#: admin/views/help.php:52
+msgid "Robots: index / follow"
+msgstr "Robots: index / follow"
+
+#: admin/views/redirects/import-export.php:238
+msgid "Row"
+msgstr "Red"
+
+#: admin/views/redirects/import-export.php:271
+msgid "Rows with warnings are listed above. Warnings are non-blocking; review them before applying the import."
+msgstr "Redovi s upozorenjima su navedeni iznad. Upozorenja ne blokiraju uvoz; pregledajte ih prije primjene."
+
+#: admin/views/redirects/form.php:309
+msgid "Rule active"
+msgstr "Pravilo je aktivno"
+
+#: admin/views/redirects/form.php:80
+msgid "Rule details"
+msgstr "Detalji pravila"
+
+#: admin/views/ai/entities.php:15
+msgid "Rule-based entity signals: the configured identity, how its name is used in the content, and whether the structured data describes it. This is not AI entity recognition."
+msgstr "Signali entiteta zasnovani na pravilima: konfigurisani identitet, kako se njegov naziv koristi u sadržaju i da li ga strukturirani podaci opisuju. Ovo nije AI prepoznavanje entiteta."
+
+#: admin/views/ai/crawlers.php:73
+msgid "Rules are evaluated locally for each crawler; the site is not crawled eight times."
+msgstr "Pravila se evaluiraju lokalno za svakog crawlera; sajt se ne obilazi osam puta."
+
+#: admin/views/redirects/settings.php:217
+msgid "Rules are served by WordPress, so existing static files handled by the web server are not affected. Purge any page cache after changing rules."
+msgstr "Pravila poslužuje WordPress, pa postojeće statičke datoteke koje web server direktno poslužuje nisu pogođene. Očistite keš stranica nakon promjene pravila."
+
+#: admin/views/redirects/import-export.php:102
+msgid "Rules available for export: %d. Inactive rules are included."
+msgstr "Pravila dostupna za izvoz: %d. Neaktivna pravila su uključena."
+
+#: admin/views/redirects/settings.php:213
+msgid "Rules can be scheduled with an optional start and end date in the site timezone; outside that window they are inactive on the frontend. 410 Gone and 451 Unavailable For Legal Reasons respond without a destination."
+msgstr "Pravila se mogu zakazati s neobaveznim datumom početka i završetka u vremenskoj zoni stranice; izvan tog prozora neaktivna su na frontendu. 410 Gone i 451 Unavailable For Legal Reasons odgovaraju bez odredišta."
+
+#: admin/views/redirects/import-export.php:154
+msgid "Rules found: %d"
+msgstr "Pronađeno pravila: %d"
+
+#: admin/views/redirects/settings.php:210
+msgid "Rules run on template_redirect at priority 5, before WordPress core old-slug and canonical redirects. Only GET and HEAD requests on the frontend are handled; admin, REST, AJAX, cron, previews and system routes are skipped."
+msgstr "Pravila se izvršavaju na template_redirect s prioritetom 5, prije WordPress preusmjeravanja starih slugova i kanonskih preusmjeravanja. Na frontendu se obrađuju samo GET i HEAD zahtjevi; admin, REST, AJAX, cron, pregledi i sistemske rute se preskaču."
+
+#: admin/views/redirects/list.php:65
+msgid "Rules: %d"
+msgstr "Pravila: %d"
+
+#: admin/views/ai/dashboard.php:107
+msgid "Run analysis again"
+msgstr "Pokreni analizu ponovo"
+
+#: admin/views/ai/crawlers.php:40
+msgid "Run crawler check"
+msgstr "Pokreni provjeru crawlera"
+
+#: includes/AiSearch/Checks.php:287
+msgid "Run the link check and fix or remove links that return 404 or 410."
+msgstr "Pokrenite provjeru linkova i ispravite ili uklonite linkove koji vraćaju 404 ili 410."
+
+#: includes/Editor/MetaBox.php:203
+msgid "Running local checks…"
+msgstr "Pokretanje lokalnih provjera…"
+
+#: admin/views/meta-box.php:62
+msgid "SEO"
+msgstr "SEO"
+
+#: admin/views/help.php:19
+msgid "SEO JSON import"
+msgstr "Uvoz SEO JSON"
+
+#: admin/views/setup.php:189
+#: includes/Admin/SettingsPages.php:251
+msgid "SEO fields are shown in the editor only for the selected post types. Public taxonomies attached to these post types receive term SEO fields automatically."
+msgstr "SEO polja se prikazuju u uređivaču samo za izabrane tipove sadržaja. Javne taksonomije tih tipova automatski dobijaju SEO polja za termine."
+
+#: includes/Admin/Dashboard.php:110
+msgid "SEO fields for at least one post type"
+msgstr "SEO polja za najmanje jedan tip sadržaja"
+
+#: admin/views/help.php:48
+#: admin/views/meta-box.php:78
+#: admin/views/term-meta-box.php:147
+#: includes/Editor/ContentAnalysis.php:316
+#: includes/Editor/ContentAnalysis.php:323
+#: includes/Editor/ContentAnalysis.php:334
+msgid "SEO title"
+msgstr "SEO naslov"
+
+#: includes/Redirects/CompetitorImporter.php:28
+msgid "SEOPress PRO"
+msgstr "SEOPress PRO"
+
+#: includes/Redirects/CompetitorImporter.php:31
+msgid "Safe Redirect Manager"
+msgstr "Safe Redirect Manager"
+
+#: admin/views/content-seo.php:56
+#: admin/views/settings.php:41
+#: admin/views/social-schema.php:55
+msgid "Save changes"
+msgstr "Sačuvaj izmjene"
+
+#: admin/views/redirects/settings.php:201
+msgid "Save log and automation settings"
+msgstr "Sačuvaj postavke dnevnika i automatizacije"
+
+#: admin/views/redirects/form.php:341
+msgid "Save rule"
+msgstr "Sačuvaj pravilo"
+
+#: admin/views/ai/llms.php:104
+#: admin/views/redirects/settings.php:125
+msgid "Save settings"
+msgstr "Sačuvaj postavke"
+
+#: includes/Admin/Assets.php:135
+msgid "Saving…"
+msgstr "Spremanje…"
+
+#: admin/views/redirects/form.php:274
+msgid "Schedule (optional)"
+msgstr "Raspored (neobavezno)"
+
+#: admin/views/redirects/list.php:157
+#: admin/views/redirects/list.php:223
+msgid "Scheduled"
+msgstr "Zakazano"
+
+#: admin/views/ai/schema.php:14
+#: includes/AiSearch/Admin/AiAdmin.php:109
+#: includes/AiSearch/Admin/AiAdmin.php:176
+msgid "Schema Validator"
+msgstr "Validator šeme"
+
+#: admin/views/redirects/log.php:117
+msgid "Search 404 log"
+msgstr "Pretraži 404 dnevnik"
+
+#: admin/views/redirects/log.php:124
+msgid "Search logged paths"
+msgstr "Pretraži zabilježene putanje"
+
+#: admin/views/ai/visibility.php:59
+msgid "Search query"
+msgstr "Upit pretrage"
+
+#: admin/views/redirects/list.php:143
+msgid "Search redirect rules"
+msgstr "Pretraži pravila preusmjeravanja"
+
+#: admin/views/meta-box.php:258
+#: admin/views/meta-box.php:259
+msgid "Search result preview"
+msgstr "Pregled rezultata pretrage"
+
+#: admin/views/redirects/list.php:150
+msgid "Search source, destination or note"
+msgstr "Pretraži izvor, odredište ili napomenu"
+
+#: admin/views/redirects/list.php:245
+#: admin/views/redirects/log.php:176
+msgid "Select %s"
+msgstr "Odaberi %s"
+
+#: includes/Admin/SettingsPages.php:263
+msgid "Select a post type above to enable SEO fields on its public taxonomies."
+msgstr "Izaberite gore tip sadržaja da biste omogućili SEO polja na njegovim javnim taksonomijama."
+
+#: admin/views/redirects/log.php:144
+msgid "Select all 404 log entries"
+msgstr "Odaberi sve zapise 404 dnevnika"
+
+#: admin/views/redirects/list.php:199
+msgid "Select all redirect rules"
+msgstr "Odaberi sva pravila preusmjeravanja"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1086
+msgid "Select at least one 404 log entry to delete."
+msgstr "Odaberite barem jedan zapis 404 dnevnika za brisanje."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1085
+msgid "Select at least one rule and a bulk action."
+msgstr "Odaberite barem jedno pravilo i skupnu radnju."
+
+#: admin/views/meta-box.php:244
+#: admin/views/term-meta-box.php:127
+#: includes/Admin/Assets.php:130
+#: includes/Admin/Components.php:296
+msgid "Select image"
+msgstr "Izaberi sliku"
+
+#: includes/Editor/MetaBox.php:195
+msgid "Select social image"
+msgstr "Izaberi sliku za društvene mreže"
+
+#: includes/AiSearch/Checks.php:265
+msgid "Sentences are long on average."
+msgstr "Rečenice su u proseku duge."
+
+#: admin/views/dashboard.php:26
+#: admin/views/partials/admin-tabs.php:36
+#: admin/views/partials/app-header.php:29
+#: admin/views/partials/primary-nav.php:51
+#: admin/views/partials/tab-dropdown.php:35
+#: includes/Admin/Admin.php:87
+#: includes/Admin/Admin.php:88
+msgid "SeoMila"
+msgstr "SeoMila"
+
+#: admin/views/meta-box.php:60
+#: admin/views/term-meta-box.php:138
+#: admin/views/term-meta-box.php:142
+#: includes/Editor/MetaBox.php:60
+msgid "SeoMila SEO"
+msgstr "SeoMila SEO"
+
+#: admin/views/about.php:34
+msgid "SeoMila adds the essential SEO tools to a WordPress site: SEO title and meta description fields, canonical and robots controls for every supported post type, Open Graph and Twitter Card tags with an image fallback, one validated JSON-LD graph, integration with the native WordPress sitemap and a local content analysis inside the editor."
+msgstr "SeoMila dodaje WordPress sajtu osnovne SEO alate: polja SEO naslova i meta opisa, canonical i robots kontrole za svaki podržani tip objave, Open Graph i Twitter Card oznake sa rezervnom slikom, jedan validirani JSON-LD graf, integraciju sa izvornim WordPress sitemapom i lokalnu analizu sadržaja u uređivaču."
+
+#: admin/views/redirects/import-export.php:137
+msgid "SeoMila can read rules from supported redirect plugins without changing or deleting their data. Imported rules are previewed first and saved with origin Import. Unsupported rule types such as query-string conditions are skipped and reported."
+msgstr "SeoMila može čitati pravila iz podržanih dodataka za preusmjeravanja bez promjene ili brisanja njihovih podataka. Uvezena pravila se prvo prikazuju u pregledu i spremaju s izvorom Import. Nepodržane vrste pravila, poput uslova niza upita, preskaču se i prijavljuju."
+
+#: admin/views/meta-box.php:312
+msgid "SeoMila checks the current SEO title, meta description and content: title and description length, focus keyword placement, H1 and heading hierarchy, image ALT text, internal and external links, and content length."
+msgstr "SeoMila provjerava trenutni SEO naslov, meta opis i sadržaj: dužinu naslova i opisa, poziciju fokus ključne riječi, H1 i hijerarhiju podnaslova, ALT tekstove slika, interne i eksterne linkove te dužinu sadržaja."
+
+#: admin/views/dashboard.php:176
+msgid "SeoMila is the source of the SEO tags on the frontend."
+msgstr "SeoMila je izvor SEO oznaka na frontendu."
+
+#: admin/views/setup.php:199
+#: includes/Admin/SettingsPages.php:297
+msgid "SeoMila keeps the WordPress core sitemap and removes the post types that are not selected."
+msgstr "SeoMila zadržava WordPress osnovni sitemap i uklanja tipove sadržaja koji nisu izabrani."
+
+#: admin/views/redirects/settings.php:239
+msgid "SeoMila never disables or deletes another plugin’s rules. If two managers handle the same URL, the winner depends on hook priority and server configuration; keep one active manager for the same redirects."
+msgstr "SeoMila nikada ne onemogućava niti briše pravila drugog dodatka. Ako dva menadžera obrađuju isti URL, pobjednik zavisi od prioriteta hookova i konfiguracije servera; koristite jedan aktivan menadžer za ista preusmjeravanja."
+
+#: admin/views/dashboard.php:178
+msgid "SeoMila prints nothing on the frontend."
+msgstr "SeoMila ne ispisuje ništa na frontendu."
+
+#: admin/views/redirects/import-export.php:295
+msgid "SeoMila serves redirects through WordPress on template_redirect, before WordPress core canonical and old-slug redirects. Existing static files handled directly by the web server and pages cached before this point are not affected. Purge your page cache after changing rules."
+msgstr "SeoMila poslužuje preusmjeravanja kroz WordPress na template_redirect, prije kanonskih i WordPress preusmjeravanja starih slugova. Postojeće statičke datoteke koje web server direktno poslužuje i stranice keširane prije ove točke nisu pogođene. Očistite keš stranica nakon promjene pravila."
+
+#: includes/Admin/Setup.php:178
+msgid "SeoMila setup is not finished yet. %s"
+msgstr "Podešavanje SeoMila još nije završeno. %s"
+
+#: includes/Admin/Dashboard.php:172
+msgid "SeoMila stores metadata and follows the selected output mode."
+msgstr "SeoMila čuva metapodatke i poštuje izabrani režim ispisa."
+
+#: admin/views/ai/llms.php:84
+#: admin/views/setup.php:321
+msgid "Serve /llms.txt"
+msgstr "Serviraj /llms.txt"
+
+#: admin/views/redirects/import-export.php:189
+msgid "Server configuration"
+msgstr "Konfiguracija servera"
+
+#: includes/Redirects/Cli.php:630
+msgid "Server configuration exported."
+msgstr "Konfiguracija servera je izvezena."
+
+#: includes/Editor/ContentAnalysis.php:406
+msgid "Set a focus keyword to check keyword usage."
+msgstr "Postavite fokus ključnu riječ da provjerite njenu upotrebu."
+
+#: includes/Editor/ContentAnalysis.php:626
+msgid "Set a focus keyword to enable this check."
+msgstr "Postavite fokus ključnu riječ da omogućite ovu provjeru."
+
+#: includes/AiSearch/Checks.php:276
+msgid "Set a site tagline or a short organization description."
+msgstr "Postavite slogan sajta ili kratak opis organizacije."
+
+#: includes/Admin/Dashboard.php:145
+msgid "Set an organization or person name."
+msgstr "Postavite naziv organizacije ili ime osobe."
+
+#: includes/AiSearch/Checks.php:273
+msgid "Set the organization or person identity in the Schema settings."
+msgstr "Postavite identitet organizacije ili osobe u postavkama šeme."
+
+#: includes/AiSearch/Checks.php:253
+msgid "Set the organization or person name in the Schema settings."
+msgstr "Postavite naziv organizacije ili ime osobe u postavkama šeme."
+
+#: admin/views/ai/llms.php:76
+#: admin/views/partials/primary-nav.php:46
+#: admin/views/partials/sidebar.php:58
+#: admin/views/settings.php:16
+#: includes/Admin/Admin.php:139
+#: includes/Admin/Admin.php:140
+#: includes/Admin/Admin.php:254
+#: includes/Admin/Dashboard.php:324
+#: includes/Redirects/Admin/RedirectsAdmin.php:226
+msgid "Settings"
+msgstr "Postavke"
+
+#: admin/views/partials/saved-notice.php:21
+#: includes/Admin/Assets.php:136
+#: includes/Rest/SettingsController.php:108
+msgid "Settings saved."
+msgstr "Postavke su sačuvane."
+
+#: admin/views/help.php:93
+msgid "Settings, post metadata and term metadata are kept when SeoMila is deactivated or uninstalled by default. Only if “Keep settings and metadata when SeoMila is deactivated or uninstalled” is turned off does deactivation or uninstall remove SeoMila data."
+msgstr "Postavke, metapodaci objava i metapodaci termina se podrazumevano čuvaju kada se SeoMila deaktivira ili deinstalira. Samo ako je isključeno „Zadrži postavke i metapodatke kada se SeoMila deaktivira ili deinstalira“, deaktivacija ili deinstalacija briše SeoMila podatke."
+
+#: admin/views/partials/app-header.php:71
+#: admin/views/settings.php:54
+#: admin/views/setup.php:49
+#: includes/Admin/Setup.php:61
+#: includes/Admin/Setup.php:62
+#: includes/Admin/Setup.php:179
+msgid "Setup wizard"
+msgstr "Čarobnjak za podešavanje"
+
+#: includes/Admin/Dashboard.php:154
+msgid "Share cards fall back to the featured image only."
+msgstr "Kartice za dijeljenje koriste samo istaknutu sliku."
+
+#: includes/AiSearch/Checks.php:285
+msgid "Show the author and link to an author page."
+msgstr "Prikažite autora i linkujte na stranicu autora."
+
+#: includes/AiSearch/Checks.php:291
+msgid "Show the last updated date and keep it current."
+msgstr "Prikažite datum posljednje izmjene i održavajte ga ažurnim."
+
+#: admin/views/redirects/import-export.php:260
+msgid "Showing the first %1$d of %2$d issues."
+msgstr "Prikazano je prvih %1$d od %2$d problema."
+
+#: admin/views/ai/answers.php:23
+msgid "Signals that make content easier to answer: clear questions, short direct answers, definitions and structured steps. Nothing is generated or inserted automatically."
+msgstr "Signali koji olakšavaju odgovaranje na sadržaj: jasna pitanja, kratki direktni odgovori, definicije i strukturirani koraci. Ništa se ne generiše niti ubacuje automatski."
+
+#: includes/Redirects/CompetitorImporter.php:30
+msgid "Simple 301 Redirects"
+msgstr "Simple 301 Redirects"
+
+#: includes/Admin/SettingsPages.php:455
+msgid "Site connections"
+msgstr "Povezivanje web stranice"
+
+#: admin/views/setup.php:218
+#: includes/Admin/SettingsPages.php:334
+#: includes/Admin/SettingsPages.php:340
+msgid "Site identity"
+msgstr "Identitet sajta"
+
+#: includes/Admin/Dashboard.php:134
+#: includes/Admin/Dashboard.php:140
+msgid "Site identity for structured data"
+msgstr "Identitet sajta za strukturirane podatke"
+
+#: admin/views/setup.php:168
+#: includes/Admin/SettingsPages.php:186
+msgid "Site name"
+msgstr "Naziv sajta"
+
+#: admin/views/redirects/form.php:105
+msgid "Site-relative path such as /old-page/. A full URL on this site is also accepted. Use an encoded path (%20 for spaces); query strings and fragments are not matched."
+msgstr "Putanja relativna prema stranici kao /old-page/. Prihvata se i puni URL ove stranice. Koristite kodiranu putanju (%20 za razmake); nizovi upita i fragmenti se ne upoređuju."
+
+#: admin/views/ai/crawlers.php:78
+#: admin/views/dashboard.php:229
+#: includes/Admin/SettingsPages.php:287
+msgid "Sitemap"
+msgstr "Sitemap"
+
+#: includes/Admin/Dashboard.php:160
+msgid "Sitemap content selection"
+msgstr "Izbor sadržaja za sitemap"
+
+#: includes/AiSearch/Checks.php:138
+msgid "Sitemap reachable"
+msgstr "Sitemap je dostupan"
+
+#: admin/views/dashboard.php:248
+#: includes/Admin/Dashboard.php:327
+msgid "Sitemap settings"
+msgstr "Postavke sitemapa"
+
+#: admin/views/setup.php:365
+msgid "Skip setup"
+msgstr "Preskoči podešavanje"
+
+#: admin/views/redirects/import-export.php:228
+msgid "Skip: %d"
+msgstr "Preskočeno: %d"
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:654
+msgid "Skipped %1$d unsupported or unreadable rows from %2$s."
+msgstr "Preskočeno %1$d nepodržanih ili nečitljivih redova iz %2$s."
+
+#: includes/Redirects/CompetitorImporter.php:35
+msgid "Slim SEO"
+msgstr "Slim SEO"
+
+#: admin/views/redirects/settings.php:162
+msgid "Slug changes"
+msgstr "Promjene slug-a"
+
+#: admin/views/meta-box.php:65
+msgid "Social"
+msgstr "Društvene mreže"
+
+#: admin/views/partials/primary-nav.php:34
+#: admin/views/partials/sidebar.php:43
+#: admin/views/setup.php:27
+#: admin/views/setup.php:214
+#: admin/views/social-schema.php:21
+#: includes/Admin/Admin.php:118
+#: includes/Admin/Admin.php:119
+#: includes/Admin/Dashboard.php:326
+msgid "Social & Schema"
+msgstr "Društvene mreže i šema"
+
+#: admin/views/meta-box.php:211
+msgid "Social description"
+msgstr "Opis za društvene mreže"
+
+#: admin/views/help.php:53
+#: admin/views/meta-box.php:226
+#: admin/views/term-meta-box.php:177
+msgid "Social image"
+msgstr "Slika za društvene mreže"
+
+#: includes/Admin/SettingsPages.php:320
+msgid "Social sharing"
+msgstr "Dijeljenje na društvenim mrežama"
+
+#: admin/views/meta-box.php:193
+msgid "Social title"
+msgstr "Naslov za društvene mreže"
+
+#: includes/AiSearch/Checks.php:287
+msgid "Some external links could not be verified or returned an error."
+msgstr "Neki vanjski linkovi nisu mogli biti provjereni ili su vratili grešku."
+
+#: includes/AiSearch/Checks.php:269
+msgid "Some images have no ALT text."
+msgstr "Neke slike nemaju ALT tekst."
+
+#: includes/AiSearch/Checks.php:284
+msgid "Some links use generic text such as \"click here\"."
+msgstr "Neki linkovi koriste generički tekst kao što je \"klikni ovdje\"."
+
+#: includes/AiSearch/Checks.php:258
+msgid "Some recommended properties are missing from the structured data."
+msgstr "Neka preporučena svojstva nedostaju u strukturiranim podacima."
+
+#: includes/Admin/Assets.php:137
+#: includes/Rest/SettingsController.php:116
+msgid "Something went wrong. Please try again."
+msgstr "Nešto je pošlo naopako. Pokušajte ponovo."
+
+#: admin/views/redirects/log.php:126
+msgid "Sort 404 log"
+msgstr "Sortiraj 404 dnevnik"
+
+#: admin/views/redirects/import-export.php:239
+#: admin/views/redirects/list.php:201
+#: admin/views/redirects/list.php:248
+msgid "Source"
+msgstr "Izvor"
+
+#: admin/views/ai/sources.php:17
+#: includes/AiSearch/Admin/AiAdmin.php:108
+#: includes/AiSearch/Admin/AiAdmin.php:175
+msgid "Source & Citations"
+msgstr "Izvori i citiranja"
+
+#: admin/views/ai/visibility.php:67
+msgid "Source URL"
+msgstr "URL izvora"
+
+#: admin/views/redirects/form.php:89
+msgid "Source path"
+msgstr "Putanja izvora"
+
+#: includes/AiSearch/Checks.php:283
+msgid "Source signal"
+msgstr "Signal izvora"
+
+#: admin/views/ai/sources.php:18
+msgid "Source transparency checks: external and internal links, author information and references. A well-known domain is only a signal, never proof of authority."
+msgstr "Provjere transparentnosti izvora: vanjski i interni linkovi, podaci o autoru i reference. Poznat domen je samo signal, nikada dokaz autoriteta."
+
+#: admin/views/ai/entities.php:32
+msgid "Source: the WordPress site title, because no identity is configured."
+msgstr "Izvor: WordPress naziv sajta, jer identitet nije konfigurisan."
+
+#: admin/views/ai/entities.php:31
+msgid "Source: the identity configured in the Schema settings."
+msgstr "Izvor: identitet konfigurisan u postavkama šeme."
+
+#: includes/AiSearch/Checks.php:96
+msgid "Sources and citations"
+msgstr "Izvori i citiranja"
+
+#: admin/views/redirects/settings.php:211
+msgid "Sources match paths using exact paths, prefixes or regular expressions. Exact rules win, then the longest prefix, then the first matching regex in rule order. Optional query string conditions (exact or contains) refine a match after the path; for the same path, a rule with a matching condition wins over one without."
+msgstr "Izvori upoređuju putanje pomoću exact putanja, prefiksa ili regularnih izraza. Prvo pobjeđuju exact pravila, zatim najduži prefiks, zatim prvi odgovarajući regex u redoslijedu pravila. Neobavezni uslovi niza upita (exact ili contains) preciziraju podudaranje nakon putanje; za istu putanju pravilo s odgovarajućim uslovom pobjeđuje pravilo bez uslova."
+
+#: includes/AiSearch/Checks.php:208
+msgid "Split long paragraphs so each one covers a single idea."
+msgstr "Podelite duge pasuse tako da svaki pokriva jednu ideju."
+
+#: includes/AiSearch/Checks.php:265
+msgid "Split long sentences and keep one idea per sentence."
+msgstr "Podelite duge rečenice i zadržite jednu ideju po rečenici."
+
+#: admin/views/redirects/form.php:279
+msgid "Start date and time"
+msgstr "Datum i vrijeme početka"
+
+#: admin/views/ai/crawlers.php:66
+#: admin/views/ai/crawlers.php:81
+#: admin/views/ai/llms.php:37
+#: admin/views/ai/partials/check-table.php:40
+#: admin/views/ai/partials/check-table.php:68
+#: admin/views/partials/sidebar.php:128
+#: admin/views/redirects/form.php:301
+msgid "Status"
+msgstr "Status"
+
+#: admin/views/dashboard.php:310
+msgid "Status values are read from this installation. No external requests are made by this page."
+msgstr "Vrijednosti statusa se čitaju iz ove instalacije. Ova stranica ne upućuje eksterne zahteve."
+
+#: admin/views/setup.php:54
+msgid "Step %1$d of %2$d"
+msgstr "Korak %1$d od %2$d"
+
+#: includes/AiSearch/Checks.php:244
+msgid "Step-by-step explanation"
+msgstr "Objašnjenje korak po korak"
+
+#: admin/views/redirects/settings.php:69
+msgid "Stored rules: %1$d total, %2$d active."
+msgstr "Sačuvana pravila: %1$d ukupno, %2$d aktivnih."
+
+#: admin/views/redirects/settings.php:156
+msgid "Stores grouped normalized paths with hit counts and first/last seen timestamps only. No IP address, user agent, referrer or query string is saved. Logging runs on template_redirect priority 20, after WordPress core redirects; WordPress core 404 URL guessing is disabled while logging is active."
+msgstr "Čuva samo grupisane normalizovane putanje s brojem posjeta i vremenima prvog/zadnjeg viđenja. IP adresa, user-agent, referrer i niz upita se ne čuvaju. Bilježenje se izvršava na template_redirect s prioritetom 20, nakon osnovnih WordPress preusmjeravanja; WordPressovo nagađanje 404 URL-ova je onemogućeno dok je bilježenje aktivno."
+
+#: includes/AiSearch/Checks.php:84
+msgid "Structured data"
+msgstr "Strukturirani podaci"
+
+#: includes/AiSearch/Checks.php:259
+msgid "Structured data URLs"
+msgstr "URL-ovi strukturiranih podataka"
+
+#: includes/AiSearch/Checks.php:260
+msgid "Structured data does not match the visible page data."
+msgstr "Strukturirani podaci se ne poklapaju sa vidljivim podacima stranice."
+
+#: admin/views/ai/schema.php:30
+#: includes/Admin/Dashboard.php:182
+#: includes/Admin/SettingsPages.php:433
+msgid "Structured data nodes"
+msgstr "Čvorovi strukturiranih podataka"
+
+#: admin/views/ai/recommendations.php:84
+msgid "Suggested solution"
+msgstr "Predloženo rješenje"
+
+#: admin/views/help.php:74
+msgid "Supported key aliases: title / seo_title / meta_title, description / meta_description, primary_keyword / focus_keyword / keyword, canonical / canonical_url. Only http and https canonical URLs are accepted."
+msgstr "Podržani alijasi ključeva: title / seo_title / meta_title, description / meta_description, primary_keyword / focus_keyword / keyword, canonical / canonical_url. Prihvataju se samo kanonski URL-ovi sa http i https."
+
+#: admin/views/setup.php:118
+#: includes/Admin/SettingsPages.php:542
+msgid "Switching the mode never deletes stored metadata."
+msgstr "Promjena režima nikada ne briše sačuvane metapodatke."
+
+#: admin/views/help.php:90
+msgid "Tags appear twice on the page?"
+msgstr "Oznake se pojavljuju dvaput na stranici?"
+
+#: includes/Admin/SettingsPages.php:258
+msgid "Taxonomy terms with SEO fields"
+msgstr "Termini taksonomije sa SEO poljima"
+
+#: admin/views/ai/partials/check-table.php:63
+msgid "Technical"
+msgstr "Tehnički"
+
+#: admin/views/ai/dashboard.php:27
+msgid "Technical and content signals that make a page easier for search and answer engines to access, understand and quote. The score is an internal diagnostic, not a ranking or citation promise."
+msgstr "Tehnički i sadržajni signali koji stranicu čine lakšom za pristup, razumevanje i citiranje od strane pretraživača i answer engine-ova. Rezultat je interna dijagnostika, ne obećanje rangiranja ili citiranja."
+
+#: admin/views/ai/dashboard.php:203
+msgid "Technical: measured from robots.txt, HTTP responses, headers, meta tags and JSON-LD."
+msgstr "Tehnički: mjeri se iz robots.txt datoteke, HTTP odgovora, zaglavlja, meta oznaka i JSON-LD-a."
+
+#: includes/Admin/SettingsPages.php:282
+msgid "Term fields: SEO title, meta description, canonical URL, robots directives and social image, edited on each term screen."
+msgstr "Polja termina: SEO naslov, meta opis, kanonski URL, robots direktive i slika za društvene mreže; uređuju se na ekranu svakog termina."
+
+#: admin/views/redirects/settings.php:135
+msgid "The 404 log table does not exist yet. Enable the module and save settings to create it."
+msgstr "Tabela 404 dnevnika još ne postoji. Omogućite modul i sačuvajte postavke da biste je napravili."
+
+#: admin/views/redirects/log.php:56
+msgid "The 404 log table is not available yet. Reload this screen or enable the module in Settings to create it."
+msgstr "Tabela 404 dnevnika još nije dostupna. Osvježite ovaj ekran ili omogućite modul u postavkama da biste je napravili."
+
+#: admin/views/about.php:38
+msgid "The AI Search Optimization module extends this with deterministic, local checks for AI search and answer engines: crawler access for eight agents, content structure and quality signals, answer and entity analysis, source transparency, a schema validator, an optional virtual llms.txt and manual AI citation tracking. Its score is an internal diagnostic, not a ranking or citation promise."
+msgstr "Modul Optimizacija za AI pretragu proširuje ovo determinističkim lokalnim provjerama za AI pretragu i sisteme za odgovore: pristup crawlera za osam agenata, signale strukture i kvaliteta sadržaja, analizu odgovora i entiteta, transparentnost izvora, validator šeme, opcionalni virtuelni llms.txt i ručno praćenje AI citata. Njegova ocjena je interna dijagnostika, a ne obećanje rangiranja ili citiranja."
+
+#: admin/views/help.php:80
+msgid "The AI Search screens are extra diagnostics: crawler access, content structure, answers, entities, sources, a schema validator, an optional virtual llms.txt and manual AI citation tracking. No AI API is called and nothing is generated automatically."
+msgstr "Ekrani AI pretraga su dodatne dijagnostike: pristup crawlera, struktura sadržaja, odgovori, entiteti, izvori, validator šeme, opcionalni virtuelni llms.txt i ručno praćenje AI citata. Nijedan AI API se ne poziva i ništa se ne generiše automatski."
+
+#: includes/Redirects/Importer.php:298
+msgid "The CSV file could not be read."
+msgstr "CSV datoteku nije bilo moguće pročitati."
+
+#: includes/Redirects/Importer.php:328
+msgid "The CSV header must contain at least source_path, target_url and status_code columns."
+msgstr "CSV zaglavlje mora sadržavati barem kolone source_path, target_url i status_code."
+
+#: includes/Redirects/Importer.php:322
+msgid "The CSV header row is empty or contains duplicate column names."
+msgstr "Red zaglavlja CSV je prazan ili sadrži duplikate naziva kolona."
+
+#: includes/Redirects/Importer.php:382
+msgid "The JSON file does not contain any redirect rules."
+msgstr "JSON datoteka ne sadrži nijedno pravilo preusmjeravanja."
+
+#: admin/views/help.php:91
+msgid "The JSON import says no supported fields were found?"
+msgstr "Uvoz JSON kaže da nisu pronađena podržana polja?"
+
+#: admin/views/ai/crawlers.php:146
+msgid "The OpenAI agents are not interchangeable: OAI-SearchBot is about search discovery, GPTBot is a model-training control, and ChatGPT-User is a user-initiated fetch."
+msgstr "OpenAI agenti nisu zamenljivi: OAI-SearchBot služi za otkrivanje u pretrazi, GPTBot je kontrola obuke modela, a ChatGPT-User je preuzimanje koje pokreće korisnik."
+
+#: includes/Editor/ContentAnalysis.php:327
+msgid "The SEO title has %d characters and may be truncated in search results. Keep the key message early; this is a display hint, not a ranking rule."
+msgstr "SEO naslov ima %d znakova i može biti skraćen u rezultatima pretrage. Stavite ključnu poruku na početak; ovo je savjet za prikaz, a ne pravilo rangiranja."
+
+#: includes/Admin/Dashboard.php:307
+msgid "The WordPress core sitemap is disabled on this site."
+msgstr "WordPress osnovni sitemap je onemogućen na ovom sajtu."
+
+#: includes/AiSearch/Checks.php:141
+msgid "The XML sitemap could not be fetched."
+msgstr "XML sitemap nije mogao biti preuzet."
+
+#: admin/views/about.php:48
+msgid "The administration is translation-ready and ships twelve bundled translations: Serbian (Cyrillic), Croatian, Bosnian, Bulgarian, Slovenian, German, Spanish, French, Russian, Swedish, Norwegian Bokmål and Welsh."
+msgstr "Administracija je spremna za prijevod i sadrži dvanaest ugrađenih prijevoda: srpski (ćirilica), hrvatski, bosanski, bugarski, slovenački, njemački, španski, francuski, ruski, švedski, norveški (bokmål) i velški."
+
+#: includes/AiSearch/Checks.php:255
+msgid "The analysed document has no Article or BlogPosting node."
+msgstr "Analizirani dokument nema čvor Article ni BlogPosting."
+
+#: includes/AiSearch/Checks.php:290
+msgid "The analysed document has no publication date."
+msgstr "Analizirani dokument nema datum objave."
+
+#: includes/Editor/MetaBox.php:202
+msgid "The analysis could not be loaded."
+msgstr "Analiza nije mogla biti učitana."
+
+#: includes/Editor/ContentAnalysis.php:448
+msgid "The content contains an H1 heading."
+msgstr "Sadržaj sadrži H1 naslov."
+
+#: includes/AiSearch/Checks.php:183
+msgid "The content does not have exactly one H1 heading."
+msgstr "Sadržaj nema tačno jedan H1 naslov."
+
+#: includes/AiSearch/Checks.php:286
+msgid "The content does not point to primary documentation or research."
+msgstr "Sadržaj ne upućuje na primarnu dokumentaciju ili istraživanja."
+
+#: includes/Editor/ContentAnalysis.php:609
+msgid "The content has %d words. This is informational, not a ranking factor."
+msgstr "Sadržaj ima %d riječi. To je informativno i nije faktor rangiranja."
+
+#: includes/AiSearch/Checks.php:266
+msgid "The content has few concrete facts such as numbers, dates or units."
+msgstr "Sadržaj ima malo konkretnih činjenica kao što su brojevi, datumi ili jedinice."
+
+#: includes/Editor/ContentAnalysis.php:449
+msgid "The content has no H1 heading. The theme may render the post title as H1, so check the page."
+msgstr "Sadržaj nema H1 naslov. Tema može prikazivati naslov objave kao H1, pa provjerite stranicu."
+
+#: includes/AiSearch/Checks.php:199
+msgid "The content has no clear introductory paragraph before the first subheading."
+msgstr "Sadržaj nema jasan uvodni pasus prije prvog podnaslova."
+
+#: includes/AiSearch/Checks.php:281
+msgid "The content has no external links."
+msgstr "Sadržaj nema vanjskih linkova."
+
+#: includes/Editor/ContentAnalysis.php:460
+msgid "The content has no images. Add relevant images when they help the reader."
+msgstr "Sadržaj nema slika. Dodajte relevantne slike kada pomažu čitaocu."
+
+#: includes/AiSearch/Checks.php:282
+msgid "The content has no internal links."
+msgstr "Sadržaj nema internih linkova."
+
+#: includes/AiSearch/Checks.php:223
+msgid "The content has no question-shaped headings."
+msgstr "Sadržaj nema naslova u obliku pitanja."
+
+#: includes/AiSearch/Checks.php:263
+msgid "The content is too short to cover the topic."
+msgstr "Sadržaj je prekratak da pokrije temu."
+
+#: includes/AiSearch/Content/SourceChecker.php:135
+msgid "The content points to primary documentation, research or a sources section."
+msgstr "Sadržaj upućuje na primarnu dokumentaciju, istraživanja ili odeljak sa izvorima."
+
+#: includes/Admin/Dashboard.php:165
+msgid "The core sitemap is disabled or empty."
+msgstr "Osnovni sitemap je onemogućen ili prazan."
+
+#: admin/views/ai/crawlers.php:46
+msgid "The crawler check has not run yet. It fetches robots.txt, the homepage and the sitemap once, then caches the result for one hour."
+msgstr "Provjera crawlera još nije pokrenuta. Ona jednom preuzima robots.txt, početnu stranicu i sitemap, a zatim kešira rezultat jedan sat."
+
+#: includes/Redirects/UrlValidator.php:263
+msgid "The destination URL cannot contain a username or password."
+msgstr "URL odredišta ne može sadržavati korisničko ime ili lozinku."
+
+#: includes/Redirects/UrlValidator.php:269
+#: includes/Redirects/UrlValidator.php:315
+msgid "The destination URL has an invalid host name."
+msgstr "URL odredišta ima nevaljano ime hosta."
+
+#: includes/Redirects/UrlValidator.php:443
+msgid "The destination URL has an invalid port number."
+msgstr "URL odredišta ima nevaljan broj porta."
+
+#: includes/Redirects/UrlValidator.php:180
+#: includes/Redirects/UrlValidator.php:287
+#: includes/Redirects/UrlValidator.php:332
+msgid "The destination URL is too long. The maximum is %d characters."
+msgstr "URL odredišta je predugačak. Maksimum je %d znakova."
+
+#: includes/Redirects/UrlValidator.php:259
+msgid "The destination URL must use http or https."
+msgstr "URL odredišta mora koristiti http ili https."
+
+#: includes/Redirects/UrlValidator.php:148
+#: includes/Redirects/UrlValidator.php:357
+msgid "The destination contains characters that are not allowed in a URL. Encode spaces as %20."
+msgstr "Odredište sadrži znakove koji nisu dozvoljeni u URL-u. Kodirajte razmake kao %20."
+
+#: includes/Redirects/RuleDiagnostics.php:85
+msgid "The destination is redirected again by additional rules (%d hops after this rule). Point this rule directly to the final URL to avoid a redirect chain."
+msgstr "Odredište se ponovo preusmjerava drugim pravilima (%d skokova nakon ovog pravila). Usmjerite ovo pravilo direktno na konačni URL da biste izbjegli lanac preusmjeravanja."
+
+#: includes/Redirects/RuleDiagnostics.php:56
+msgid "The destination is the home page. Sending many URLs to the home page can be treated as a soft 404 error by search engines."
+msgstr "Odredište je početna stranica. Slanje velikog broja URL-ova na početnu stranicu pretraživači mogu tretirati kao soft 404 grešku."
+
+#: includes/Redirects/RuleDiagnostics.php:57
+msgid "The destination is the home page. Use it only when the old URL was consolidated into the home page."
+msgstr "Odredište je početna stranica. Koristite ga samo kada je stari URL objedinjen na početnoj stranici."
+
+#: includes/Redirects/UrlValidator.php:361
+msgid "The destination path cannot contain \".\" or \"..\" segments."
+msgstr "Putanja odredišta ne može sadržavati segmente \".\" ili \"..\"."
+
+#: includes/AiSearch/Checks.php:291
+msgid "The document does not report when it was last updated."
+msgstr "Dokument ne navodi kada je posljednji put ažuriran."
+
+#: includes/AiSearch/Checks.php:267
+msgid "The document has no author information."
+msgstr "Dokument nema podataka o autoru."
+
+#: includes/AiSearch/Checks.php:292
+msgid "The document has not been updated for a long time."
+msgstr "Dokument nije ažuriran duže vrijeme."
+
+#: includes/Redirects/RuleValidator.php:160
+msgid "The end date must be after the start date."
+msgstr "Datum završetka mora biti nakon datuma početka."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:69
+msgid "The entity \"%s\" appears in the title."
+msgstr "Entitet \"%s\" se pojavljuje u naslovu."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:71
+msgid "The entity \"%s\" does not appear in the title."
+msgstr "Entitet \"%s\" se ne pojavljuje u naslovu."
+
+#: includes/AiSearch/Checks.php:278
+msgid "The entity has no declared relationship to the content."
+msgstr "Entitet nema deklarisan odnos sa sadržajem."
+
+#: includes/AiSearch/Checks.php:274
+msgid "The entity name does not appear in the title."
+msgstr "Naziv entiteta se ne pojavljuje u naslovu."
+
+#: includes/AiSearch/Checks.php:275
+msgid "The entity name is not used consistently in the content."
+msgstr "Naziv entiteta se ne koristi dosledno u sadržaju."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1092
+msgid "The export could not be generated."
+msgstr "Izvoz nije bilo moguće napraviti."
+
+#: includes/Redirects/Cli.php:490
+#: includes/Redirects/Cli.php:627
+msgid "The export file could not be written."
+msgstr "Datoteka izvoza nije mogla biti upisana."
+
+#: admin/views/help.php:62
+msgid "The file can also contain related_keywords, as in the example below. SeoMila accepts the structure, but the plugin has no related-keyword field, so related_keywords is not imported."
+msgstr "Datoteka može sadržati i related_keywords, kao u primeru ispod. SeoMila prihvata strukturu, ali dodatak nema polje za povezane ključne riječi, pa se related_keywords ne uvozi."
+
+#: includes/Editor/MetaBox.php:207
+msgid "The file is not valid JSON or is not a supported SEO file."
+msgstr "Datoteka nije valjan JSON ili nije podržana SEO datoteka."
+
+#: includes/Redirects/Importer.php:372
+msgid "The file is not valid JSON."
+msgstr "Datoteka nije valjan JSON."
+
+#: includes/Editor/MetaBox.php:206
+msgid "The file is too large (maximum 512 KB)."
+msgstr "Datoteka je prevelika (najviše 512 KB)."
+
+#: includes/Editor/ContentAnalysis.php:728
+msgid "The first heading is deeper than H2, so the outline starts below the top level."
+msgstr "Prvi naslov je dublji od H2, pa struktura počinje ispod najvišeg nivoa."
+
+#: includes/Editor/ContentAnalysis.php:430
+msgid "The focus keyword appears %1$d times (%2$s%% of the content)."
+msgstr "Fokus ključna riječ se pojavljuje %1$d puta (%2$s%% sadržaja)."
+
+#: includes/Editor/ContentAnalysis.php:418
+msgid "The focus keyword appears %1$d times (%2$s%% of the content). Avoid repeating it unnaturally."
+msgstr "Fokus ključna riječ se pojavljuje %1$d puta (%2$s%% sadržaja). Izbjegavajte neprirodno ponavljanje."
+
+#: includes/Editor/ContentAnalysis.php:533
+msgid "The focus keyword appears in image ALT text %d times. Use natural descriptions instead of repeating it."
+msgstr "Fokus ključna riječ se pojavljuje u ALT tekstu slika %d puta. Koristite prirodne opise umjesto ponavljanja."
+
+#: includes/Editor/ContentAnalysis.php:410
+msgid "The focus keyword does not appear in the content."
+msgstr "Fokus ključna riječ se ne pojavljuje u sadržaju."
+
+#: includes/Editor/ContentAnalysis.php:634
+msgid "The focus keyword was found."
+msgstr "Fokus ključna riječ je pronađena."
+
+#: includes/Editor/ContentAnalysis.php:635
+msgid "The focus keyword was not found here. Google understands synonyms and variations, so treat this as a suggestion rather than a strict rule."
+msgstr "Fokus ključna riječ ovdje nije pronađena. Google razumije sinonime i varijacije, pa ovo tretirajte kao prijedlog, a ne strogo pravilo."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:969
+msgid "The form could not be saved. Check the values and try again."
+msgstr "Obrazac nije bilo moguće sačuvati. Provjerite vrijednosti i pokušajte ponovo."
+
+#: includes/Editor/ContentAnalysis.php:353
+msgid "The generated meta description has %d characters. Search engines may truncate it, especially on mobile; add a custom meta description with the key message first."
+msgstr "Generisani meta opis ima %d znakova. Pretraživači ga mogu skratiti, posebno na mobilnim uređajima; dodajte prilagođeni meta opis s ključnom porukom na početku."
+
+#: includes/AiSearch/Checks.php:253
+msgid "The graph has no Organization or Person node."
+msgstr "Graf nema čvor Organization ni Person."
+
+#: includes/AiSearch/Checks.php:254
+msgid "The graph has no WebSite node."
+msgstr "Graf nema čvor WebSite."
+
+#: admin/views/ai/schema.php:26
+msgid "The graph has no nodes."
+msgstr "Graf nema čvorova."
+
+#: includes/Redirects/UrlValidator.php:118
+msgid "The home page cannot be used as a redirect source."
+msgstr "Početna stranica ne može biti izvor preusmjeravanja."
+
+#: includes/AiSearch/Checks.php:149
+msgid "The homepage did not return a successful HTTP status."
+msgstr "Početna stranica nije vratila uspješan HTTP status."
+
+#: includes/AiSearch/Checks.php:165
+msgid "The homepage has no self-referencing canonical URL."
+msgstr "Početna stranica nema kanonski URL koji pokazuje na samu sebe."
+
+#: includes/AiSearch/Checks.php:157
+msgid "The homepage meta robots tag contains noindex."
+msgstr "Meta robots oznaka početne stranice sadrži noindex."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:48
+msgid "The identity falls back to the site name \"%s\"; set an organization or person identity."
+msgstr "Identitet se svodi na naziv sajta \"%s\"; postavite identitet organizacije ili osobe."
+
+#: includes/Admin/Dashboard.php:136
+msgid "The identity node is disabled in the Schema settings."
+msgstr "Čvor identiteta je onemogućen u postavkama šeme."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:116
+msgid "The identity node is disabled in the settings."
+msgstr "Čvor identiteta je onemogućen u postavkama."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:131
+msgid "The identity node matches the configured entity name."
+msgstr "Čvor identiteta se poklapa sa konfigurisanim nazivom entiteta."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:132
+msgid "The identity node name differs from the configured entity name."
+msgstr "Naziv u čvoru identiteta razlikuje se od konfigurisanog naziva entiteta."
+
+#: admin/views/setup.php:227
+#: includes/Admin/SettingsPages.php:350
+msgid "The identity node of the structured data graph."
+msgstr "Čvor identiteta grafa strukturiranih podataka."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1093
+msgid "The import could not be completed. See the message above the form for details."
+msgstr "Uvoz nije bilo moguće završiti. Pogledajte poruku iznad obrasca za detalje."
+
+#: includes/Redirects/Importer.php:349
+#: includes/Redirects/Importer.php:386
+msgid "The import file contains too many rows. The maximum is 1000."
+msgstr "Datoteka za uvoz sadrži previše redova. Maksimum je 1000."
+
+#: includes/Redirects/Cli.php:411
+#: includes/Redirects/Cli.php:418
+msgid "The import file could not be read."
+msgstr "Datoteka uvoza nije mogla biti pročitana."
+
+#: includes/Redirects/Importer.php:356
+msgid "The import file does not contain any redirect rows."
+msgstr "Datoteka za uvoz ne sadrži redove preusmjeravanja."
+
+#: includes/Redirects/Importer.php:42
+msgid "The import file is empty."
+msgstr "Datoteka za uvoz je prazna."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:598
+#: includes/Redirects/Importer.php:36
+msgid "The import file is too large. The maximum size is 1 MB."
+msgstr "Datoteka za uvoz je prevelika. Maksimalna veličina je 1 MB."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:739
+msgid "The import preview has expired. Upload the file again."
+msgstr "Pregled uvoza je istekao. Ponovo otpremite datoteku."
+
+#: includes/AiSearch/Content/SourceChecker.php:141
+msgid "The link check has not run."
+msgstr "Provjera linkova nije pokrenuta."
+
+#: includes/AiSearch/Checks.php:270
+msgid "The main topic or focus keyword is missing from the title."
+msgstr "Glavna tema ili fokus ključna riječ nedostaje u naslovu."
+
+#: includes/Editor/ContentAnalysis.php:386
+msgid "The meta description has %d characters."
+msgstr "Meta opis ima %d znakova."
+
+#: includes/Editor/ContentAnalysis.php:364
+msgid "The meta description has %d characters. Search engines may truncate it, especially on mobile; put the key message first."
+msgstr "Meta opis ima %d znakova. Pretraživači ga mogu skratiti, posebno na mobilnim uređajima; stavite ključnu poruku na početak."
+
+#: includes/Editor/ContentAnalysis.php:376
+msgid "The meta description is generated from the excerpt or content (%d characters). Add a custom meta description to control the wording."
+msgstr "Meta opis je generisan iz izvatka ili sadržaja (%d znakova). Dodajte prilagođeni meta opis da kontrolišete formulaciju."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:261
+msgid "The modified date is missing."
+msgstr "Nedostaje datum izmjene."
+
+#: admin/views/redirects/settings.php:77
+msgid "The module is enabled, but there are no active rules yet."
+msgstr "Modul je omogućen, ali još nema aktivnih pravila."
+
+#: includes/AiSearch/Checks.php:264
+msgid "The opening does not name the main topic."
+msgstr "Uvod ne navodi glavnu temu."
+
+#: includes/Editor/ContentAnalysis.php:164
+msgid "The post could not be found."
+msgstr "Objava nije mogla biti pronađena."
+
+#: admin/views/help.php:55
+msgid "The preview and character counters help you write a clear title and description, and the content analysis runs locally while you edit. Save the post to apply the changes."
+msgstr "Pregled i brojači znakova pomažu vam da napišete jasan naslov i opis, a analiza sadržaja se izvršava lokalno dok uređujete. Sačuvajte objavu da primenite izmjene."
+
+#: admin/views/ai/llms.php:126
+msgid "The preview is generated from the current public content. Password-protected, private, draft and noindex entries are excluded."
+msgstr "Pregled se generiše iz trenutnog javnog sadržaja. Unosi zaštićeni lozinkom, privatni, nacrti i unosi sa noindex su isključeni."
+
+#: admin/views/meta-box.php:301
+msgid "The preview is illustrative and does not guarantee the exact appearance of search results."
+msgstr "Pregled je ilustrativan i ne garantuje tačan izgled rezultata pretrage."
+
+#: includes/AiSearch/Checks.php:273
+msgid "The primary entity of the site is not clearly identified."
+msgstr "Primarni entitet sajta nije jasno identifikovan."
+
+#: includes/Redirects/QueryCondition.php:46
+msgid "The query condition cannot contain a fragment (#)."
+msgstr "Uslov upita ne može sadržavati fragment (#)."
+
+#: includes/Redirects/QueryCondition.php:58
+#: includes/Redirects/QueryCondition.php:78
+msgid "The query condition is too long. The maximum is %d characters."
+msgstr "Uslov upita je predug. Maksimum je %d znakova."
+
+#: admin/views/ai/dashboard.php:23
+#: admin/views/ai/recommendations.php:14
+msgid "The recommendation could not be updated."
+msgstr "Preporuka nije mogla biti ažurirana."
+
+#: admin/views/help.php:61
+msgid "The recommended structure uses three main keys: title, description and primary_keyword. You can also include the optional keys canonical and robots_index (default, index, noindex) and robots_follow (default, follow, nofollow). The values may be placed directly at the top level or inside a nested “seo” object."
+msgstr "Preporučena struktura koristi tri glavna ključa: title, description i primary_keyword. Možete dodati i opcionalne ključeve canonical, robots_index (default, index, noindex) i robots_follow (default, follow, nofollow). Vrijednosti mogu biti na najvišem nivou ili unutar ugnježđenog objekta „seo“."
+
+#: admin/views/ai/visibility.php:18
+msgid "The record could not be saved."
+msgstr "Zapis nije mogao biti sačuvan."
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:112
+msgid "The record is incomplete or invalid."
+msgstr "Zapis je nepotpun ili nevažeći."
+
+#: admin/views/redirects/log.php:63
+msgid "The redirect module is disabled, so 404 requests are not being logged. Existing entries stay available below."
+msgstr "Modul preusmjeravanja je onemogućen, tako da se 404 zahtjevi ne bilježe. Postojeći zapisi ostaju dostupni ispod."
+
+#: admin/views/redirects/list.php:88
+msgid "The redirect module is disabled. Rules are stored and editable, but they are not applied on the frontend until you enable the module."
+msgstr "Modul preusmjeravanja je onemogućen. Pravila se čuvaju i mogu se uređivati, ali se ne primjenjuju na frontendu dok ne omogućite modul."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1087
+#: includes/Redirects/Cli.php:263
+#: includes/Redirects/RedirectRepository.php:415
+msgid "The redirect rule could not be found."
+msgstr "Pravilo preusmjeravanja nije pronađeno."
+
+#: includes/Redirects/RedirectRepository.php:398
+#: includes/Redirects/RedirectRepository.php:431
+msgid "The redirect rule could not be saved because of a database error."
+msgstr "Pravilo preusmjeravanja nije bilo moguće sačuvati zbog greške baze podataka."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1088
+msgid "The redirect rule could not be saved. Check the fields below."
+msgstr "Pravilo preusmjeravanja nije bilo moguće sačuvati. Provjerite polja ispod."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1091
+msgid "The redirect table could not be created or updated. Check database permissions and try again."
+msgstr "Tabelu preusmjeravanja nije bilo moguće napraviti ni ažurirati. Provjerite dozvole baze podataka i pokušajte ponovo."
+
+#: admin/views/redirects/settings.php:50
+msgid "The redirect table does not exist yet. Enable the module and save settings to create it."
+msgstr "Tabela preusmjeravanja još ne postoji. Omogućite modul i sačuvajte postavke da biste je napravili."
+
+#: admin/views/redirects/list.php:81
+msgid "The redirect table is not available yet. Reload this screen or enable the module in Settings to create it."
+msgstr "Tabela preusmjeravanja još nije dostupna. Osvježite ovaj ekran ili omogućite modul u postavkama da biste je napravili."
+
+#: includes/Redirects/RuleValidator.php:231
+msgid "The regular expression cannot contain #. Use \\x23 for a literal hash."
+msgstr "Regularni izraz ne može sadržavati #. Koristite \\x23 za doslovni znak ljestvi."
+
+#: includes/Redirects/RuleValidator.php:224
+msgid "The regular expression is too long. The maximum is %d characters."
+msgstr "Regularni izraz je predug. Maksimum je %d znakova."
+
+#: admin/views/ai/llms.php:21
+#: includes/Admin/Setup.php:232
+msgid "The request could not be completed."
+msgstr "Zahtev nije mogao biti završen."
+
+#: includes/AiSearch/Checks.php:173
+msgid "The response header contains a restrictive X-Robots-Tag."
+msgstr "Zaglavlje odgovora sadrži restriktivnu X-Robots-Tag oznaku."
+
+#: includes/AiSearch/Checks.php:119
+msgid "The robots.txt file could not be read, so access rules could not be evaluated."
+msgstr "Datoteku robots.txt nije bilo moguće pročitati, pa pravila pristupa nisu mogla biti procijenjena."
+
+#: includes/AiSearch/Checks.php:131
+msgid "The robots.txt rules block %s from the site."
+msgstr "Pravila robots.txt datoteke blokiraju %s sa sajta."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:1089
+msgid "The rule was not activated because it would create a redirect loop."
+msgstr "Pravilo nije aktivirano jer bi stvorilo petlju preusmjeravanja."
+
+#: includes/Redirects/Importer.php:147
+msgid "The rule would create a redirect loop and was not imported."
+msgstr "Pravilo bi stvorilo petlju preusmjeravanja i nije uvezeno."
+
+#: includes/Redirects/Cli.php:194
+#: includes/Redirects/Cli.php:320
+msgid "The rule would create a redirect loop."
+msgstr "Pravilo bi napravilo petlju preusmjeravanja."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:352
+msgid "The rule would create a redirect loop. Choose a destination outside the source path."
+msgstr "Pravilo bi stvorilo petlju preusmjeravanja. Odaberite odredište izvan putanje izvora."
+
+#: admin/views/ai/content.php:14
+msgid "The selected document is not available for analysis."
+msgstr "Izabrani dokument nije dostupan za analizu."
+
+#: includes/Admin/Dashboard.php:303
+msgid "The site identity is Organization, but no organization name is set. The Organization node will be omitted from the structured data."
+msgstr "Identitet sajta je Organizacija, ali naziv organizacije nije postavljen. Čvor Organization biće izostavljen iz strukturiranih podataka."
+
+#: includes/Redirects/UrlValidator.php:75
+msgid "The source URL must use http or https."
+msgstr "URL izvora mora koristiti http ili https."
+
+#: includes/Redirects/UrlValidator.php:55
+#: includes/Redirects/UrlValidator.php:108
+msgid "The source contains characters that are not allowed in a URL path. Encode spaces as %20."
+msgstr "Izvor sadrži znakove koji nisu dozvoljeni u putanji URL-a. Kodirajte razmake kao %20."
+
+#: includes/Redirects/UrlValidator.php:59
+#: includes/Redirects/UrlValidator.php:102
+msgid "The source must be a path without a query string or fragment. Redirect rules match paths only in this version."
+msgstr "Izvor mora biti putanja bez niza upita ili fragmenta. Pravila preusmjeravanja u ovoj verziji poklapaju samo putanje."
+
+#: includes/Redirects/UrlValidator.php:89
+msgid "The source must be on this site. Enter only the path, or a full URL on this site."
+msgstr "Izvor mora biti na ovom sajtu. Unesite samo putanju ili puni URL ovog sajta."
+
+#: includes/Redirects/UrlValidator.php:112
+msgid "The source path cannot contain \".\" or \"..\" segments."
+msgstr "Putanja izvora ne može sadržavati segmente \".\" ili \"..\"."
+
+#: includes/Redirects/UrlValidator.php:126
+msgid "The source path is too long. The maximum is %d characters."
+msgstr "Putanja izvora je predugačka. Maksimum je %d znakova."
+
+#: includes/Redirects/RuleDiagnostics.php:66
+msgid "The source path matches published content (post ID %d). This redirect will take precedence over that URL; update internal links and the sitemap if needed."
+msgstr "Putanja izvora odgovara objavljenom sadržaju (ID objave %d). Ovo preusmjeravanje će imati prednost nad tim URL-om; ažurirajte interne linkove i mapu sajta ako je potrebno."
+
+#: includes/AiSearch/Checks.php:277
+msgid "The structured data does not describe the configured entity."
+msgstr "Strukturirani podaci ne opisuju konfigurisani entitet."
+
+#: includes/AiSearch/Checks.php:252
+msgid "The structured data graph is missing or is not valid JSON."
+msgstr "Graf strukturiranih podataka nedostaje ili nije važeći JSON."
+
+#: includes/AiSearch/Content/EntityAnalyzer.php:154
+msgid "The structured data links the identity to the content."
+msgstr "Strukturirani podaci povezuju identitet sa sadržajem."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:236
+msgid "The structured data matches the visible page data."
+msgstr "Strukturirani podaci se poklapaju sa vidljivim podacima stranice."
+
+#: includes/Admin/Dashboard.php:125
+msgid "The template hides the post title."
+msgstr "Šablon skriva naslov objave."
+
+#: includes/Admin/Dashboard.php:299
+msgid "The title template has no {title} placeholder, so the post title will not appear in generated titles."
+msgstr "Šablon naslova nema placeholder {title}, pa se naslov objave neće pojaviti u generisanim naslovima."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:211
+msgid "The topic \"%s\" appears early."
+msgstr "Tema \"%s\" se pojavljuje rano."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:296
+msgid "The topic \"%s\" appears in the title."
+msgstr "Tema \"%s\" se pojavljuje u naslovu."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:214
+msgid "The topic \"%s\" does not appear in the opening."
+msgstr "Tema \"%s\" se ne pojavljuje u uvodu."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:299
+msgid "The topic \"%s\" is missing from the title."
+msgstr "Tema \"%s\" nedostaje u naslovu."
+
+#: includes/Redirects/Admin/RedirectsAdmin.php:591
+#: includes/Redirects/Admin/RedirectsAdmin.php:606
+msgid "The uploaded file could not be read."
+msgstr "Otpremljenu datoteku nije bilo moguće pročitati."
+
+#: admin/views/dashboard.php:78
+msgid "Theme also prints metadata"
+msgstr "Tema također ispisuje metapodatke"
+
+#: admin/views/setup.php:143
+#: includes/Admin/SettingsPages.php:565
+msgid "Theme metadata output"
+msgstr "Ispis metapodataka teme"
+
+#: admin/views/redirects/import-export.php:287
+msgid "There are no valid new or updated rules to apply. Fix the reported errors and upload the file again."
+msgstr "Nema valjanih novih ili ažuriranih pravila za primjenu. Ispravite prijavljene greške i ponovo otpremite datoteku."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:76
+#: includes/AiSearch/Content/ContentAnalyzer.php:116
+#: includes/Editor/ContentAnalysis.php:440
+#: includes/Editor/ContentAnalysis.php:441
+msgid "There is no content to analyse."
+msgstr "Nema sadržaja za analizu."
+
+#: includes/AiSearch/Checks.php:276
+msgid "There is no description for the site entity."
+msgstr "Nema opisa za entitet sajta."
+
+#: includes/Redirects/UrlValidator.php:297
+msgid "This destination is on another domain. Tick \"External destination\" to confirm it."
+msgstr "Ovo odredište je na drugoj domeni. Označite „Eksterno odredište“ da biste to potvrdili."
+
+#: includes/Redirects/Handler.php:299
+msgid "This page is no longer available."
+msgstr "Ova stranica više nije dostupna."
+
+#: includes/Redirects/Handler.php:296
+msgid "This page is unavailable for legal reasons."
+msgstr "Ova stranica nije dostupna iz pravnih razloga."
+
+#: includes/Redirects/UrlValidator.php:122
+msgid "This path belongs to WordPress system routes and cannot be redirected."
+msgstr "Ova putanja pripada WordPress sistemskim rutama i ne može se preusmjeriti."
+
+#: includes/Redirects/CompetitorImporter.php:92
+msgid "This redirect source is not supported."
+msgstr "Ovaj izvor preusmjeravanja nije podržan."
+
+#: includes/Admin/SettingsPages.php:224
+msgid "Title separator"
+msgstr "Razdvojnik naslova"
+
+#: includes/Admin/SettingsPages.php:201
+msgid "Title template"
+msgstr "Šablon naslova"
+
+#: includes/Admin/Dashboard.php:121
+msgid "Title template contains {title}"
+msgstr "Šablon naslova sadrži {title}"
+
+#: includes/Admin/SettingsPages.php:180
+msgid "Titles and descriptions"
+msgstr "Naslovi i opisi"
+
+#: admin/views/content-seo.php:18
+msgid "Titles, descriptions, content types, taxonomy terms and the sitemap. Edit SEO fields on each post, page, product or term screen."
+msgstr "Naslovi, opisi, tipovi sadržaja, termini taksonomija i sitemap. Uređujte SEO polja na ekranu svake objave, stranice, proizvoda ili termina."
+
+#: includes/Editor/ContentAnalysis.php:511
+msgid "Too short or too long ALT text: %d. Use a brief description under 200 characters."
+msgstr "ALT tekst je prekratak ili predugačak: %d. Koristite kratak opis do 200 znakova."
+
+#: includes/AiSearch/Checks.php:270
+msgid "Topic in title"
+msgstr "Tema u naslovu"
+
+#: admin/views/redirects/import-export.php:225
+msgid "Total rows: %d"
+msgstr "Ukupno redova: %d"
+
+#: admin/views/redirects/list.php:367
+msgid "Total rules: %d"
+msgstr "Ukupno pravila: %d"
+
+#: includes/AiSearch/Checks.php:256
+msgid "Two structured data nodes share the same @id."
+msgstr "Dva čvora strukturiranih podataka dele isti @id."
+
+#: admin/views/ai/partials/check-table.php:39
+#: admin/views/ai/partials/check-table.php:59
+#: admin/views/ai/schema.php:33
+msgid "Type"
+msgstr "Tip"
+
+#: admin/views/ai/visibility.php:94
+#: admin/views/ai/visibility.php:106
+msgid "URL"
+msgstr "URL"
+
+#: admin/views/ai/visibility.php:63
+msgid "URL observed"
+msgstr "Posmatrani URL"
+
+#: admin/views/ai/dashboard.php:205
+msgid "Unavailable checks are excluded; the category becomes \"Not checked\" instead of passing."
+msgstr "Nedostupne provjere se isključuju; kategorija postaje \"Nije provjereno\" umesto da bude prošla."
+
+#: includes/AiSearch/Checks.php:256
+msgid "Unique identifiers"
+msgstr "Jedinstveni identifikatori"
+
+#: includes/AiSearch/Visibility/VisibilityStore.php:54
+msgid "Unknown"
+msgstr "Nepoznato"
+
+#: admin/views/redirects/list.php:312
+msgid "Until: %s"
+msgstr "Do: %s"
+
+#: admin/views/redirects/import-export.php:71
+#: admin/views/redirects/import-export.php:164
+msgid "Update existing rules"
+msgstr "Ažuriraj postojeća pravila"
+
+#: admin/views/redirects/import-export.php:227
+msgid "Update: %d"
+msgstr "Ažuriraj: %d"
+
+#: includes/Redirects/Cli.php:329
+msgid "Updated redirect rule #%d."
+msgstr "Ažurirano pravilo preusmjeravanja #%d."
+
+#: admin/views/redirects/form.php:146
+msgid "Use 301 or 308 for permanent moves. Use 302 or 307 only while the change is temporary so search engines keep the original URL. 410 tells search engines and visitors that the content is gone and has no replacement. 451 is used when a page is unavailable for legal reasons."
+msgstr "Koristite 301 ili 308 za trajna premještanja. Koristite 302 ili 307 samo dok je promjena privremena da bi pretraživači zadržali izvorni URL. 410 govori pretraživačima i posjetiocima da je sadržaj nestao i da nema zamjenu. 451 se koristi kada je stranica nedostupna iz pravnih razloga."
+
+#: includes/AiSearch/Checks.php:216
+msgid "Use a list for steps and a table for comparisons where it helps the reader."
+msgstr "Koristite listu za korake i tabelu za poređenja gdje to pomaže čitaocu."
+
+#: admin/views/redirects/form.php:178
+msgid "Use a site-relative path such as /new-page/ or a full http(s) URL. For a same-site URL, the domain is removed and the path is stored. If the destination already has query parameters, they take precedence over incoming ones. Regex rules can use $1-$9 in the destination path or query."
+msgstr "Koristite putanju relativnu prema stranici kao /new-page/ ili puni http(s) URL. Za URL iste stranice domena se uklanja i putanja se čuva. Ako odredište već ima parametre upita, oni imaju prednost pred dolaznim. Regex pravila mogu koristiti $1-$9 u putanji ili upitu odredišta."
+
+#: includes/AiSearch/Checks.php:259
+msgid "Use absolute URLs with the site scheme and host."
+msgstr "Koristite apsolutne URL-ove sa šemom i hostom sajta."
+
+#: admin/views/redirects/form.php:60
+msgid "Use an exact path for a single URL, a prefix to cover a folder, or a regular expression for advanced patterns. Use 301 for permanent moves, temporary codes for short-term changes, 410 when content is permanently removed without a replacement, and 451 when content is unavailable for legal reasons."
+msgstr "Koristite exact putanju za jedan URL, prefix za fasciklu ili regularni izraz za napredne uzorke. Koristite 301 za trajna premještanja, privremene kodove za kratkoročne promjene, 410 kada je sadržaj trajno uklonjen bez zamjene i 451 kada je sadržaj nedostupan iz pravnih razloga."
+
+#: includes/AiSearch/Checks.php:248
+msgid "Use an ordered list for procedures so the sequence is explicit."
+msgstr "Koristite numerisanu listu za procedure kako bi redosled bio jasan."
+
+#: includes/AiSearch/Checks.php:184
+msgid "Use one H1 that states the page topic; the theme may already render the post title as H1."
+msgstr "Koristite jedan H1 koji navodi temu stranice; tema možda već prikazuje naslov objave kao H1."
+
+#: includes/AiSearch/Checks.php:275
+msgid "Use one canonical spelling of the entity name."
+msgstr "Koristite jedan kanonski zapis naziva entiteta."
+
+#: includes/Admin/Assets.php:131
+#: includes/Editor/MetaBox.php:196
+msgid "Use this image"
+msgstr "Koristi ovu sliku"
+
+#: admin/views/setup.php:176
+#: includes/Admin/SettingsPages.php:192
+msgid "Used by the {site_name} placeholder. Empty means the WordPress site title: %s"
+msgstr "Koristi ga placeholder {site_name}. Prazno znači WordPress naziv sajta: %s"
+
+#: admin/views/meta-box.php:332
+msgid "Used only for the local content analysis, not a ranking factor."
+msgstr "Koristi se samo za lokalnu analizu sadržaja, nije faktor rangiranja."
+
+#: admin/views/term-meta-box.php:179
+msgid "Used when a term archive is shared. Falls back to the WooCommerce term image, then to the default social image from the settings."
+msgstr "Koristi se kada se arhiva termina deli. Ako ne postoji, koristi sliku termina iz WooCommerce, a zatim podrazumevanu sliku za društvene mreže iz postavke."
+
+#: includes/AiSearch/Checks.php:38
+msgid "User-initiated OpenAI fetch, not an automated crawler."
+msgstr "OpenAI preuzimanje koje pokreće korisnik, nije automatizovani crawler."
+
+#: admin/views/ai/schema.php:15
+msgid "Validation of the JSON-LD graph SeoMila generates: syntax, required and recommended Schema.org properties, URLs and consistency with the page. A valid node does not imply a search rich result."
+msgstr "Validacija JSON-LD grafa koji SeoMila generiše: sintaksa, obavezna i preporučena Schema.org svojstva, URL-ovi i poklapanje sa stranicom. Važeći čvor ne znači bogat rezultat u pretrazi."
+
+#: admin/views/content-seo.php:48
+msgid "Values are validated and sanitized on save."
+msgstr "Vrijednosti se validiraju i sanitizuju pri čuvanju."
+
+#: includes/Admin/SettingsPages.php:498
+msgid "Verification code or full meta tag. Get your verification code in %s."
+msgstr "Kod za verifikaciju ili cijela meta oznaka. Preuzmite svoj kod za verifikaciju u %s."
+
+#: includes/Admin/SettingsPages.php:475
+msgid "Verification tags are printed on the homepage only when Meta output is Active and no other SEO plugin is detected. In Compatibility or Disabled mode the codes are stored but not printed. Enter a verification code or paste the full verification meta tag; only the content value is kept."
+msgstr "Oznake za verifikaciju se ispisuju samo na početnoj stranici kada je izlaz metapodataka u načinu rada Aktivan i kada nije otkriven nijedan drugi SEO dodatak. U načinima rada Kompatibilnost ili Onemogućeno kodovi se spremaju, ali se ne ispisuju. Unesite kod za verifikaciju ili zalijepite cijelu meta oznaku za verifikaciju; čuva se samo vrijednost sadržaja."
+
+#: admin/views/ai/partials/check-table.php:21
+#: admin/views/ai/recommendations.php:72
+msgid "Warning"
+msgstr "Upozorenje"
+
+#: admin/views/redirects/import-export.php:230
+msgid "Warnings: %d"
+msgstr "Upozorenja: %d"
+
+#: admin/views/meta-box.php:261
+msgid "Web"
+msgstr "Web"
+
+#: includes/Admin/SettingsPages.php:437
+#: includes/AiSearch/Checks.php:254
+msgid "WebSite node"
+msgstr "Čvor WebSite"
+
+#: admin/views/ai/dashboard.php:190
+msgid "Weight"
+msgstr "Težina"
+
+#: admin/views/about.php:31
+msgid "What SeoMila does"
+msgstr "Šta SeoMila radi"
+
+#: admin/views/help.php:93
+msgid "What happens to my data?"
+msgstr "Šta se dešava sa mojim podacima?"
+
+#: admin/views/redirects/import-export.php:72
+msgid "When a rule with the same source path and match type exists, update it instead of skipping it."
+msgstr "Kada pravilo s istom putanjom izvora i vrstom poklapanja postoji, ažurirajte ga umjesto da ga preskočite."
+
+#: admin/views/redirects/settings.php:120
+msgid "When disabled, rules remain stored and editable but no redirects or 410 responses are sent. Redirects are independent of the metadata output mode and of third-party SEO plugins."
+msgstr "Kada je modul onemogućen, pravila ostaju sačuvana i mogu se uređivati, ali se ne šalju preusmjeravanja ni 410 odgovori. Preusmjeravanja su nezavisna od načina izlaza metapodataka i SEO dodataka trećih strana."
+
+#: admin/views/redirects/settings.php:194
+msgid "When the log exceeds this many grouped paths, the oldest entries are removed first (100-50000)."
+msgstr "Kada dnevnik pređe ovaj broj grupisanih putanja, najstariji zapisi se prvo uklanjaju (100-50000)."
+
+#: includes/Admin/SettingsPages.php:587
+msgid "When this is off, deactivating or uninstalling SeoMila deletes the SeoMila options, post metadata and term metadata. Nothing else is touched."
+msgstr "Ako je ovo isključeno, deaktivacija ili deinstalacija SeoMila briše SeoMila opcije, metapodatke objava i metapodatke termina. Ništa drugo se ne dira."
+
+#: admin/views/help.php:45
+msgid "When you edit a post or page of an enabled post type, a “SeoMila SEO” box appears in the editor. Fill in only what you need; every field is optional and has a sensible fallback."
+msgstr "Kada uređujete objavu ili stranicu omogućenog tipa objave, u uređivaču se pojavljuje okvir „SeoMila SEO“. Popunite samo ono što vam treba; sva polja su opcionalna i imaju razuman rezervni izbor."
+
+#: includes/AiSearch/Content/ContentAnalyzer.php:198
+msgid "Words: %d."
+msgstr "Riječi: %d."
+
+#: admin/views/ai/crawlers.php:98
+msgid "X-Robots-Tag"
+msgstr "X-Robots-Tag"
+
+#: includes/AiSearch/Checks.php:170
+msgid "X-Robots-Tag header"
+msgstr "X-Robots-Tag zaglavlje"
+
+#: includes/Redirects/CompetitorImporter.php:27
+msgid "Yoast SEO Premium"
+msgstr "Yoast SEO Premium"
+
+#: includes/Admin/Dashboard.php:36
+#: includes/Admin/SettingsPages.php:74
+#: includes/Admin/Setup.php:193
+#: includes/Admin/Setup.php:225
+#: includes/AiSearch/Admin/AiAdmin.php:596
+#: includes/Redirects/Admin/RedirectsAdmin.php:1199
+msgid "You are not allowed to access this page."
+msgstr "Nemate dozvolu da pristupite ovoj stranici."
+
+#: admin/views/help.php:49
+msgid "a short summary for search results. Leave it empty to use the excerpt or an automatic content summary."
+msgstr "kratak rezime za rezultate pretrage. Ostavite prazno da biste koristili izvadak ili automatski rezime sadržaja."
+
+#: admin/views/setup.php:127
+#: admin/views/setup.php:138
+#: includes/Admin/SettingsPages.php:558
+#: includes/Admin/SettingsPages.php:566
+msgid "active"
+msgstr "aktivno"
+
+#: admin/views/help.php:51
+msgid "advanced: set it only when this page should point search engines to a different address. Leave it empty to use the post permalink."
+msgstr "napredno: postavite samo kada ova stranica treba da usmeri pretraživače na drugu adresu. Ostavite prazno da biste koristili trajnu vezu objave."
+
+#: admin/views/redirects/list.php:261
+msgid "contains"
+msgstr "sadrži"
+
+#: admin/views/ai/recommendations.php:91
+msgid "content heuristic"
+msgstr "heuristika sadržaja"
+
+#: admin/views/redirects/list.php:261
+msgid "exact"
+msgstr "tačno"
+
+#: admin/views/meta-box.php:161
+#: admin/views/term-meta-box.php:116
+msgid "follow"
+msgstr "follow"
+
+#: admin/views/meta-box.php:144
+#: admin/views/term-meta-box.php:106
+msgid "index"
+msgstr "index"
+
+#: admin/views/help.php:52
+msgid "leave on “Default (inherit)” for normal pages. Choose “noindex” to keep a page out of search results; it is also excluded from the sitemap when that option is enabled."
+msgstr "za obične stranice ostavite „Podrazumevano (nasleđeno)“. Izaberite „noindex“ da zadržite stranicu van rezultata pretrage; ona se također izuzima iz sitemapa kada je ta opcija omogućena."
+
+#: admin/views/ai/llms.php:24
+#: includes/AiSearch/Admin/AiAdmin.php:110
+#: includes/AiSearch/Admin/AiAdmin.php:177
+msgid "llms.txt"
+msgstr "llms.txt"
+
+#: admin/views/dashboard.php:277
+#: admin/views/partials/sidebar.php:141
+msgid "llms.txt disabled"
+msgstr "llms.txt onemogućen"
+
+#: admin/views/dashboard.php:277
+#: admin/views/partials/sidebar.php:141
+msgid "llms.txt enabled"
+msgstr "llms.txt omogućen"
+
+#: admin/views/ai/llms.php:19
+msgid "llms.txt regenerated."
+msgstr "llms.txt je regenerisan."
+
+#: admin/views/ai/llms.php:18
+msgid "llms.txt settings saved."
+msgstr "Postavke za llms.txt su sačuvane."
+
+#: admin/views/ai/dashboard.php:119
+msgid "no published document found"
+msgstr "nije pronađen objavljen dokument"
+
+#: admin/views/meta-box.php:164
+#: admin/views/term-meta-box.php:117
+msgid "nofollow"
+msgstr "nofollow"
+
+#: admin/views/meta-box.php:147
+#: admin/views/term-meta-box.php:107
+msgid "noindex"
+msgstr "noindex"
+
+#: admin/views/setup.php:127
+#: admin/views/setup.php:138
+#: includes/Admin/SettingsPages.php:558
+#: includes/Admin/SettingsPages.php:566
+msgid "not detected"
+msgstr "nije otkriveno"
+
+#: admin/views/ai/crawlers.php:91
+#: admin/views/ai/crawlers.php:95
+msgid "not found"
+msgstr "nije pronađeno"
+
+#: admin/views/ai/crawlers.php:99
+msgid "not sent"
+msgstr "nije poslato"
+
+#: admin/views/ai/crawlers.php:63
+msgid "robots.txt"
+msgstr "robots.txt"
+
+#: includes/AiSearch/Checks.php:116
+msgid "robots.txt reachable"
+msgstr "robots.txt je dostupan"
+
+#: admin/views/ai/recommendations.php:91
+msgid "technical measurement"
+msgstr "tehničko mjerenje"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:210
+msgid "the headline differs from the page title"
+msgstr "naslov se razlikuje od naslova stranice"
+
+#: admin/views/help.php:53
+msgid "the image used when the page is shared. Without it, SeoMila uses the featured or term image, then the default social image from the settings."
+msgstr "slika koja se koristi kada se stranica deli. Bez nje, SeoMila koristi istaknutu sliku ili sliku termina, a zatim podrazumevanu sliku za društvene mreže iz postavke."
+
+#: includes/AiSearch/Schema/SchemaValidator.php:231
+msgid "the modification date differs from the post date"
+msgstr "datum izmjene se razlikuje od datuma objave"
+
+#: includes/AiSearch/Schema/SchemaValidator.php:222
+msgid "the publication date differs from the post date"
+msgstr "datum objave se razlikuje od datuma objave"
+
+#: admin/views/help.php:48
+msgid "the title shown in the search result preview. Leave it empty to use the title template from the settings."
+msgstr "naslov prikazan u pregledu rezultata pretrage. Ostavite prazno da biste koristili šablon naslova iz postavke."
+
+#: admin/views/ai/llms.php:66
+msgid "unknown content type"
+msgstr "nepoznat tip sadržaja"
+
+#: admin/views/help.php:50
+msgid "used only for the local content analysis; it is not a ranking factor."
+msgstr "koristi se samo za lokalnu analizu sadržaja; nije faktor rangiranja."
